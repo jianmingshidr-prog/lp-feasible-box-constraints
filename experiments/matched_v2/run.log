@@ -1,0 +1,453 @@
+START 1/225 primary fhyz2009_m10_n200_s20261128 guarded_hybrid 60s
+DONE 1/225 guarded_hybrid completed wall=0.937371s
+START 2/225 primary fhyz2009_m10_n200_s20261128 pure_dual 60s
+DONE 2/225 pure_dual completed wall=0.777019s
+START 3/225 primary fhyz2009_m10_n200_s20261128 lp_newton 60s
+DONE 3/225 lp_newton completed wall=0.052180s
+START 4/225 primary fhyz2009_m10_n200_s20261129 guarded_hybrid 60s
+DONE 4/225 guarded_hybrid completed wall=0.888844s
+START 5/225 primary fhyz2009_m10_n200_s20261129 lp_newton 60s
+DONE 5/225 lp_newton completed wall=0.091740s
+START 6/225 primary fhyz2009_m10_n200_s20261129 pure_dual 60s
+DONE 6/225 pure_dual completed wall=0.688598s
+START 7/225 primary fhyz2009_m10_n200_s20261130 pure_dual 60s
+DONE 7/225 pure_dual completed wall=0.768409s
+START 8/225 primary fhyz2009_m10_n200_s20261130 guarded_hybrid 60s
+DONE 8/225 guarded_hybrid completed wall=0.797475s
+START 9/225 primary fhyz2009_m10_n200_s20261130 lp_newton 60s
+DONE 9/225 lp_newton completed wall=0.059979s
+START 10/225 primary fhyz2009_m10_n200_s20261131 pure_dual 60s
+DONE 10/225 pure_dual completed wall=0.818959s
+START 11/225 primary fhyz2009_m10_n200_s20261131 lp_newton 60s
+DONE 11/225 lp_newton completed wall=0.075453s
+START 12/225 primary fhyz2009_m10_n200_s20261131 guarded_hybrid 60s
+DONE 12/225 guarded_hybrid completed wall=0.868104s
+START 13/225 primary fhyz2009_m10_n200_s20261132 lp_newton 60s
+DONE 13/225 lp_newton completed wall=0.084974s
+START 14/225 primary fhyz2009_m10_n200_s20261132 guarded_hybrid 60s
+DONE 14/225 guarded_hybrid completed wall=0.804842s
+START 15/225 primary fhyz2009_m10_n200_s20261132 pure_dual 60s
+DONE 15/225 pure_dual completed wall=0.768563s
+START 16/225 primary fhyz2009_m10_n200_s20261133 lp_newton 60s
+DONE 16/225 lp_newton completed wall=0.068792s
+START 17/225 primary fhyz2009_m10_n200_s20261133 pure_dual 60s
+DONE 17/225 pure_dual completed wall=0.787553s
+START 18/225 primary fhyz2009_m10_n200_s20261133 guarded_hybrid 60s
+DONE 18/225 guarded_hybrid completed wall=0.805874s
+START 19/225 primary fhyz2009_m10_n200_s20261134 guarded_hybrid 60s
+DONE 19/225 guarded_hybrid completed wall=0.991679s
+START 20/225 primary fhyz2009_m10_n200_s20261134 pure_dual 60s
+DONE 20/225 pure_dual completed wall=0.699058s
+START 21/225 primary fhyz2009_m10_n200_s20261134 lp_newton 60s
+DONE 21/225 lp_newton completed wall=0.068155s
+START 22/225 primary fhyz2009_m10_n200_s20261135 guarded_hybrid 60s
+DONE 22/225 guarded_hybrid completed wall=0.910278s
+START 23/225 primary fhyz2009_m10_n200_s20261135 lp_newton 60s
+DONE 23/225 lp_newton completed wall=0.052179s
+START 24/225 primary fhyz2009_m10_n200_s20261135 pure_dual 60s
+DONE 24/225 pure_dual completed wall=0.701821s
+START 25/225 primary fhyz2009_m10_n200_s20261136 pure_dual 60s
+DONE 25/225 pure_dual completed wall=0.749798s
+START 26/225 primary fhyz2009_m10_n200_s20261136 guarded_hybrid 60s
+DONE 26/225 guarded_hybrid completed wall=0.765016s
+START 27/225 primary fhyz2009_m10_n200_s20261136 lp_newton 60s
+DONE 27/225 lp_newton completed wall=0.051492s
+START 28/225 primary fhyz2009_m10_n200_s20261137 pure_dual 60s
+DONE 28/225 pure_dual completed wall=0.711070s
+START 29/225 primary fhyz2009_m10_n200_s20261137 lp_newton 60s
+DONE 29/225 lp_newton completed wall=0.072404s
+START 30/225 primary fhyz2009_m10_n200_s20261137 guarded_hybrid 60s
+DONE 30/225 guarded_hybrid completed wall=0.865612s
+START 31/225 primary fhyz2009_m50_n350_s20261128 lp_newton 60s
+DONE 31/225 lp_newton completed wall=2.481336s
+START 32/225 primary fhyz2009_m50_n350_s20261128 guarded_hybrid 60s
+DONE 32/225 guarded_hybrid time_limit wall=60.020362s
+START 33/225 primary fhyz2009_m50_n350_s20261128 pure_dual 60s
+DONE 33/225 pure_dual time_limit wall=60.017391s
+START 34/225 primary fhyz2009_m50_n350_s20261129 lp_newton 60s
+DONE 34/225 lp_newton completed wall=4.850693s
+START 35/225 primary fhyz2009_m50_n350_s20261129 pure_dual 60s
+DONE 35/225 pure_dual time_limit wall=60.040639s
+START 36/225 primary fhyz2009_m50_n350_s20261129 guarded_hybrid 60s
+DONE 36/225 guarded_hybrid time_limit wall=60.054098s
+START 37/225 primary fhyz2009_m50_n350_s20261130 guarded_hybrid 60s
+DONE 37/225 guarded_hybrid time_limit wall=60.022042s
+START 38/225 primary fhyz2009_m50_n350_s20261130 pure_dual 60s
+DONE 38/225 pure_dual time_limit wall=60.036402s
+START 39/225 primary fhyz2009_m50_n350_s20261130 lp_newton 60s
+DONE 39/225 lp_newton numerical_failure wall=5.431062s
+START 40/225 primary fhyz2009_m50_n350_s20261131 guarded_hybrid 60s
+DONE 40/225 guarded_hybrid time_limit wall=60.036777s
+START 41/225 primary fhyz2009_m50_n350_s20261131 lp_newton 60s
+DONE 41/225 lp_newton completed wall=3.084104s
+START 42/225 primary fhyz2009_m50_n350_s20261131 pure_dual 60s
+DONE 42/225 pure_dual time_limit wall=60.016023s
+START 43/225 primary fhyz2009_m50_n350_s20261132 pure_dual 60s
+DONE 43/225 pure_dual time_limit wall=60.025327s
+START 44/225 primary fhyz2009_m50_n350_s20261132 guarded_hybrid 60s
+DONE 44/225 guarded_hybrid time_limit wall=60.021881s
+START 45/225 primary fhyz2009_m50_n350_s20261132 lp_newton 60s
+DONE 45/225 lp_newton time_limit wall=60.001164s
+START 46/225 primary fhyz2009_m50_n350_s20261133 pure_dual 60s
+DONE 46/225 pure_dual time_limit wall=60.005745s
+START 47/225 primary fhyz2009_m50_n350_s20261133 lp_newton 60s
+DONE 47/225 lp_newton completed wall=3.079110s
+START 48/225 primary fhyz2009_m50_n350_s20261133 guarded_hybrid 60s
+DONE 48/225 guarded_hybrid time_limit wall=60.035731s
+START 49/225 primary fhyz2009_m50_n350_s20261134 lp_newton 60s
+DONE 49/225 lp_newton completed wall=2.539394s
+START 50/225 primary fhyz2009_m50_n350_s20261134 guarded_hybrid 60s
+DONE 50/225 guarded_hybrid time_limit wall=60.050397s
+START 51/225 primary fhyz2009_m50_n350_s20261134 pure_dual 60s
+DONE 51/225 pure_dual time_limit wall=60.024123s
+START 52/225 primary fhyz2009_m50_n350_s20261135 lp_newton 60s
+DONE 52/225 lp_newton completed wall=3.934754s
+START 53/225 primary fhyz2009_m50_n350_s20261135 pure_dual 60s
+DONE 53/225 pure_dual time_limit wall=60.025592s
+START 54/225 primary fhyz2009_m50_n350_s20261135 guarded_hybrid 60s
+DONE 54/225 guarded_hybrid time_limit wall=60.002073s
+START 55/225 primary fhyz2009_m50_n350_s20261136 guarded_hybrid 60s
+DONE 55/225 guarded_hybrid time_limit wall=60.020729s
+START 56/225 primary fhyz2009_m50_n350_s20261136 pure_dual 60s
+DONE 56/225 pure_dual time_limit wall=60.022332s
+START 57/225 primary fhyz2009_m50_n350_s20261136 lp_newton 60s
+DONE 57/225 lp_newton completed wall=3.071121s
+START 58/225 primary fhyz2009_m50_n350_s20261137 guarded_hybrid 60s
+DONE 58/225 guarded_hybrid time_limit wall=60.034349s
+START 59/225 primary fhyz2009_m50_n350_s20261137 lp_newton 60s
+DONE 59/225 lp_newton completed wall=4.182735s
+START 60/225 primary fhyz2009_m50_n350_s20261137 pure_dual 60s
+DONE 60/225 pure_dual time_limit wall=60.075952s
+START 61/225 primary fhyz2009_m100_n500_s20261128 pure_dual 60s
+DONE 61/225 pure_dual time_limit wall=60.042560s
+START 62/225 primary fhyz2009_m100_n500_s20261128 guarded_hybrid 60s
+DONE 62/225 guarded_hybrid time_limit wall=60.066526s
+START 63/225 primary fhyz2009_m100_n500_s20261128 lp_newton 60s
+DONE 63/225 lp_newton completed wall=52.439891s
+START 64/225 primary fhyz2009_m100_n500_s20261129 pure_dual 60s
+DONE 64/225 pure_dual time_limit wall=60.061636s
+START 65/225 primary fhyz2009_m100_n500_s20261129 lp_newton 60s
+DONE 65/225 lp_newton completed wall=41.412254s
+START 66/225 primary fhyz2009_m100_n500_s20261129 guarded_hybrid 60s
+DONE 66/225 guarded_hybrid time_limit wall=60.037725s
+START 67/225 primary fhyz2009_m100_n500_s20261130 lp_newton 60s
+DONE 67/225 lp_newton time_limit wall=60.001406s
+START 68/225 primary fhyz2009_m100_n500_s20261130 guarded_hybrid 60s
+DONE 68/225 guarded_hybrid time_limit wall=60.045030s
+START 69/225 primary fhyz2009_m100_n500_s20261130 pure_dual 60s
+DONE 69/225 pure_dual time_limit wall=60.133440s
+START 70/225 primary fhyz2009_m100_n500_s20261131 lp_newton 60s
+DONE 70/225 lp_newton completed wall=56.881539s
+START 71/225 primary fhyz2009_m100_n500_s20261131 pure_dual 60s
+DONE 71/225 pure_dual time_limit wall=60.120559s
+START 72/225 primary fhyz2009_m100_n500_s20261131 guarded_hybrid 60s
+DONE 72/225 guarded_hybrid time_limit wall=60.023525s
+START 73/225 primary fhyz2009_m100_n500_s20261132 guarded_hybrid 60s
+DONE 73/225 guarded_hybrid time_limit wall=60.001399s
+START 74/225 primary fhyz2009_m100_n500_s20261132 pure_dual 60s
+DONE 74/225 pure_dual time_limit wall=60.112948s
+START 75/225 primary fhyz2009_m100_n500_s20261132 lp_newton 60s
+DONE 75/225 lp_newton completed wall=24.166902s
+START 76/225 primary fhyz2009_m100_n500_s20261133 guarded_hybrid 60s
+DONE 76/225 guarded_hybrid time_limit wall=60.099151s
+START 77/225 primary fhyz2009_m100_n500_s20261133 lp_newton 60s
+DONE 77/225 lp_newton completed wall=43.669806s
+START 78/225 primary fhyz2009_m100_n500_s20261133 pure_dual 60s
+DONE 78/225 pure_dual time_limit wall=60.032978s
+START 79/225 primary fhyz2009_m100_n500_s20261134 pure_dual 60s
+DONE 79/225 pure_dual time_limit wall=60.151578s
+START 80/225 primary fhyz2009_m100_n500_s20261134 guarded_hybrid 60s
+DONE 80/225 guarded_hybrid time_limit wall=60.094303s
+START 81/225 primary fhyz2009_m100_n500_s20261134 lp_newton 60s
+DONE 81/225 lp_newton completed wall=45.419244s
+START 82/225 primary fhyz2009_m100_n500_s20261135 pure_dual 60s
+DONE 82/225 pure_dual time_limit wall=60.125389s
+START 83/225 primary fhyz2009_m100_n500_s20261135 lp_newton 60s
+DONE 83/225 lp_newton completed wall=38.111844s
+START 84/225 primary fhyz2009_m100_n500_s20261135 guarded_hybrid 60s
+DONE 84/225 guarded_hybrid time_limit wall=60.021735s
+START 85/225 primary fhyz2009_m100_n500_s20261136 lp_newton 60s
+DONE 85/225 lp_newton completed wall=51.986592s
+START 86/225 primary fhyz2009_m100_n500_s20261136 guarded_hybrid 60s
+DONE 86/225 guarded_hybrid time_limit wall=60.127968s
+START 87/225 primary fhyz2009_m100_n500_s20261136 pure_dual 60s
+DONE 87/225 pure_dual time_limit wall=60.096389s
+START 88/225 primary fhyz2009_m100_n500_s20261137 lp_newton 60s
+DONE 88/225 lp_newton numerical_failure wall=42.365902s
+START 89/225 primary fhyz2009_m100_n500_s20261137 pure_dual 60s
+DONE 89/225 pure_dual time_limit wall=60.148368s
+START 90/225 primary fhyz2009_m100_n500_s20261137 guarded_hybrid 60s
+DONE 90/225 guarded_hybrid time_limit wall=60.052623s
+START 91/225 primary dense_feasible_m10_n40_s20261128 guarded_hybrid 60s
+DONE 91/225 guarded_hybrid completed wall=0.490870s
+START 92/225 primary dense_feasible_m10_n40_s20261128 pure_dual 60s
+DONE 92/225 pure_dual completed wall=0.400293s
+START 93/225 primary dense_feasible_m10_n40_s20261128 lp_newton 60s
+DONE 93/225 lp_newton completed wall=0.046040s
+START 94/225 primary dense_feasible_m10_n40_s20261129 guarded_hybrid 60s
+DONE 94/225 guarded_hybrid completed wall=0.551601s
+START 95/225 primary dense_feasible_m10_n40_s20261129 lp_newton 60s
+DONE 95/225 lp_newton completed wall=0.042554s
+START 96/225 primary dense_feasible_m10_n40_s20261129 pure_dual 60s
+DONE 96/225 pure_dual completed wall=0.641294s
+START 97/225 primary dense_feasible_m10_n40_s20261130 pure_dual 60s
+DONE 97/225 pure_dual completed wall=0.515353s
+START 98/225 primary dense_feasible_m10_n40_s20261130 guarded_hybrid 60s
+DONE 98/225 guarded_hybrid completed wall=0.540270s
+START 99/225 primary dense_feasible_m10_n40_s20261130 lp_newton 60s
+DONE 99/225 lp_newton completed wall=0.045944s
+START 100/225 primary dense_feasible_m10_n40_s20261131 pure_dual 60s
+DONE 100/225 pure_dual completed wall=0.550410s
+START 101/225 primary dense_feasible_m10_n40_s20261131 lp_newton 60s
+DONE 101/225 lp_newton completed wall=0.037705s
+START 102/225 primary dense_feasible_m10_n40_s20261131 guarded_hybrid 60s
+DONE 102/225 guarded_hybrid completed wall=0.606105s
+START 103/225 primary dense_feasible_m10_n40_s20261132 lp_newton 60s
+DONE 103/225 lp_newton completed wall=0.044594s
+START 104/225 primary dense_feasible_m10_n40_s20261132 guarded_hybrid 60s
+DONE 104/225 guarded_hybrid completed wall=0.554935s
+START 105/225 primary dense_feasible_m10_n40_s20261132 pure_dual 60s
+DONE 105/225 pure_dual completed wall=0.449543s
+START 106/225 primary dense_feasible_m20_n80_s20261128 lp_newton 60s
+DONE 106/225 lp_newton completed wall=0.137255s
+START 107/225 primary dense_feasible_m20_n80_s20261128 pure_dual 60s
+DONE 107/225 pure_dual completed wall=2.470444s
+START 108/225 primary dense_feasible_m20_n80_s20261128 guarded_hybrid 60s
+DONE 108/225 guarded_hybrid completed wall=2.845788s
+START 109/225 primary dense_feasible_m20_n80_s20261129 guarded_hybrid 60s
+DONE 109/225 guarded_hybrid completed wall=2.604169s
+START 110/225 primary dense_feasible_m20_n80_s20261129 pure_dual 60s
+DONE 110/225 pure_dual completed wall=2.316377s
+START 111/225 primary dense_feasible_m20_n80_s20261129 lp_newton 60s
+DONE 111/225 lp_newton completed wall=0.135014s
+START 112/225 primary dense_feasible_m20_n80_s20261130 guarded_hybrid 60s
+DONE 112/225 guarded_hybrid completed wall=2.925541s
+START 113/225 primary dense_feasible_m20_n80_s20261130 lp_newton 60s
+DONE 113/225 lp_newton completed wall=0.085268s
+START 114/225 primary dense_feasible_m20_n80_s20261130 pure_dual 60s
+DONE 114/225 pure_dual completed wall=2.091276s
+START 115/225 primary dense_feasible_m20_n80_s20261131 pure_dual 60s
+DONE 115/225 pure_dual completed wall=2.578847s
+START 116/225 primary dense_feasible_m20_n80_s20261131 guarded_hybrid 60s
+DONE 116/225 guarded_hybrid completed wall=2.865528s
+START 117/225 primary dense_feasible_m20_n80_s20261131 lp_newton 60s
+DONE 117/225 lp_newton completed wall=0.166038s
+START 118/225 primary dense_feasible_m20_n80_s20261132 pure_dual 60s
+DONE 118/225 pure_dual completed wall=2.311680s
+START 119/225 primary dense_feasible_m20_n80_s20261132 lp_newton 60s
+DONE 119/225 lp_newton completed wall=0.110117s
+START 120/225 primary dense_feasible_m20_n80_s20261132 guarded_hybrid 60s
+DONE 120/225 guarded_hybrid completed wall=2.346323s
+START 121/225 primary dense_feasible_m30_n120_s20261128 lp_newton 60s
+DONE 121/225 lp_newton completed wall=0.345419s
+START 122/225 primary dense_feasible_m30_n120_s20261128 guarded_hybrid 60s
+DONE 122/225 guarded_hybrid completed wall=8.002465s
+START 123/225 primary dense_feasible_m30_n120_s20261128 pure_dual 60s
+DONE 123/225 pure_dual completed wall=7.345164s
+START 124/225 primary dense_feasible_m30_n120_s20261129 lp_newton 60s
+DONE 124/225 lp_newton completed wall=0.362665s
+START 125/225 primary dense_feasible_m30_n120_s20261129 pure_dual 60s
+DONE 125/225 pure_dual completed wall=7.156244s
+START 126/225 primary dense_feasible_m30_n120_s20261129 guarded_hybrid 60s
+DONE 126/225 guarded_hybrid completed wall=9.049199s
+START 127/225 primary dense_feasible_m30_n120_s20261130 guarded_hybrid 60s
+DONE 127/225 guarded_hybrid completed wall=12.257932s
+START 128/225 primary dense_feasible_m30_n120_s20261130 pure_dual 60s
+DONE 128/225 pure_dual completed wall=12.474052s
+START 129/225 primary dense_feasible_m30_n120_s20261130 lp_newton 60s
+DONE 129/225 lp_newton completed wall=0.418433s
+START 130/225 primary dense_feasible_m30_n120_s20261131 guarded_hybrid 60s
+DONE 130/225 guarded_hybrid completed wall=12.342129s
+START 131/225 primary dense_feasible_m30_n120_s20261131 lp_newton 60s
+DONE 131/225 lp_newton completed wall=0.678368s
+START 132/225 primary dense_feasible_m30_n120_s20261131 pure_dual 60s
+DONE 132/225 pure_dual completed wall=10.606456s
+START 133/225 primary dense_feasible_m30_n120_s20261132 pure_dual 60s
+DONE 133/225 pure_dual completed wall=9.836292s
+START 134/225 primary dense_feasible_m30_n120_s20261132 guarded_hybrid 60s
+DONE 134/225 guarded_hybrid completed wall=10.287959s
+START 135/225 primary dense_feasible_m30_n120_s20261132 lp_newton 60s
+DONE 135/225 lp_newton completed wall=0.314425s
+START 136/225 primary designed_degenerate_m10_n40_s20261128 pure_dual 60s
+DONE 136/225 pure_dual completed wall=0.636459s
+START 137/225 primary designed_degenerate_m10_n40_s20261128 lp_newton 60s
+DONE 137/225 lp_newton completed wall=0.014672s
+START 138/225 primary designed_degenerate_m10_n40_s20261128 guarded_hybrid 60s
+DONE 138/225 guarded_hybrid completed wall=0.994001s
+START 139/225 primary designed_degenerate_m10_n40_s20261129 lp_newton 60s
+DONE 139/225 lp_newton completed wall=0.033778s
+START 140/225 primary designed_degenerate_m10_n40_s20261129 guarded_hybrid 60s
+DONE 140/225 guarded_hybrid completed wall=0.643578s
+START 141/225 primary designed_degenerate_m10_n40_s20261129 pure_dual 60s
+DONE 141/225 pure_dual completed wall=0.630981s
+START 142/225 primary designed_degenerate_m10_n40_s20261130 lp_newton 60s
+DONE 142/225 lp_newton completed wall=0.026120s
+START 143/225 primary designed_degenerate_m10_n40_s20261130 pure_dual 60s
+DONE 143/225 pure_dual completed wall=0.538240s
+START 144/225 primary designed_degenerate_m10_n40_s20261130 guarded_hybrid 60s
+DONE 144/225 guarded_hybrid completed wall=0.550496s
+START 145/225 primary designed_degenerate_m10_n40_s20261131 guarded_hybrid 60s
+DONE 145/225 guarded_hybrid completed wall=0.890179s
+START 146/225 primary designed_degenerate_m10_n40_s20261131 pure_dual 60s
+DONE 146/225 pure_dual completed wall=0.801003s
+START 147/225 primary designed_degenerate_m10_n40_s20261131 lp_newton 60s
+DONE 147/225 lp_newton completed wall=0.042086s
+START 148/225 primary designed_degenerate_m10_n40_s20261132 guarded_hybrid 60s
+DONE 148/225 guarded_hybrid completed wall=0.729342s
+START 149/225 primary designed_degenerate_m10_n40_s20261132 lp_newton 60s
+DONE 149/225 lp_newton completed wall=0.019672s
+START 150/225 primary designed_degenerate_m10_n40_s20261132 pure_dual 60s
+DONE 150/225 pure_dual completed wall=0.548682s
+START 151/225 primary designed_degenerate_m20_n80_s20261128 pure_dual 60s
+DONE 151/225 pure_dual completed wall=14.402863s
+START 152/225 primary designed_degenerate_m20_n80_s20261128 guarded_hybrid 60s
+DONE 152/225 guarded_hybrid completed wall=14.505304s
+START 153/225 primary designed_degenerate_m20_n80_s20261128 lp_newton 60s
+DONE 153/225 lp_newton completed wall=0.125729s
+START 154/225 primary designed_degenerate_m20_n80_s20261129 pure_dual 60s
+DONE 154/225 pure_dual completed wall=11.753168s
+START 155/225 primary designed_degenerate_m20_n80_s20261129 lp_newton 60s
+DONE 155/225 lp_newton completed wall=0.150131s
+START 156/225 primary designed_degenerate_m20_n80_s20261129 guarded_hybrid 60s
+DONE 156/225 guarded_hybrid completed wall=17.205250s
+START 157/225 primary designed_degenerate_m20_n80_s20261130 lp_newton 60s
+DONE 157/225 lp_newton completed wall=0.111494s
+START 158/225 primary designed_degenerate_m20_n80_s20261130 guarded_hybrid 60s
+DONE 158/225 guarded_hybrid completed wall=21.353465s
+START 159/225 primary designed_degenerate_m20_n80_s20261130 pure_dual 60s
+DONE 159/225 pure_dual completed wall=23.223357s
+START 160/225 primary designed_degenerate_m20_n80_s20261131 lp_newton 60s
+DONE 160/225 lp_newton completed wall=0.187224s
+START 161/225 primary designed_degenerate_m20_n80_s20261131 pure_dual 60s
+DONE 161/225 pure_dual completed wall=13.003101s
+START 162/225 primary designed_degenerate_m20_n80_s20261131 guarded_hybrid 60s
+DONE 162/225 guarded_hybrid completed wall=18.874305s
+START 163/225 primary designed_degenerate_m20_n80_s20261132 guarded_hybrid 60s
+DONE 163/225 guarded_hybrid completed wall=51.468521s
+START 164/225 primary designed_degenerate_m20_n80_s20261132 pure_dual 60s
+DONE 164/225 pure_dual completed wall=21.016160s
+START 165/225 primary designed_degenerate_m20_n80_s20261132 lp_newton 60s
+DONE 165/225 lp_newton completed wall=0.201227s
+START 166/225 primary designed_degenerate_m30_n120_s20261128 guarded_hybrid 60s
+DONE 166/225 guarded_hybrid time_limit wall=60.008902s
+START 167/225 primary designed_degenerate_m30_n120_s20261128 lp_newton 60s
+DONE 167/225 lp_newton completed wall=0.213717s
+START 168/225 primary designed_degenerate_m30_n120_s20261128 pure_dual 60s
+DONE 168/225 pure_dual time_limit wall=60.006918s
+START 169/225 primary designed_degenerate_m30_n120_s20261129 pure_dual 60s
+DONE 169/225 pure_dual time_limit wall=60.018860s
+START 170/225 primary designed_degenerate_m30_n120_s20261129 guarded_hybrid 60s
+DONE 170/225 guarded_hybrid time_limit wall=60.022120s
+START 171/225 primary designed_degenerate_m30_n120_s20261129 lp_newton 60s
+DONE 171/225 lp_newton completed wall=0.157808s
+START 172/225 primary designed_degenerate_m30_n120_s20261130 pure_dual 60s
+DONE 172/225 pure_dual time_limit wall=60.020283s
+START 173/225 primary designed_degenerate_m30_n120_s20261130 lp_newton 60s
+DONE 173/225 lp_newton completed wall=0.360229s
+START 174/225 primary designed_degenerate_m30_n120_s20261130 guarded_hybrid 60s
+DONE 174/225 guarded_hybrid time_limit wall=60.024075s
+START 175/225 primary designed_degenerate_m30_n120_s20261131 lp_newton 60s
+DONE 175/225 lp_newton completed wall=0.394246s
+START 176/225 primary designed_degenerate_m30_n120_s20261131 guarded_hybrid 60s
+DONE 176/225 guarded_hybrid time_limit wall=60.030019s
+START 177/225 primary designed_degenerate_m30_n120_s20261131 pure_dual 60s
+DONE 177/225 pure_dual time_limit wall=60.001501s
+START 178/225 primary designed_degenerate_m30_n120_s20261132 lp_newton 60s
+DONE 178/225 lp_newton completed wall=0.290958s
+START 179/225 primary designed_degenerate_m30_n120_s20261132 pure_dual 60s
+DONE 179/225 pure_dual time_limit wall=60.015628s
+START 180/225 primary designed_degenerate_m30_n120_s20261132 guarded_hybrid 60s
+DONE 180/225 guarded_hybrid time_limit wall=60.018948s
+START 181/225 repeat fhyz2009_m10_n200_s20261128 pure_dual 60s
+DONE 181/225 pure_dual completed wall=0.984482s
+START 182/225 repeat fhyz2009_m10_n200_s20261128 lp_newton 60s
+DONE 182/225 lp_newton completed wall=0.065072s
+START 183/225 repeat fhyz2009_m10_n200_s20261128 guarded_hybrid 60s
+DONE 183/225 guarded_hybrid completed wall=1.079042s
+START 184/225 repeat dense_feasible_m10_n40_s20261128 pure_dual 60s
+DONE 184/225 pure_dual completed wall=0.365532s
+START 185/225 repeat dense_feasible_m10_n40_s20261128 lp_newton 60s
+DONE 185/225 lp_newton completed wall=0.044221s
+START 186/225 repeat dense_feasible_m10_n40_s20261128 guarded_hybrid 60s
+DONE 186/225 guarded_hybrid completed wall=0.424573s
+START 187/225 repeat dense_feasible_m20_n80_s20261128 pure_dual 60s
+DONE 187/225 pure_dual completed wall=2.506735s
+START 188/225 repeat dense_feasible_m20_n80_s20261128 guarded_hybrid 60s
+DONE 188/225 guarded_hybrid completed wall=2.698779s
+START 189/225 repeat dense_feasible_m20_n80_s20261128 lp_newton 60s
+DONE 189/225 lp_newton completed wall=0.108213s
+START 190/225 repeat dense_feasible_m30_n120_s20261128 guarded_hybrid 60s
+DONE 190/225 guarded_hybrid completed wall=8.836701s
+START 191/225 repeat dense_feasible_m30_n120_s20261128 pure_dual 60s
+DONE 191/225 pure_dual completed wall=8.832664s
+START 192/225 repeat dense_feasible_m30_n120_s20261128 lp_newton 60s
+DONE 192/225 lp_newton completed wall=0.387021s
+START 193/225 repeat designed_degenerate_m10_n40_s20261128 lp_newton 60s
+DONE 193/225 lp_newton completed wall=0.016603s
+START 194/225 repeat designed_degenerate_m10_n40_s20261128 guarded_hybrid 60s
+DONE 194/225 guarded_hybrid completed wall=0.974831s
+START 195/225 repeat designed_degenerate_m10_n40_s20261128 pure_dual 60s
+DONE 195/225 pure_dual completed wall=0.692773s
+START 196/225 repeat designed_degenerate_m20_n80_s20261128 guarded_hybrid 60s
+DONE 196/225 guarded_hybrid completed wall=13.586379s
+START 197/225 repeat designed_degenerate_m20_n80_s20261128 lp_newton 60s
+DONE 197/225 lp_newton completed wall=0.140752s
+START 198/225 repeat designed_degenerate_m20_n80_s20261128 pure_dual 60s
+DONE 198/225 pure_dual completed wall=13.704296s
+START 199/225 repeat fhyz2009_m10_n200_s20261128 lp_newton 60s
+DONE 199/225 lp_newton completed wall=0.070633s
+START 200/225 repeat fhyz2009_m10_n200_s20261128 guarded_hybrid 60s
+DONE 200/225 guarded_hybrid completed wall=1.219108s
+START 201/225 repeat fhyz2009_m10_n200_s20261128 pure_dual 60s
+DONE 201/225 pure_dual completed wall=0.967577s
+START 202/225 repeat dense_feasible_m10_n40_s20261128 lp_newton 60s
+DONE 202/225 lp_newton completed wall=0.041907s
+START 203/225 repeat dense_feasible_m10_n40_s20261128 guarded_hybrid 60s
+DONE 203/225 guarded_hybrid completed wall=0.417731s
+START 204/225 repeat dense_feasible_m10_n40_s20261128 pure_dual 60s
+DONE 204/225 pure_dual completed wall=0.356645s
+START 205/225 repeat dense_feasible_m20_n80_s20261128 guarded_hybrid 60s
+DONE 205/225 guarded_hybrid completed wall=2.750256s
+START 206/225 repeat dense_feasible_m20_n80_s20261128 lp_newton 60s
+DONE 206/225 lp_newton completed wall=0.109356s
+START 207/225 repeat dense_feasible_m20_n80_s20261128 pure_dual 60s
+DONE 207/225 pure_dual completed wall=2.216798s
+START 208/225 repeat dense_feasible_m30_n120_s20261128 pure_dual 60s
+DONE 208/225 pure_dual completed wall=8.278248s
+START 209/225 repeat dense_feasible_m30_n120_s20261128 lp_newton 60s
+DONE 209/225 lp_newton completed wall=0.368662s
+START 210/225 repeat dense_feasible_m30_n120_s20261128 guarded_hybrid 60s
+DONE 210/225 guarded_hybrid completed wall=9.135939s
+START 211/225 repeat designed_degenerate_m10_n40_s20261128 guarded_hybrid 60s
+DONE 211/225 guarded_hybrid completed wall=0.956327s
+START 212/225 repeat designed_degenerate_m10_n40_s20261128 pure_dual 60s
+DONE 212/225 pure_dual completed wall=0.634281s
+START 213/225 repeat designed_degenerate_m10_n40_s20261128 lp_newton 60s
+DONE 213/225 lp_newton completed wall=0.014477s
+START 214/225 repeat designed_degenerate_m20_n80_s20261128 lp_newton 60s
+DONE 214/225 lp_newton completed wall=0.119879s
+START 215/225 repeat designed_degenerate_m20_n80_s20261128 pure_dual 60s
+DONE 215/225 pure_dual completed wall=14.665140s
+START 216/225 repeat designed_degenerate_m20_n80_s20261128 guarded_hybrid 60s
+DONE 216/225 guarded_hybrid completed wall=12.920738s
+START 217/225 sensitivity fhyz2009_m50_n350_s20261128 pure_dual 180s
+DONE 217/225 pure_dual completed wall=110.993751s
+START 218/225 sensitivity fhyz2009_m50_n350_s20261128 lp_newton 180s
+<REVISION_ROOT>/experiments/benchmark.py:171: RuntimeWarning: invalid value encountered in matmul
+  roundoff=100*np.finfo(float).eps*(1+np.linalg.norm(z))*(1+np.linalg.norm(p)+np.linalg.norm(q)+np.linalg.norm(M,ord='fro')*np.linalg.norm(V@weights))
+DONE 218/225 lp_newton completed wall=3.283757s
+START 219/225 sensitivity fhyz2009_m50_n350_s20261128 guarded_hybrid 180s
+DONE 219/225 guarded_hybrid completed wall=138.098254s
+START 220/225 sensitivity fhyz2009_m100_n500_s20261128 lp_newton 180s
+DONE 220/225 lp_newton completed wall=41.219437s
+START 221/225 sensitivity fhyz2009_m100_n500_s20261128 guarded_hybrid 180s
+DONE 221/225 guarded_hybrid time_limit wall=180.086438s
+START 222/225 sensitivity fhyz2009_m100_n500_s20261128 pure_dual 180s
+DONE 222/225 pure_dual time_limit wall=180.020335s
+START 223/225 sensitivity designed_degenerate_m30_n120_s20261128 lp_newton 180s
+DONE 223/225 lp_newton completed wall=0.115488s
+START 224/225 sensitivity designed_degenerate_m30_n120_s20261128 pure_dual 180s
+DONE 224/225 pure_dual completed wall=100.900556s
+START 225/225 sensitivity designed_degenerate_m30_n120_s20261128 guarded_hybrid 180s
+DONE 225/225 guarded_hybrid time_limit wall=180.026150s
+COMPLETE 225 matched runs; input/source hashes unchanged.

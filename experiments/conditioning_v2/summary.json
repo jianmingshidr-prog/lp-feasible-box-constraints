@@ -1,0 +1,748 @@
+{
+  "cases": 45,
+  "records": 135,
+  "overall": {
+    "guarded_hybrid": {
+      "instances": 45,
+      "solver_statuses": {
+        "completed": 40,
+        "numerical_failure": 5
+      },
+      "standard_statuses": {
+        "completed": 22,
+        "accuracy_failure": 18,
+        "numerical_failure": 5
+      },
+      "independent_successes": 22,
+      "normal_returns_failing_independent_checks": 18,
+      "standard_acceptance_misses_independent_failure": 0,
+      "guard_events": {
+        "compressed_point_not_preserved": 216,
+        "invalid_affine_orientation": 139
+      }
+    },
+    "pure_dual": {
+      "instances": 45,
+      "solver_statuses": {
+        "completed": 39,
+        "numerical_failure": 6
+      },
+      "standard_statuses": {
+        "completed": 22,
+        "accuracy_failure": 17,
+        "numerical_failure": 6
+      },
+      "independent_successes": 22,
+      "normal_returns_failing_independent_checks": 17,
+      "standard_acceptance_misses_independent_failure": 0,
+      "guard_events": {}
+    },
+    "lp_newton": {
+      "instances": 45,
+      "solver_statuses": {
+        "completed": 37,
+        "numerical_failure": 8
+      },
+      "standard_statuses": {
+        "completed": 10,
+        "numerical_failure": 8,
+        "accuracy_failure": 27
+      },
+      "independent_successes": 10,
+      "normal_returns_failing_independent_checks": 27,
+      "standard_acceptance_misses_independent_failure": 0,
+      "guard_events": {}
+    }
+  },
+  "by_transformation": [
+    {
+      "family": "canonical",
+      "exponent": null,
+      "cases_per_method": 3,
+      "condition_number_min": 1.6180339887498945,
+      "condition_number_max": 1.6180339887498947,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 5.823071771809178e-17,
+          "max_canonical_scaled_equality_residual": 5.075305255429287e-16
+        },
+        "pure_dual": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 2.791550821477607e-17,
+          "max_canonical_scaled_equality_residual": 2.5376526277146434e-16
+        },
+        "lp_newton": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 1.5001887166314708e-13,
+          "max_canonical_scaled_equality_residual": 1.1926967350258824e-13
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 0,
+      "cases_per_method": 3,
+      "condition_number_min": 3.758886099407107,
+      "condition_number_max": 3.758886099407108,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 1.958087870520449e-16,
+          "max_canonical_scaled_equality_residual": 8.881784197001252e-16
+        },
+        "pure_dual": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 2.879540986059484e-17,
+          "max_canonical_scaled_equality_residual": 3.806478941571965e-16
+        },
+        "lp_newton": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 4.0045959680271885e-14,
+          "max_canonical_scaled_equality_residual": 6.363163963994468e-14
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 10,
+      "cases_per_method": 3,
+      "condition_number_min": 1832.682078906511,
+      "condition_number_max": 1832.6820789065323,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 4.8772385425881734e-14,
+          "max_canonical_scaled_equality_residual": 2.663266432786518e-13
+        },
+        "pure_dual": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 2.9847231954634724e-11,
+          "max_canonical_scaled_equality_residual": 1.708676374992787e-10
+        },
+        "lp_newton": {
+          "independent_success": 1,
+          "solver_completed": 3,
+          "standard_accepted": 1,
+          "normal_returns_failing_independent_checks": 2,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 4.5561318778494634e-07,
+          "max_canonical_scaled_equality_residual": 7.252793077862561e-07
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 20,
+      "cases_per_method": 3,
+      "condition_number_min": 1875750.6668659565,
+      "condition_number_max": 1875750.666887793,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 1.2266021051891388e-11,
+          "max_canonical_scaled_equality_residual": 5.156973261120714e-11
+        },
+        "pure_dual": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 2.0847685140403484e-11,
+          "max_canonical_scaled_equality_residual": 2.0610389585483191e-10
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 2,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 2,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "numerical_failure": 1,
+            "completed": 2
+          },
+          "max_independent_relative_objective_error": 0.107386014797455,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 26,
+      "cases_per_method": 3,
+      "condition_number_min": 120047986.24241525,
+      "condition_number_max": 120047986.33185796,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 1,
+          "solver_completed": 1,
+          "standard_accepted": 1,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 1,
+            "numerical_failure": 2
+          },
+          "max_independent_relative_objective_error": 0.787061289659247,
+          "max_canonical_scaled_equality_residual": 1.0
+        },
+        "pure_dual": {
+          "independent_success": 1,
+          "solver_completed": 1,
+          "standard_accepted": 1,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 1,
+            "numerical_failure": 2
+          },
+          "max_independent_relative_objective_error": 0.787061289659247,
+          "max_canonical_scaled_equality_residual": 1.0
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606520305698,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 30,
+      "cases_per_method": 3,
+      "condition_number_min": 1920767744.9959812,
+      "condition_number_max": 1920767767.8933191,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606597826221,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "pure_dual": {
+          "independent_success": 0,
+          "solver_completed": 2,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 2,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 2,
+            "numerical_failure": 1
+          },
+          "max_independent_relative_objective_error": 0.26846516500785755,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606595313835,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 34,
+      "cases_per_method": 3,
+      "condition_number_min": 30732278411.151947,
+      "condition_number_max": 30732284272.8767,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600314303,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "pure_dual": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.107386066003143,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600001868,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 40,
+      "cases_per_method": 3,
+      "condition_number_min": 1966842182052.2288,
+      "condition_number_max": 1966866193407.7598,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600314303,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "pure_dual": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.107386066003143,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600309498,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 46,
+      "cases_per_method": 3,
+      "condition_number_min": 125780633286098.83,
+      "condition_number_max": 125879436378040.25,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600314303,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "pure_dual": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.107386066003143,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600314443,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "near",
+      "exponent": 50,
+      "cases_per_method": 3,
+      "condition_number_min": 1987086993898169.8,
+      "condition_number_max": 2014070982048631.5,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600314303,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "pure_dual": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.107386066003143,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600314406,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "scale",
+      "exponent": 10,
+      "cases_per_method": 3,
+      "condition_number_min": 937874.8862301409,
+      "condition_number_max": 937874.8862301409,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 3.163757597674621e-17,
+          "max_canonical_scaled_equality_residual": 4.440892098500626e-16
+        },
+        "pure_dual": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 7.211506288817151e-18,
+          "max_canonical_scaled_equality_residual": 3.1720657846433045e-16
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 1,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 1,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 1,
+            "numerical_failure": 2
+          },
+          "max_independent_relative_objective_error": 0.10739292265247705,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "scale",
+      "exponent": 20,
+      "cases_per_method": 3,
+      "condition_number_min": 983433096703.4327,
+      "condition_number_max": 983433096703.4327,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 8.281600770383567e-17,
+          "max_canonical_scaled_equality_residual": 1.7763568394002506e-16
+        },
+        "pure_dual": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 8.281600770383567e-17,
+          "max_canonical_scaled_equality_residual": 1.7763568394002506e-16
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 1,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 1,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 1,
+            "numerical_failure": 2
+          },
+          "max_independent_relative_objective_error": 0.07692307692307693,
+          "max_canonical_scaled_equality_residual": 0.14285714285714285
+        }
+      }
+    },
+    {
+      "family": "scale",
+      "exponent": 30,
+      "cases_per_method": 3,
+      "condition_number_min": 1.0312043428088987e+18,
+      "condition_number_max": 1.0312043428088987e+18,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 0,
+          "solver_completed": 0,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "numerical_failure": 3
+          },
+          "max_independent_relative_objective_error": 0.9664745940282871,
+          "max_canonical_scaled_equality_residual": 0.5
+        },
+        "pure_dual": {
+          "independent_success": 0,
+          "solver_completed": 0,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "numerical_failure": 3
+          },
+          "max_independent_relative_objective_error": 1.026657060518732,
+          "max_canonical_scaled_equality_residual": 0.7142857142857143
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 0,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "numerical_failure": 3
+          },
+          "max_independent_relative_objective_error": null,
+          "max_canonical_scaled_equality_residual": null
+        }
+      }
+    },
+    {
+      "family": "scale",
+      "exponent": 40,
+      "cases_per_method": 3,
+      "condition_number_min": 1.0812961249651838e+24,
+      "condition_number_max": 1.0812961249651838e+24,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600314322,
+          "max_canonical_scaled_equality_residual": 0.142857142857143
+        },
+        "pure_dual": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.10738606600314322,
+          "max_canonical_scaled_equality_residual": 0.142857142857143
+        },
+        "lp_newton": {
+          "independent_success": 0,
+          "solver_completed": 3,
+          "standard_accepted": 0,
+          "normal_returns_failing_independent_checks": 3,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 0.5637768465165008,
+          "max_canonical_scaled_equality_residual": 0.0
+        }
+      }
+    },
+    {
+      "family": "redundant",
+      "exponent": null,
+      "cases_per_method": 3,
+      "condition_number_min": null,
+      "condition_number_max": null,
+      "methods": {
+        "guarded_hybrid": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 1.151514713859513e-16,
+          "max_canonical_scaled_equality_residual": 2.220446049250313e-16
+        },
+        "pure_dual": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 1.8912756815510786e-16,
+          "max_canonical_scaled_equality_residual": 5.773159728050814e-16
+        },
+        "lp_newton": {
+          "independent_success": 3,
+          "solver_completed": 3,
+          "standard_accepted": 3,
+          "normal_returns_failing_independent_checks": 0,
+          "standard_acceptance_misses_independent_failure": 0,
+          "solver_statuses": {
+            "completed": 3
+          },
+          "max_independent_relative_objective_error": 2.639411301707077e-13,
+          "max_canonical_scaled_equality_residual": 6.574423545251712e-13
+        }
+      }
+    }
+  ],
+  "definitions": {
+    "independent_success": "Normal solver completion and all independent objective/canonical equality/bound checks <=1e-7.",
+    "solver_completed": "The algorithm returned normally before independent postchecks.",
+    "standard_accepted": "Matched-driver checks use the known exact optimum but the original globally scaled equality residual.",
+    "normal_returns_failing_independent_checks": "Normal algorithm return, but independent objective, canonical equality or bounds fail.",
+    "standard_acceptance_misses_independent_failure": "A point accepted by the matched-driver standard postchecks fails at least one exact independently evaluated objective, canonical equality or bound check.",
+    "diagnostic_wall_seconds": "Recorded for provenance only; not used for comparative timing conclusions."
+  }
+}

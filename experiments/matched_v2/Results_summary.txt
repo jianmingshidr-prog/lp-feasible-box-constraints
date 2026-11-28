@@ -1,0 +1,55 @@
+MATCHED COMPARISON: SAVED RESULTS SUMMARY
+
+Validated records: 225/225.
+
+Primary outcomes (60 input cases per method):
+  guarded_hybrid: {'completed': 35, 'time_limit': 25}
+  pure_dual: {'completed': 35, 'time_limit': 25}
+  lp_newton: {'completed': 56, 'numerical_failure': 2, 'time_limit': 2}
+
+Primary group table: successful count; conditional median CPU / wall seconds.
+  fhyz2009 (10,200) guarded_hybrid: 10/10; 0.8424670000000005 / 0.8668578849174082
+  fhyz2009 (10,200) pure_dual: 10/10; 0.7453485000000004 / 0.7591034001670778
+  fhyz2009 (10,200) lp_newton: 10/10; 0.06728500000000093 / 0.06847388483583927
+  fhyz2009 (50,350) guarded_hybrid: 0/10; None / None
+  fhyz2009 (50,350) pure_dual: 0/10; None / None
+  fhyz2009 (50,350) lp_newton: 8/10; 3.015872999999999 / 3.0816070321016014
+  fhyz2009 (100,500) guarded_hybrid: 0/10; None / None
+  fhyz2009 (100,500) pure_dual: 0/10; None / None
+  fhyz2009 (100,500) lp_newton: 8/10; 43.25844949999987 / 44.544524802593514
+  dense_feasible (10,40) guarded_hybrid: 5/5; 0.5263390000000072 / 0.5516009442508221
+  dense_feasible (10,40) pure_dual: 5/5; 0.46601300000020274 / 0.5153533341363072
+  dense_feasible (10,40) lp_newton: 5/5; 0.042246999999861146 / 0.04459418496116996
+  dense_feasible (20,80) guarded_hybrid: 5/5; 2.777935999999954 / 2.8457881193608046
+  dense_feasible (20,80) pure_dual: 5/5; 2.2843330000000606 / 2.3163769152015448
+  dense_feasible (20,80) lp_newton: 5/5; 0.13109999999960564 / 0.13501372514292598
+  dense_feasible (30,120) guarded_hybrid: 5/5; 10.067543000000114 / 10.287959026172757
+  dense_feasible (30,120) pure_dual: 5/5; 9.57360000000017 / 9.836291803047061
+  dense_feasible (30,120) lp_newton: 5/5; 0.35939600000028804 / 0.36266504507511854
+  designed_degenerate (10,40) guarded_hybrid: 5/5; 0.7177000000001499 / 0.7293420727364719
+  designed_degenerate (10,40) pure_dual: 5/5; 0.6067709999997533 / 0.6309810257516801
+  designed_degenerate (10,40) lp_newton: 5/5; 0.025854999999864958 / 0.02612032601609826
+  designed_degenerate (20,80) guarded_hybrid: 5/5; 18.46610499999997 / 18.874304696917534
+  designed_degenerate (20,80) pure_dual: 5/5; 13.912439000000177 / 14.402863148134202
+  designed_degenerate (20,80) lp_newton: 5/5; 0.1473959999998442 / 0.15013058576732874
+  designed_degenerate (30,120) guarded_hybrid: 0/5; None / None
+  designed_degenerate (30,120) pure_dual: 0/5; None / None
+  designed_degenerate (30,120) lp_newton: 5/5; 0.28943200000003344 / 0.29095798823982477
+
+Paired geometry ablation: only common successes; H/D >1 favors pure dual.
+  fhyz2009 (10,200): 10 pairs; median CPU ratio 1.118556120634009; wall ratio 1.1331889025968382; geometric fraction 0.1149535732864564
+  fhyz2009 (50,350): 0 pairs; median CPU ratio None; wall ratio None; geometric fraction None
+  fhyz2009 (100,500): 0 pairs; median CPU ratio None; wall ratio None; geometric fraction None
+  dense_feasible (10,40): 5 pairs; median CPU ratio 1.1257478411045783; wall ratio 1.10118909670888; geometric fraction 0.11895773096738363
+  dense_feasible (20,80): 5 pairs; median CPU ratio 1.11237842779772; wall ratio 1.1242424890484095; geometric fraction 0.16502987660798818
+  dense_feasible (30,120): 5 pairs; median CPU ratio 1.0806152981218804; wall ratio 1.089487621264565; geometric fraction 0.1057544335977736
+  designed_degenerate (10,40): 5 pairs; median CPU ratio 1.113464940336445; wall ratio 1.1113302809468344; geometric fraction 0.050076836393865266
+  designed_degenerate (20,80): 5 pairs; median CPU ratio 1.4347063165255096; wall ratio 1.4515233181281995; geometric fraction 0.020395672101323595
+  designed_degenerate (30,120): 0 pairs; median CPU ratio None; wall ratio None; geometric fraction None
+
+Repeated observations: successful CPU and wall min/median/max are in repeated_timings.csv.
+Sensitivity: paired original 60-second and new 180-second outcomes are in cutoff_sensitivity.csv.
+All records, failures, vectors and traces are retained in runs/. No failed run is removed.
+CPU and wall time both include instrumentation; serialization and reference validation are excluded.
+A shared direct solver reference is not an independent conditioning certificate.
+The separate conditioning_v2 study supplies independently certified optima.

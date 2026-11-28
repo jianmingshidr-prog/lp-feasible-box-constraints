@@ -1,0 +1,10 @@
+{
+  "cpu_model": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+  "hardware_model": "MacBookPro16,1",
+  "memory_bytes": 68719476736,
+  "memory_gib": 64,
+  "logical_cpus": 16,
+  "queried_utc": "2026-11-28T14:23:41.775027+00:00",
+  "provenance": "sysctl -n machdep.cpu.brand_string hw.model hw.memsize; read-only hardware query during matched study",
+  "timing_note": "Only one measured solver runs at a time; no conditioning solves overlap the matched timing batch."
+}

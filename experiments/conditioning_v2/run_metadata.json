@@ -1,0 +1,13 @@
+{
+  "driver_sha256": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287",
+  "conditioning_script_sha256": "8e58c58a5f3083a679ec9006687f0f1df1474b4bcf96ebf3abe4e9df7a23df49",
+  "protocol_sha256": "a1348702f31f235cd5cf0424b7861ea06332536038af32e8c86a26c927b0face",
+  "manifest_sha256": "4309a320201befec31c11e79d43930474310045f11e1c9169a65ae5cbb969aad",
+  "frozen_benchmark_sha256": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+  "frozen_guarded_driver_sha256": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:22) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "started_utc": "2026-11-28T15:30:43Z",
+  "wall_limit_seconds": 10.0,
+  "run_type": "conditioning diagnostic; no comparative timing claim"
+}

@@ -1,144 +1,71 @@
-Numerical data and code for
+NUMERICAL DATA AND CODE — RELEASE v1.1.0
+
 An LP-Feasible Method with Finite Termination for Linear Programming
 with Box Constraints
 Yuki Matsuno and Jianming Shi
 
-Scope
------
-This package makes the detailed numerical evidence available separately from
-the manuscript and reviewer response. It contains the saved inputs, original
-timing records, separately observed diagnostic vectors and traces, algorithm
-implementations, and verification records. No experiment was rerun to prepare
-this package. The 169 scientific files under experiments/ are byte-identical
-to the validated source files used to prepare the response.
+This cumulative release preserves all 169 scientific files from v1.0.0
+byte for byte and adds two separately identified, newly observed studies.
+No manuscript, reviewer report, response letter, or private author note is
+included. Historical results are not replaced by the new observations.
 
-The code implements newly written Python prototypes. It does not reproduce
-unavailable historical MATLAB programs. The retained-pool and dual-safeguard
-algorithm materially changes the original degeneracy routine. HiGHS is used
-both inside LP-Feasible and as a direct reference, so shared-solver agreement
-alone is not independent validation of numerical accuracy.
+NEW MATCHED COMPARISON (experiments/matched_v2/)
+225 prespecified serial, single-thread attempts: 180 primary attempts on the
+60 saved inputs, 36 extra repeatability attempts on six preselected cases,
+and nine 180-second sensitivity attempts on three preselected cases. The
+primary and repeated budgets are 60 wall-clock seconds. The final guarded
+hybrid and pure-dual ablation use identical initialization, restricted
+masters, tolerances, and dual safeguards; only geometric pricing is disabled
+for the ablation. LP-Newton retains its own unchanged algorithm.
 
-Contents and actual outcomes
----------------------------
-There are 60 inputs: 30 FHYZ random cases, 15 signed dense cases, and 15 designed
-degenerate cases. The FHYZ dimensions are (10,200), (50,350), and (100,500),
-with ten seeds each. The other families use (10,40), (20,80), and (30,120),
-with five seeds each. Exactly the 60 saved NPZ inputs listed in
-experiments/instance_manifest.json are included.
+Primary completion counts:
+  guarded_hybrid: {'completed': 35, 'time_limit': 25}
+  pure_dual: {'completed': 35, 'time_limit': 25}
+  lp_newton: {'completed': 56, 'numerical_failure': 2, 'time_limit': 2}
 
-The ORIGINAL TIMING SERIES has 180 method-instance records and nine group
-summaries. LP-Feasible completed 36 runs and timed out on 24. LP-Newton
-completed 56, timed out on two, and had two numerical failures. Direct HiGHS
-completed all 60. Detailed histories of the first 20 original instances were
-lost during an external execution interruption. Their saved result rows and
-feasibility maxima remain available. This loss is documented explicitly;
-diagnostic traces are not presented as recovered original histories.
+The protocol, source hashes, execution order, environment/session metadata,
+all 225 individual records, final vectors, recorded supports and traces,
+summary CSV/JSON files, and record-validation tools are included. Failed
+attempts and interrupted incumbents remain explicit. CPU ratios compare
+common successes only. Repeated ranges and the three-case longer-budget
+study have the limited scope stated in the study README.
 
-The SEPARATE DIAGNOSTIC SERIES has 60 records for each prototype. The guarded
-LP-Feasible driver completed 35 and timed out on 25; all 60 retained terminal
-points pass the stated primal-feasibility checks. A timeout point is an
-incumbent, not a claim of optimality. LP-Newton completed 56, had three
-algorithmic or numerical stops, and timed out once. All 60 Newton points
-satisfy box bounds; 57 satisfy the scaled equality tolerance. Failed Newton
-points are the last completed projections and can be infeasible for Ax=b.
-The failure labels remain unchanged even if a retained point passes a later
-accuracy check. The diagnostic driver may follow different trajectories from
-the frozen timing implementation because it adds numerical safeguards.
+INDEPENDENT CONDITIONING (experiments/conditioning_v2/)
+45 controlled inputs and 135 diagnostic attempts: dimensions n=4,16,40,
+canonical controls, near dependence, reciprocal row scaling, and exact
+redundancy. Each actual binary64 input has an exact rational primal/dual
+optimality certificate and verified forward/recovery row transforms.
+Post-run checks use exact rational dot products and canonical residuals.
+The raw representations receive no additional row preprocessing or known recovery
+transformation. Solver-internal processing remains unchanged.
+The 10-second diagnostic budget is not used for comparative timing claims.
 
-All 180 saved reference/hybrid/Newton vectors are included, comprising 38,700
-components. The complete scalar traces contain:
-  38,145 accepted restricted-master records;
-  23,103 compressed-support and affine-direction checks;
-   1,108 Algorithm 4 invocation records;
-     195 completed Newton-projection records; and
-     184 Newton target/residual records.
-Thus 62,735 trace rows are retained, without sampling or truncation. A call
-to Algorithm 4 is distinct from the number of dual columns it adds.
+Independent successful completions:
+  guarded_hybrid: 22/45; normal returns failing independent checks: 18
+  pure_dual: 22/45; normal returns failing independent checks: 17
+  lp_newton: 10/45; normal returns failing independent checks: 27
 
-Support data consist of cardinalities and numerical checks. Vertex identities,
-convex weights, intermediate full primal vectors, full affine directions, and
-Newton minor-cycle support memberships were not logged. The four unsuccessful
-Newton runs retain 11 completed-projection records but no target/residual
-histories. Missing quantities have not been invented.
+VERIFY AND REPRODUCE
+Run python3 verify_manifest.py from this directory to verify file hashes.
+The two new study READMEs specify algorithms, timing boundaries, limitations,
+field meanings, and commands. Existing experiments/requirements.txt lists
+the numerical dependencies. Validation reads saved data and does not rerun
+solvers. The canonical raw observations are the individual JSON records in
+matched_v2/runs/ and conditioning_v2/records/. Redundant aggregate results.json
+files are omitted; their study scripts regenerate them from those records.
 
-Both series used a practical 60-second wall cutoff, including initialization.
-It is an experimental choice, not a theoretical complexity bound. Diagnostic
-jobs could run concurrently; their elapsed times must not replace the original
-timing measurements. All failures are retained. These results do not establish
-a speed advantage over production LP solvers or polynomial complexity.
+Rerunning a study skips existing completed records. For a fresh reproduction,
+use a separate working copy with the published run records moved aside;
+keep this release archive unchanged. Timings are machine-dependent. Solver
+failures remain failures even if a later check accepts a retained point.
 
-Independent stress finding
---------------------------
-The raw near-dependent four-variable test returned approximately 2.4 in both
-the guarded method and its shared HiGHS reference. An exact rational audit of
-the actual binary64 input gives optimum 2.299999991118216, making the raw
-objective error about 3.03 percent despite a small equality residual. This is
-a recorded accuracy failure. A separate preconditioned formulation recovers
-2.299999991118216. It does not replace the failed raw observation. The full
-input, exact proof, returned points and both outcomes are retained in
-experiments/stress_independent_validation.json and its explanatory text.
+In the new studies' text logs, the local revision-directory path prefix is
+replaced by <REVISION_ROOT> for portability. Warning messages are retained;
+input arrays, numerical observations, certificates and program sources are
+unchanged. The earlier 169-file snapshot is preserved byte for byte.
 
-Finding the data
-----------------
-experiments/results_full.json/.csv: original timing attempts, including failures.
-experiments/summary.json/.csv: original timing group summaries.
-experiments/histories_full.json: the available original histories only.
-experiments/supplementary_hybrid.json: all hybrid/reference vectors and traces.
-experiments/supplementary_hybrid.csv: compact diagnostic instance summaries.
-experiments/supplementary_hybrid/: individual full records linked from that CSV.
-experiments/supplementary_newton.json/.csv: returned/projection vectors,
-  projection support sizes, counters, target histories, and stop reasons.
-experiments/supplementary_hybrid_m100_shard/: ten retained parallel-shard records.
-experiments/*metadata.json: definitions, thresholds, source hashes and provenance.
-experiments/*validation*.json: numerical verification outcomes.
-experiments/README.txt and Supplementary_diagnostics_README.txt: protocol details.
-
-The split and shard files intentionally duplicate selected combined records:
-they preserve the saved-record links, resume behavior and execution provenance.
-The source code is frozen because its hashes are part of the scientific record.
-The unchanged original READMEs also mention optional execution logs, local
-development outputs, and generated LaTeX tables that are intentionally omitted
-from this public-data selection. Their omission does not remove scientific
-result records or code/input hashes. One optional diagnostic console log
-contained a local filesystem path; it is not included. Numerical failures
-and their recorded messages remain in the scientific result files.
-
-Verification without running experiments
----------------------------------------
-From this directory, run:
-  python3 verify_manifest.py
-This uses only the Python standard library. It checks every packaged file,
-all 169 original scientific-source hashes, all 60 input hashes, series counts,
-full vector/trace counts, signed zeros, and selected provenance identities.
-FILE_MANIFEST.sha256 covers all package files except itself;
-SCIENTIFIC_SOURCE_MANIFEST.sha256 records the original scientific-source hashes.
-
-For the original scientific numerical validators, use a separate working copy
-so that any rewritten validation reports do not change the frozen snapshot:
-  python3 -m venv .venv
-  .venv/bin/python -m pip install -r experiments/requirements.txt
-  cd experiments
-  ../.venv/bin/python validate_results.py
-  ../.venv/bin/python validate_supplementary.py
-These checks use NumPy and SciPy. They may rewrite generated reports; they do
-not execute the full benchmark. CPU, RAM, OS, versions, thread policy and
-timing provenance are recorded in environment.json and hardware.json.
-
-Reproduction
-------------
-Use a separate copy for new experiments and retain the original data unchanged.
-The commands in experiments/README.txt run the original benchmark; commands in
-Supplementary_diagnostics_README.txt run the separate diagnostics. Some drivers
-skip existing completed records on resumption. A fresh run therefore needs a
-new output copy with the appropriate generated result records removed or moved
-aside; keep the input files, metadata requirements and frozen source together.
-Do not interpret running a resume command against this completed snapshot as a
-new experiment. Full runs can take substantial time, and timing values will
-depend on the execution environment. Revalidate all newly generated outputs.
-
-Citation and publication metadata
----------------------------------
-CITATION.cff identifies the authors and associated paper title. A repository
-URL, release tag, DOI, release date, and reuse license have not been assigned
-by this local upload package. No reviewer reports, editorial correspondence,
-manuscript PDF, or response letter are included.
+MANIFESTS
+SCIENTIFIC_SOURCE_MANIFEST.sha256: the unchanged 169-file v1.0.0 snapshot.
+EXTENSION_SOURCE_MANIFEST.sha256: new study files.
+FILE_MANIFEST.sha256: every file in this cumulative release except itself.
+No license terms have been added or changed by this update.

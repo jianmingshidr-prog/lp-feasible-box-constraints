@@ -1,0 +1,53 @@
+{
+  "guarded_hybrid": {
+    "instances": 45,
+    "solver_statuses": {
+      "completed": 40,
+      "numerical_failure": 5
+    },
+    "standard_statuses": {
+      "completed": 22,
+      "accuracy_failure": 18,
+      "numerical_failure": 5
+    },
+    "independent_successes": 22,
+    "normal_returns_failing_independent_checks": 18,
+    "standard_acceptance_misses_independent_failure": 0,
+    "guard_events": {
+      "compressed_point_not_preserved": 216,
+      "invalid_affine_orientation": 139
+    }
+  },
+  "pure_dual": {
+    "instances": 45,
+    "solver_statuses": {
+      "completed": 39,
+      "numerical_failure": 6
+    },
+    "standard_statuses": {
+      "completed": 22,
+      "accuracy_failure": 17,
+      "numerical_failure": 6
+    },
+    "independent_successes": 22,
+    "normal_returns_failing_independent_checks": 17,
+    "standard_acceptance_misses_independent_failure": 0,
+    "guard_events": {}
+  },
+  "lp_newton": {
+    "instances": 45,
+    "solver_statuses": {
+      "completed": 37,
+      "numerical_failure": 8
+    },
+    "standard_statuses": {
+      "completed": 10,
+      "numerical_failure": 8,
+      "accuracy_failure": 27
+    },
+    "independent_successes": 10,
+    "normal_returns_failing_independent_checks": 27,
+    "standard_acceptance_misses_independent_failure": 0,
+    "guard_events": {}
+  }
+}

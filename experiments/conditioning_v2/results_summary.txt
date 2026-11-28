@@ -1,0 +1,15 @@
+CONTROLLED CONDITIONING STUDY: SAVED RESULTS
+
+45 exact-certificate inputs, three methods, 135 runs. The 10-second limit is diagnostic; elapsed times are not used for speed claims.
+No additional row preprocessing or known recovery transformation was applied to raw inputs; solver-internal processing was unchanged. Canonical controls are separate equivalent formulations, not automatic repairs.
+All optimum references and primal/dual identities were checked as exact Fractions of the actual binary64 arrays.
+Independent successful completion requires a normal return plus objective, canonical-coordinate equality, and box errors at most 1e-7.
+
+Guarded hybrid: 22/45 independent successes; solver statuses {'completed': 40, 'numerical_failure': 5}; normal returns failing independent checks 18.
+Standard-check acceptances failing an independent check: 0. Guard events: {'compressed_point_not_preserved': 216, 'invalid_affine_orientation': 139}.
+Pure dual: 22/45 independent successes; solver statuses {'completed': 39, 'numerical_failure': 6}; normal returns failing independent checks 17.
+Standard-check acceptances failing an independent check: 0. Guard events: {}.
+LP-Newton: 10/45 independent successes; solver statuses {'completed': 37, 'numerical_failure': 8}; normal returns failing independent checks 27.
+Standard-check acceptances failing an independent check: 0. Guard events: {}.
+
+The family is deliberately structured and small. It establishes sensitivity to equivalent row representations and makes false numerical accuracy detectable; it does not certify general numerical robustness or application-scale performance.

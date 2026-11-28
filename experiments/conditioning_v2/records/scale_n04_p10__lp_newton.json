@@ -1,0 +1,332 @@
+{
+  "method": "lp_newton",
+  "solver_status": "completed",
+  "status": "accuracy_failure",
+  "error": "",
+  "started_utc": "2026-11-28T15:30:44.146806+00:00",
+  "wall_limit_s": 10.0,
+  "wall_s": 0.005205083172768354,
+  "cpu_s": 0.00510199999999994,
+  "reference_objective": 2.25,
+  "terminal_point": {
+    "x": [
+      0.7499982118588666,
+      0.7500017881411334,
+      0.0,
+      0.0
+    ],
+    "all_finite": true,
+    "objective": 2.2500017881411334,
+    "scaled_equality_residual": 1.1361298474766462e-12,
+    "bound_violation": 0.0,
+    "relative_reference_gap": 5.501972718108689e-07
+  },
+  "passes_primal_checks": true,
+  "passes_accuracy_checks": false,
+  "successful": false,
+  "metrics": {
+    "lp_calls_attempted": 0,
+    "lp_calls_completed": 0,
+    "phase_i_lp_wall_s": 0.0,
+    "master_lp_wall_s": 0.0,
+    "lp_wall_s": 0.0,
+    "lp_simplex_iterations_completed": 0,
+    "box_oracle_calls": 12,
+    "box_oracle_wall_s": 0.00023420853540301323,
+    "box_oracle_calls_by_context": {
+      "initial_box_upper_bound": 1,
+      "wolfe_initialization": 1,
+      "wolfe_pricing": 8,
+      "newton_upper_bound": 2
+    },
+    "box_oracle_wall_s_by_context": {
+      "initial_box_upper_bound": 4.413723945617676e-05,
+      "wolfe_initialization": 1.7237849533557892e-05,
+      "wolfe_pricing": 0.00014408165588974953,
+      "newton_upper_bound": 2.8751790523529053e-05
+    },
+    "geometry_calls": 0,
+    "geometry_wall_s": 0.0,
+    "newton_iterations_started": 3,
+    "completed_projections": 3,
+    "projection_wall_s": 0.004681902006268501,
+    "completed_wolfe_major": 8,
+    "completed_wolfe_minor": 3,
+    "completed_projection_oracle_calls": 8
+  },
+  "lp_trace": [],
+  "projection_trace": [
+    {
+      "iteration": 1,
+      "support_size": 2,
+      "objective": 2.500000953673407,
+      "scaled_equality_residual": 6.353686198291642e-07,
+      "x": [
+        0.5000009536734069,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "projection_residual": [
+        0.0009765615686774254,
+        0.000244140625,
+        -0.9999990463265931
+      ],
+      "support_vertices": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "support_weights": [
+        0.5000009536734069,
+        0.4999990463265931
+      ],
+      "wolfe_major": 4,
+      "wolfe_minor": 2,
+      "oracle_calls": 4,
+      "projection_gap": 4.547473508864641e-13
+    },
+    {
+      "iteration": 2,
+      "support_size": 3,
+      "objective": 2.4999997019774582,
+      "scaled_equality_residual": 1.588421170866229e-07,
+      "x": [
+        0.5000002980229965,
+        0.9999997019772308,
+        0.0,
+        0.0
+      ],
+      "projection_residual": [
+        2.3283064365386963e-10,
+        0.0002441403339621394,
+        -2.384182948844682e-07
+      ],
+      "support_vertices": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "support_weights": [
+        0.5000000000002273,
+        0.4999997019770035,
+        2.980227692414443e-07
+      ],
+      "wolfe_major": 3,
+      "wolfe_minor": 1,
+      "oracle_calls": 3,
+      "projection_gap": 5.828056162051997e-11
+    },
+    {
+      "iteration": 3,
+      "support_size": 3,
+      "objective": 2.2500017881411334,
+      "scaled_equality_residual": 1.1361298474766462e-12,
+      "x": [
+        0.7499982118588666,
+        0.7500017881411334,
+        0.0,
+        0.0
+      ],
+      "projection_residual": [
+        0.0,
+        1.7462315755716051e-09,
+        -1.7053025658242404e-12
+      ],
+      "support_vertices": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "support_weights": [
+        0.5,
+        0.2500017881411334,
+        0.24999821185886667
+      ],
+      "wolfe_major": 1,
+      "wolfe_minor": 0,
+      "oracle_calls": 1,
+      "projection_gap": 7.105428531977416e-11
+    }
+  ],
+  "newton_target_trace": [
+    {
+      "iteration": 1,
+      "target": [
+        1536.0,
+        0.000732421875,
+        3.5
+      ],
+      "completed": true
+    },
+    {
+      "iteration": 2,
+      "target": [
+        1536.0,
+        0.000732421875,
+        2.499999940395753
+      ],
+      "completed": true
+    },
+    {
+      "iteration": 3,
+      "target": [
+        1536.0,
+        0.000732421875,
+        2.2500017881428387
+      ],
+      "completed": true
+    }
+  ],
+  "newton_returned_counts": {
+    "wolfe_major": 8,
+    "wolfe_minor": 3,
+    "oracle_calls": 8,
+    "iterations": 3,
+    "pool_size": 3,
+    "certificate": "projection"
+  },
+  "newton_returned_history": [
+    {
+      "iteration": 0,
+      "gamma": 3.5,
+      "projection_norm": 0.999999552965519
+    },
+    {
+      "iteration": 1,
+      "gamma": 2.499999940395753,
+      "projection_norm": 0.00024414045037740573
+    },
+    {
+      "iteration": 2,
+      "gamma": 2.2500017881428387,
+      "projection_norm": 1.7462324082378415e-09
+    }
+  ],
+  "terminal_role": "latest_completed_projection_not_certified_feasible",
+  "hybrid_state": null,
+  "final_master_support": null,
+  "final_projection_support": {
+    "vertices": [
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "weights": [
+      0.5,
+      0.2500017881411334,
+      0.24999821185886667
+    ]
+  },
+  "study": "conditioning_v2",
+  "case_id": "scale_n04_p10",
+  "case_metadata": {
+    "case_id": "scale_n04_p10",
+    "n": 4,
+    "m": 2,
+    "blocks": 1,
+    "family": "scale",
+    "exponent": 10,
+    "numeric_row_rank": 2,
+    "exact_row_rank": 2,
+    "rank_absolute_tolerance": 1.8189894035460633e-12,
+    "sigma_max": 2048.000000000233,
+    "sigma_min": 0.0021836601342768904,
+    "row_condition_number": 937874.8862301409,
+    "condition_note": "Ratio of numerical extreme singular values; exact full row rank is independently certified.",
+    "input": "inputs/scale_n04_p10.npz",
+    "input_sha256": "52cf13c694d9b4222382e72bf9a6f25604d995f44c8a164a0208cbbd6b740d2c",
+    "certificate": "inputs/scale_n04_p10_certificate.json",
+    "certificate_sha256": "3e74876683bfdcab6f705e5732132f652243c011e2d2e296e16b636804a863cc",
+    "independent_optimal_value": 2.25
+  },
+  "independent_check": {
+    "available": true,
+    "finite": true,
+    "objective_exact_rational": "5066553607327679/2251799813685248",
+    "objective_float": 2.2500017881411334,
+    "optimal_value_exact_rational": "9/4",
+    "independent_relative_objective_error": 5.501972718108689e-07,
+    "original_scaled_equality_residual_exactly_evaluated": 1.1361298474766462e-12,
+    "original_row_residuals": [
+      0.0,
+      1.7462315755716051e-09
+    ],
+    "row_norm_scaled_residuals": [
+      0.0,
+      3.7645076492322603e-07
+    ],
+    "max_row_norm_scaled_residual": 3.7645076492322603e-07,
+    "canonical_residuals": [
+      0.0,
+      1.7881411333853237e-06
+    ],
+    "canonical_scaled_residuals": [
+      0.0,
+      1.0217949333630422e-06
+    ],
+    "max_canonical_scaled_equality_residual": 1.0217949333630422e-06,
+    "bound_violation_exactly_evaluated": 0.0,
+    "passes_independent_objective": false,
+    "passes_independent_canonical_feasibility": false,
+    "independently_accurate": false,
+    "metric_note": "All dot products and row recovery identities are evaluated as Fractions of the actual binary64 inputs and returned coordinates. Tolerances are applied after exact residual calculation."
+  },
+  "solver_declared_completion_but_independent_failure": true,
+  "input_sha256": "52cf13c694d9b4222382e72bf9a6f25604d995f44c8a164a0208cbbd6b740d2c",
+  "certificate_sha256": "3e74876683bfdcab6f705e5732132f652243c011e2d2e296e16b636804a863cc"
+}

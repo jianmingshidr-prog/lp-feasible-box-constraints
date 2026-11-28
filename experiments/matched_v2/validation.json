@@ -1,0 +1,17 @@
+{
+  "validation": "PASS",
+  "validated_records": 225,
+  "expected_records": 225,
+  "missing_runs": [],
+  "input_files_verified": 60,
+  "source_sha256": {
+    "benchmark.py": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+    "supplementary_hybrid.py": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+    "matched_v2/matched_driver.py": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287"
+  },
+  "protocol_sha256": "f7ca3709b0dbad4e253d9fde1df38dfe37f0c7146ced6c52fe787256e1826520",
+  "terminal_vectors_recomputed": true,
+  "support_reconstructions_checked": true,
+  "all_counts_and_statuses_checked": true,
+  "no_solver_reruns": true
+}

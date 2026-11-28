@@ -1,0 +1,258 @@
+{
+  "method": "lp_newton",
+  "solver_status": "completed",
+  "status": "accuracy_failure",
+  "error": "",
+  "started_utc": "2026-11-28T15:30:43.811066+00:00",
+  "wall_limit_s": 10.0,
+  "wall_s": 0.0014940863475203514,
+  "cpu_s": 0.001490999999999909,
+  "reference_objective": 2.25,
+  "terminal_point": {
+    "x": [
+      0.49999999988358473,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "all_finite": true,
+    "objective": 2.4999999998835847,
+    "scaled_equality_residual": 4.65661287177635e-11,
+    "bound_violation": 0.0,
+    "relative_reference_gap": 0.07692307688725683
+  },
+  "passes_primal_checks": true,
+  "passes_accuracy_checks": false,
+  "successful": false,
+  "metrics": {
+    "lp_calls_attempted": 0,
+    "lp_calls_completed": 0,
+    "phase_i_lp_wall_s": 0.0,
+    "master_lp_wall_s": 0.0,
+    "lp_wall_s": 0.0,
+    "lp_simplex_iterations_completed": 0,
+    "box_oracle_calls": 8,
+    "box_oracle_wall_s": 6.42901286482811e-05,
+    "box_oracle_calls_by_context": {
+      "initial_box_upper_bound": 1,
+      "wolfe_initialization": 1,
+      "wolfe_pricing": 5,
+      "newton_upper_bound": 1
+    },
+    "box_oracle_wall_s_by_context": {
+      "initial_box_upper_bound": 1.2706033885478973e-05,
+      "wolfe_initialization": 7.824040949344635e-06,
+      "wolfe_pricing": 3.744196146726608e-05,
+      "newton_upper_bound": 6.318092346191406e-06
+    },
+    "geometry_calls": 0,
+    "geometry_wall_s": 0.0,
+    "newton_iterations_started": 2,
+    "completed_projections": 2,
+    "projection_wall_s": 0.0013396837748587132,
+    "completed_wolfe_major": 5,
+    "completed_wolfe_minor": 2,
+    "completed_projection_oracle_calls": 5
+  },
+  "lp_trace": [],
+  "projection_trace": [
+    {
+      "iteration": 1,
+      "support_size": 2,
+      "objective": 2.833333333255723,
+      "scaled_equality_residual": 0.1333333333581686,
+      "x": [
+        0.8333333332557232,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "projection_residual": [
+        0.3333333332557231,
+        0.33333333348855376,
+        -0.6666666667442769
+      ],
+      "support_vertices": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "support_weights": [
+        0.16666666674427677,
+        0.8333333332557232
+      ],
+      "wolfe_major": 4,
+      "wolfe_minor": 2,
+      "oracle_calls": 4,
+      "projection_gap": 3.3306690738754696e-16
+    },
+    {
+      "iteration": 2,
+      "support_size": 2,
+      "objective": 2.4999999998835847,
+      "scaled_equality_residual": 4.65661287177635e-11,
+      "x": [
+        0.49999999988358473,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "projection_residual": [
+        -1.1641532182693481e-10,
+        1.1641532182693481e-10,
+        0.0
+      ],
+      "support_vertices": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "support_weights": [
+        0.5000000001164153,
+        0.49999999988358473
+      ],
+      "wolfe_major": 1,
+      "wolfe_minor": 0,
+      "oracle_calls": 1,
+      "projection_gap": 4.174178363422957e-17
+    }
+  ],
+  "newton_target_trace": [
+    {
+      "iteration": 1,
+      "target": [
+        1.5,
+        1.500000000698492,
+        3.5
+      ],
+      "completed": true
+    },
+    {
+      "iteration": 2,
+      "target": [
+        1.5,
+        1.500000000698492,
+        2.4999999998835847
+      ],
+      "completed": true
+    }
+  ],
+  "newton_returned_counts": {
+    "wolfe_major": 5,
+    "wolfe_minor": 2,
+    "oracle_calls": 5,
+    "iterations": 2,
+    "pool_size": 2,
+    "certificate": "projection"
+  },
+  "newton_returned_history": [
+    {
+      "iteration": 0,
+      "gamma": 3.5,
+      "projection_norm": 0.8164965810227788
+    },
+    {
+      "iteration": 1,
+      "gamma": 2.4999999998835847,
+      "projection_norm": 1.6463612699567982e-10
+    }
+  ],
+  "terminal_role": "latest_completed_projection_not_certified_feasible",
+  "hybrid_state": null,
+  "final_master_support": null,
+  "final_projection_support": {
+    "vertices": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "weights": [
+      0.5000000001164153,
+      0.49999999988358473
+    ]
+  },
+  "study": "conditioning_v2",
+  "case_id": "near_n04_p30",
+  "case_metadata": {
+    "case_id": "near_n04_p30",
+    "n": 4,
+    "m": 2,
+    "blocks": 1,
+    "family": "near",
+    "exponent": 30,
+    "numeric_row_rank": 2,
+    "exact_row_rank": 2,
+    "rank_absolute_tolerance": 2.512147934478945e-15,
+    "sigma_max": 2.8284271254047346,
+    "sigma_min": 1.4725503032698273e-09,
+    "row_condition_number": 1920767744.9959812,
+    "condition_note": "Ratio of numerical extreme singular values; exact full row rank is independently certified.",
+    "input": "inputs/near_n04_p30.npz",
+    "input_sha256": "c8aa58fa3ff3046fa7e6b0856ad75c13f1f56557f565a310a208e4c87538f984",
+    "certificate": "inputs/near_n04_p30_certificate.json",
+    "certificate_sha256": "3a9b271e0319f6e57589d2c4af20b733483aa0959c014de09fc5ff7d3c3f9a5d",
+    "independent_optimal_value": 2.25
+  },
+  "independent_check": {
+    "available": true,
+    "finite": true,
+    "objective_exact_rational": "45035996271607809/18014398509481984",
+    "objective_float": 2.4999999998835847,
+    "optimal_value_exact_rational": "9/4",
+    "independent_relative_objective_error": 0.07692307688725684,
+    "original_scaled_equality_residual_exactly_evaluated": 4.656615092222399e-11,
+    "original_row_residuals": [
+      -1.1641526631578358e-10,
+      1.1641537733808605e-10
+    ],
+    "row_norm_scaled_residuals": [
+      2.1166412057415197e-11,
+      2.1166432233431983e-11
+    ],
+    "max_row_norm_scaled_residual": 2.1166432233431983e-11,
+    "canonical_residuals": [
+      -1.1641526631578358e-10,
+      0.25
+    ],
+    "canonical_scaled_residuals": [
+      4.6566106526313435e-11,
+      0.14285714285714285
+    ],
+    "max_canonical_scaled_equality_residual": 0.14285714285714285,
+    "bound_violation_exactly_evaluated": 0.0,
+    "passes_independent_objective": false,
+    "passes_independent_canonical_feasibility": false,
+    "independently_accurate": false,
+    "metric_note": "All dot products and row recovery identities are evaluated as Fractions of the actual binary64 inputs and returned coordinates. Tolerances are applied after exact residual calculation."
+  },
+  "solver_declared_completion_but_independent_failure": true,
+  "input_sha256": "c8aa58fa3ff3046fa7e6b0856ad75c13f1f56557f565a310a208e4c87538f984",
+  "certificate_sha256": "3a9b271e0319f6e57589d2c4af20b733483aa0959c014de09fc5ff7d3c3f9a5d"
+}

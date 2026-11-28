@@ -1,0 +1,14 @@
+{
+  "validation": "PASS",
+  "cases": 45,
+  "method_case_records": 135,
+  "exact_primal_dual_certificates_verified": 45,
+  "actual_binary64_certification": true,
+  "all_saved_point_checks_recomputed": true,
+  "all_input_and_certificate_hashes_match": true,
+  "pure_dual_geometry_calls_zero": true,
+  "driver_sha256": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287",
+  "conditioning_script_sha256": "8e58c58a5f3083a679ec9006687f0f1df1474b4bcf96ebf3abe4e9df7a23df49",
+  "summary_sha256": "53541df3540a64034d404e75aaeb99695a0c86630a0010ecbf94619abb5cc9a6",
+  "new_solver_runs_during_validation": false
+}

@@ -1,0 +1,450 @@
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:07:05.397365+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:07:06.360689+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.937371491920203}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261128__r1__pure_dual", "utc": "2026-11-28T14:07:06.362133+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261128__r1__pure_dual", "utc": "2026-11-28T14:07:07.157940+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7770191207528114}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261128__r1__lp_newton", "utc": "2026-11-28T14:07:07.159723+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261128__r1__lp_newton", "utc": "2026-11-28T14:07:07.244612+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.052179550752043724}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:07:07.245914+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:07:08.159139+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.8888436653651297}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261129__r1__lp_newton", "utc": "2026-11-28T14:07:08.160419+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261129__r1__lp_newton", "utc": "2026-11-28T14:07:08.284974+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.09173981565982103}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261129__r1__pure_dual", "utc": "2026-11-28T14:07:08.286421+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261129__r1__pure_dual", "utc": "2026-11-28T14:07:08.994647+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6885982686653733}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261130__r1__pure_dual", "utc": "2026-11-28T14:07:08.996151+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261130__r1__pure_dual", "utc": "2026-11-28T14:07:09.785131+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7684091902337968}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:07:09.786638+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:07:10.608895+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7974753146991134}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261130__r1__lp_newton", "utc": "2026-11-28T14:07:10.610375+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261130__r1__lp_newton", "utc": "2026-11-28T14:07:10.706437+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.05997881991788745}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261131__r1__pure_dual", "utc": "2026-11-28T14:07:10.707900+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261131__r1__pure_dual", "utc": "2026-11-28T14:07:11.548105+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.8189587309025228}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261131__r1__lp_newton", "utc": "2026-11-28T14:07:11.549653+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261131__r1__lp_newton", "utc": "2026-11-28T14:07:11.669076+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.07545285392552614}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:07:11.670861+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:07:12.568544+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.8681037691421807}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261132__r1__lp_newton", "utc": "2026-11-28T14:07:12.570156+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261132__r1__lp_newton", "utc": "2026-11-28T14:07:12.694508+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.08497412502765656}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:07:12.696308+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:07:13.528987+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.8048420380800962}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261132__r1__pure_dual", "utc": "2026-11-28T14:07:13.530604+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261132__r1__pure_dual", "utc": "2026-11-28T14:07:14.341891+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7685630479827523}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261133__r1__lp_newton", "utc": "2026-11-28T14:07:14.343887+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261133__r1__lp_newton", "utc": "2026-11-28T14:07:14.458134+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.06879231007769704}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261133__r1__pure_dual", "utc": "2026-11-28T14:07:14.459637+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261133__r1__pure_dual", "utc": "2026-11-28T14:07:15.265265+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7875528940930963}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261133__r1__guarded_hybrid", "utc": "2026-11-28T14:07:15.266699+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261133__r1__guarded_hybrid", "utc": "2026-11-28T14:07:16.095740+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.8058737078681588}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261134__r1__guarded_hybrid", "utc": "2026-11-28T14:07:16.097116+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261134__r1__guarded_hybrid", "utc": "2026-11-28T14:07:17.117619+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.9916791627183557}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261134__r1__pure_dual", "utc": "2026-11-28T14:07:17.119386+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261134__r1__pure_dual", "utc": "2026-11-28T14:07:17.836653+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6990584866143763}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261134__r1__lp_newton", "utc": "2026-11-28T14:07:17.837922+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261134__r1__lp_newton", "utc": "2026-11-28T14:07:17.947671+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.0681554595939815}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261135__r1__guarded_hybrid", "utc": "2026-11-28T14:07:17.949470+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261135__r1__guarded_hybrid", "utc": "2026-11-28T14:07:18.885590+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.9102784092538059}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261135__r1__lp_newton", "utc": "2026-11-28T14:07:18.886941+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261135__r1__lp_newton", "utc": "2026-11-28T14:07:18.971313+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.05217856587842107}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261135__r1__pure_dual", "utc": "2026-11-28T14:07:18.972613+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261135__r1__pure_dual", "utc": "2026-11-28T14:07:19.699015+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7018208131194115}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261136__r1__pure_dual", "utc": "2026-11-28T14:07:19.700605+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261136__r1__pure_dual", "utc": "2026-11-28T14:07:20.471204+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7497976101003587}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261136__r1__guarded_hybrid", "utc": "2026-11-28T14:07:20.472677+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261136__r1__guarded_hybrid", "utc": "2026-11-28T14:07:21.260102+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7650158489122987}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261136__r1__lp_newton", "utc": "2026-11-28T14:07:21.261470+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261136__r1__lp_newton", "utc": "2026-11-28T14:07:21.348789+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.05149201722815633}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261137__r1__pure_dual", "utc": "2026-11-28T14:07:21.350650+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261137__r1__pure_dual", "utc": "2026-11-28T14:07:22.081908+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7110703568905592}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261137__r1__lp_newton", "utc": "2026-11-28T14:07:22.083411+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261137__r1__lp_newton", "utc": "2026-11-28T14:07:22.188755+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.0724042602814734}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261137__r1__guarded_hybrid", "utc": "2026-11-28T14:07:22.190473+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261137__r1__guarded_hybrid", "utc": "2026-11-28T14:07:23.080989+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.8656120006926358}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261128__r1__lp_newton", "utc": "2026-11-28T14:07:23.083955+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261128__r1__lp_newton", "utc": "2026-11-28T14:07:25.871161+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.4813360068947077}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:07:25.873304+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:08:26.114097+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02036176295951}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261128__r1__pure_dual", "utc": "2026-11-28T14:08:26.119506+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261128__r1__pure_dual", "utc": "2026-11-28T14:09:26.309606+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.0173912467435}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261129__r1__lp_newton", "utc": "2026-11-28T14:09:26.313727+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261129__r1__lp_newton", "utc": "2026-11-28T14:09:31.538425+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 4.850693421438336}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261129__r1__pure_dual", "utc": "2026-11-28T14:09:31.541244+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261129__r1__pure_dual", "utc": "2026-11-28T14:10:31.856721+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.04063901724294}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:10:31.861079+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:11:32.214930+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.05409797094762}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:11:32.219443+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:12:32.417273+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.022042114287615}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261130__r1__pure_dual", "utc": "2026-11-28T14:12:32.422410+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261130__r1__pure_dual", "utc": "2026-11-28T14:13:32.714214+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.036402120720595}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261130__r1__lp_newton", "utc": "2026-11-28T14:13:32.723853+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261130__r1__lp_newton", "utc": "2026-11-28T14:13:38.750616+00:00", "session": "20261128T140705391368Z", "status": "numerical_failure", "wall_s": 5.431062140036374}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:13:38.754860+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:14:39.046690+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.03677679179236}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261131__r1__lp_newton", "utc": "2026-11-28T14:14:39.051898+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261131__r1__lp_newton", "utc": "2026-11-28T14:14:42.466398+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 3.084103848785162}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261131__r1__pure_dual", "utc": "2026-11-28T14:14:42.470780+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261131__r1__pure_dual", "utc": "2026-11-28T14:15:42.675391+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.01602349197492}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261132__r1__pure_dual", "utc": "2026-11-28T14:15:42.680820+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261132__r1__pure_dual", "utc": "2026-11-28T14:16:42.881127+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.025327265728265}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:16:42.890371+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:17:43.119974+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02188135031611}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261132__r1__lp_newton", "utc": "2026-11-28T14:17:43.124060+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261132__r1__lp_newton", "utc": "2026-11-28T14:18:43.303190+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.0011638100259}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261133__r1__pure_dual", "utc": "2026-11-28T14:18:43.308254+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261133__r1__pure_dual", "utc": "2026-11-28T14:19:43.478125+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.005744652822614}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261133__r1__lp_newton", "utc": "2026-11-28T14:19:43.483070+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261133__r1__lp_newton", "utc": "2026-11-28T14:19:46.900049+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 3.0791102154180408}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261133__r1__guarded_hybrid", "utc": "2026-11-28T14:19:46.904493+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261133__r1__guarded_hybrid", "utc": "2026-11-28T14:20:47.151335+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.03573121409863}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261134__r1__lp_newton", "utc": "2026-11-28T14:20:47.155980+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261134__r1__lp_newton", "utc": "2026-11-28T14:20:50.048461+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.5393942068330944}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261134__r1__guarded_hybrid", "utc": "2026-11-28T14:20:50.052740+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261134__r1__guarded_hybrid", "utc": "2026-11-28T14:21:50.282987+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.050396599341184}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261134__r1__pure_dual", "utc": "2026-11-28T14:21:50.288052+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261134__r1__pure_dual", "utc": "2026-11-28T14:22:50.450531+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02412283886224}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261135__r1__lp_newton", "utc": "2026-11-28T14:22:50.456263+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261135__r1__lp_newton", "utc": "2026-11-28T14:22:54.746796+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 3.9347542407922447}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261135__r1__pure_dual", "utc": "2026-11-28T14:22:54.750444+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261135__r1__pure_dual", "utc": "2026-11-28T14:23:54.940941+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02559155691415}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261135__r1__guarded_hybrid", "utc": "2026-11-28T14:23:54.943174+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261135__r1__guarded_hybrid", "utc": "2026-11-28T14:24:55.132593+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.00207312311977}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261136__r1__guarded_hybrid", "utc": "2026-11-28T14:24:55.136274+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261136__r1__guarded_hybrid", "utc": "2026-11-28T14:25:55.340610+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02072949660942}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261136__r1__pure_dual", "utc": "2026-11-28T14:25:55.347022+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261136__r1__pure_dual", "utc": "2026-11-28T14:26:55.506899+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02233157213777}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261136__r1__lp_newton", "utc": "2026-11-28T14:26:55.512017+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261136__r1__lp_newton", "utc": "2026-11-28T14:26:58.831618+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 3.0711208540014923}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261137__r1__guarded_hybrid", "utc": "2026-11-28T14:26:58.835847+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261137__r1__guarded_hybrid", "utc": "2026-11-28T14:27:59.122451+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.03434914117679}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261137__r1__lp_newton", "utc": "2026-11-28T14:27:59.129620+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261137__r1__lp_newton", "utc": "2026-11-28T14:28:03.748972+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 4.182734684087336}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261137__r1__pure_dual", "utc": "2026-11-28T14:28:03.753170+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261137__r1__pure_dual", "utc": "2026-11-28T14:29:04.081563+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.075951936189085}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261128__r1__pure_dual", "utc": "2026-11-28T14:29:04.092076+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261128__r1__pure_dual", "utc": "2026-11-28T14:30:04.447452+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.04256043303758}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:30:04.459034+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:31:04.942506+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.066525754053146}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261128__r1__lp_newton", "utc": "2026-11-28T14:31:04.953739+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261128__r1__lp_newton", "utc": "2026-11-28T14:31:58.593029+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 52.439891495741904}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261129__r1__pure_dual", "utc": "2026-11-28T14:31:58.600621+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261129__r1__pure_dual", "utc": "2026-11-28T14:32:58.981722+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.061635966878384}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261129__r1__lp_newton", "utc": "2026-11-28T14:32:58.992591+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261129__r1__lp_newton", "utc": "2026-11-28T14:33:41.684655+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 41.41225422080606}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:33:41.697628+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:34:42.088825+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.03772483300418}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261130__r1__lp_newton", "utc": "2026-11-28T14:34:42.096301+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261130__r1__lp_newton", "utc": "2026-11-28T14:35:42.872207+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.001405945047736}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:35:42.881078+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:36:43.300183+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.04502995312214}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261130__r1__pure_dual", "utc": "2026-11-28T14:36:43.308468+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261130__r1__pure_dual", "utc": "2026-11-28T14:37:43.725564+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.133439837023616}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261131__r1__lp_newton", "utc": "2026-11-28T14:37:43.730877+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261131__r1__lp_newton", "utc": "2026-11-28T14:38:41.876875+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 56.88153912918642}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261131__r1__pure_dual", "utc": "2026-11-28T14:38:41.884244+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261131__r1__pure_dual", "utc": "2026-11-28T14:39:42.309192+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.12055933987722}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:39:42.315792+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:40:42.631424+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02352541126311}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:40:42.637444+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:41:42.955377+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.001398847904056}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261132__r1__pure_dual", "utc": "2026-11-28T14:41:42.964565+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261132__r1__pure_dual", "utc": "2026-11-28T14:42:43.351300+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.112947647925466}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261132__r1__lp_newton", "utc": "2026-11-28T14:42:43.362944+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261132__r1__lp_newton", "utc": "2026-11-28T14:43:08.832848+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 24.166901655960828}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261133__r1__guarded_hybrid", "utc": "2026-11-28T14:43:08.842440+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261133__r1__guarded_hybrid", "utc": "2026-11-28T14:44:09.288044+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.09915059199557}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261133__r1__lp_newton", "utc": "2026-11-28T14:44:09.292684+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261133__r1__lp_newton", "utc": "2026-11-28T14:44:54.067877+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 43.66980563523248}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261133__r1__pure_dual", "utc": "2026-11-28T14:44:54.077437+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261133__r1__pure_dual", "utc": "2026-11-28T14:45:54.449662+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.03297754516825}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261134__r1__pure_dual", "utc": "2026-11-28T14:45:54.457433+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261134__r1__pure_dual", "utc": "2026-11-28T14:46:54.899823+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.1515783960931}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261134__r1__guarded_hybrid", "utc": "2026-11-28T14:46:54.908328+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261134__r1__guarded_hybrid", "utc": "2026-11-28T14:47:55.382801+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.094303246121854}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261134__r1__lp_newton", "utc": "2026-11-28T14:47:55.397354+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261134__r1__lp_newton", "utc": "2026-11-28T14:48:41.758014+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 45.41924396995455}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261135__r1__pure_dual", "utc": "2026-11-28T14:48:41.764778+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261135__r1__pure_dual", "utc": "2026-11-28T14:49:42.118745+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.12538867117837}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261135__r1__lp_newton", "utc": "2026-11-28T14:49:42.126665+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261135__r1__lp_newton", "utc": "2026-11-28T14:50:21.322800+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 38.11184414103627}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261135__r1__guarded_hybrid", "utc": "2026-11-28T14:50:21.329943+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261135__r1__guarded_hybrid", "utc": "2026-11-28T14:51:21.611078+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.021735267248005}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261136__r1__lp_newton", "utc": "2026-11-28T14:51:21.623368+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261136__r1__lp_newton", "utc": "2026-11-28T14:52:14.610042+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 51.986591977998614}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261136__r1__guarded_hybrid", "utc": "2026-11-28T14:52:14.618547+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261136__r1__guarded_hybrid", "utc": "2026-11-28T14:53:15.027767+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.12796834483743}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261136__r1__pure_dual", "utc": "2026-11-28T14:53:15.037478+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261136__r1__pure_dual", "utc": "2026-11-28T14:54:15.392383+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.096388870850205}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261137__r1__lp_newton", "utc": "2026-11-28T14:54:15.399732+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261137__r1__lp_newton", "utc": "2026-11-28T14:54:58.396846+00:00", "session": "20261128T140705391368Z", "status": "numerical_failure", "wall_s": 42.36590231675655}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261137__r1__pure_dual", "utc": "2026-11-28T14:54:58.404359+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261137__r1__pure_dual", "utc": "2026-11-28T14:55:58.816022+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.14836814114824}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261137__r1__guarded_hybrid", "utc": "2026-11-28T14:55:58.824128+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261137__r1__guarded_hybrid", "utc": "2026-11-28T14:56:59.160517+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.05262348614633}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:56:59.164400+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:56:59.672276+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.49087036214768887}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261128__r1__pure_dual", "utc": "2026-11-28T14:56:59.674035+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261128__r1__pure_dual", "utc": "2026-11-28T14:57:00.083435+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.4002931099385023}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261128__r1__lp_newton", "utc": "2026-11-28T14:57:00.084807+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261128__r1__lp_newton", "utc": "2026-11-28T14:57:00.146313+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.04603991098701954}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:57:00.148406+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:57:00.713757+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.5516009442508221}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261129__r1__lp_newton", "utc": "2026-11-28T14:57:00.715380+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261129__r1__lp_newton", "utc": "2026-11-28T14:57:00.769692+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.04255390400066972}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261129__r1__pure_dual", "utc": "2026-11-28T14:57:00.771137+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261129__r1__pure_dual", "utc": "2026-11-28T14:57:01.431205+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6412939098663628}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261130__r1__pure_dual", "utc": "2026-11-28T14:57:01.434138+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261130__r1__pure_dual", "utc": "2026-11-28T14:57:01.961476+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.5153533341363072}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:57:01.962992+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:57:02.516810+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.5402702530846}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261130__r1__lp_newton", "utc": "2026-11-28T14:57:02.518870+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261130__r1__lp_newton", "utc": "2026-11-28T14:57:02.580428+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.045944110956043005}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261131__r1__pure_dual", "utc": "2026-11-28T14:57:02.582518+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261131__r1__pure_dual", "utc": "2026-11-28T14:57:03.145525+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.5504097579978406}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261131__r1__lp_newton", "utc": "2026-11-28T14:57:03.147134+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261131__r1__lp_newton", "utc": "2026-11-28T14:57:03.200460+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.037704659160226583}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:57:03.201818+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:57:03.824402+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6061052242293954}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261132__r1__lp_newton", "utc": "2026-11-28T14:57:03.826953+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261132__r1__lp_newton", "utc": "2026-11-28T14:57:03.884908+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.04459418496116996}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:57:03.886699+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:57:04.455653+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.5549353370442986}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261132__r1__pure_dual", "utc": "2026-11-28T14:57:04.457044+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261132__r1__pure_dual", "utc": "2026-11-28T14:57:04.915790+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.44954297319054604}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261128__r1__lp_newton", "utc": "2026-11-28T14:57:04.917431+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261128__r1__lp_newton", "utc": "2026-11-28T14:57:05.109343+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.13725510379299521}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261128__r1__pure_dual", "utc": "2026-11-28T14:57:05.111143+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261128__r1__pure_dual", "utc": "2026-11-28T14:57:07.608234+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.470443530008197}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:57:07.609809+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:57:10.492642+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.8457881193608046}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:57:10.494171+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:57:13.134333+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.604169348720461}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261129__r1__pure_dual", "utc": "2026-11-28T14:57:13.135794+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261129__r1__pure_dual", "utc": "2026-11-28T14:57:15.481698+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.3163769152015448}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261129__r1__lp_newton", "utc": "2026-11-28T14:57:15.483375+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261129__r1__lp_newton", "utc": "2026-11-28T14:57:15.660539+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.13501372514292598}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:57:15.661972+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:57:18.626396+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.9255409971810877}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261130__r1__lp_newton", "utc": "2026-11-28T14:57:18.627826+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261130__r1__lp_newton", "utc": "2026-11-28T14:57:18.757896+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.08526832703500986}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261130__r1__pure_dual", "utc": "2026-11-28T14:57:18.759886+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261130__r1__pure_dual", "utc": "2026-11-28T14:57:20.875303+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.091276007704437}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261131__r1__pure_dual", "utc": "2026-11-28T14:57:20.876882+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261131__r1__pure_dual", "utc": "2026-11-28T14:57:23.487243+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.5788473044522107}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:57:23.488868+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:57:26.392113+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.8655284959822893}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261131__r1__lp_newton", "utc": "2026-11-28T14:57:26.393669+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261131__r1__lp_newton", "utc": "2026-11-28T14:57:26.599497+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.16603765916079283}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261132__r1__pure_dual", "utc": "2026-11-28T14:57:26.601247+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261132__r1__pure_dual", "utc": "2026-11-28T14:57:28.941705+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.311680397950113}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261132__r1__lp_newton", "utc": "2026-11-28T14:57:28.943424+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261132__r1__lp_newton", "utc": "2026-11-28T14:57:29.081758+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.11011680588126183}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:57:29.083307+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:57:31.462284+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.34632329037413}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261128__r1__lp_newton", "utc": "2026-11-28T14:57:31.464560+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261128__r1__lp_newton", "utc": "2026-11-28T14:57:31.870788+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.3454189822077751}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:57:31.872643+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:57:39.959113+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 8.002464714925736}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261128__r1__pure_dual", "utc": "2026-11-28T14:57:39.960675+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261128__r1__pure_dual", "utc": "2026-11-28T14:57:47.351283+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 7.345163505058736}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261129__r1__lp_newton", "utc": "2026-11-28T14:57:47.353454+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261129__r1__lp_newton", "utc": "2026-11-28T14:57:47.786929+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.36266504507511854}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261129__r1__pure_dual", "utc": "2026-11-28T14:57:47.788479+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261129__r1__pure_dual", "utc": "2026-11-28T14:57:54.990041+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 7.156244260258973}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:57:54.991647+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:58:04.114792+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 9.049198768101633}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:58:04.117145+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:58:16.465563+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 12.257932449690998}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261130__r1__pure_dual", "utc": "2026-11-28T14:58:16.468886+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261130__r1__pure_dual", "utc": "2026-11-28T14:58:29.033292+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 12.474052022211254}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261130__r1__lp_newton", "utc": "2026-11-28T14:58:29.036188+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261130__r1__lp_newton", "utc": "2026-11-28T14:58:29.567701+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.41843252116814256}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:58:29.571331+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:58:42.014010+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 12.342129389755428}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261131__r1__lp_newton", "utc": "2026-11-28T14:58:42.015906+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261131__r1__lp_newton", "utc": "2026-11-28T14:58:42.812203+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6783681190572679}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261131__r1__pure_dual", "utc": "2026-11-28T14:58:42.814390+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261131__r1__pure_dual", "utc": "2026-11-28T14:58:53.476464+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 10.606455758213997}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261132__r1__pure_dual", "utc": "2026-11-28T14:58:53.479145+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261132__r1__pure_dual", "utc": "2026-11-28T14:59:03.370064+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 9.836291803047061}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:59:03.371674+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:59:13.740856+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 10.287959026172757}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261132__r1__lp_newton", "utc": "2026-11-28T14:59:13.742529+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261132__r1__lp_newton", "utc": "2026-11-28T14:59:14.134577+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.31442526495084167}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261128__r1__pure_dual", "utc": "2026-11-28T14:59:14.136319+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261128__r1__pure_dual", "utc": "2026-11-28T14:59:14.786877+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6364589943550527}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261128__r1__lp_newton", "utc": "2026-11-28T14:59:14.788699+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261128__r1__lp_newton", "utc": "2026-11-28T14:59:14.812107+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.01467212988063693}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:59:14.813710+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:59:15.824693+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.9940014812164009}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261129__r1__lp_newton", "utc": "2026-11-28T14:59:15.828170+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261129__r1__lp_newton", "utc": "2026-11-28T14:59:15.866821+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.03377809002995491}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:59:15.868104+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T14:59:16.523552+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.643577859736979}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261129__r1__pure_dual", "utc": "2026-11-28T14:59:16.524908+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261129__r1__pure_dual", "utc": "2026-11-28T14:59:17.167334+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6309810257516801}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261130__r1__lp_newton", "utc": "2026-11-28T14:59:17.169256+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261130__r1__lp_newton", "utc": "2026-11-28T14:59:17.201277+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.02612032601609826}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261130__r1__pure_dual", "utc": "2026-11-28T14:59:17.202989+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261130__r1__pure_dual", "utc": "2026-11-28T14:59:17.753982+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.5382397267967463}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:59:17.756037+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T14:59:18.319903+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.550495863892138}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:59:18.321781+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T14:59:19.227375+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.8901786589995027}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261131__r1__pure_dual", "utc": "2026-11-28T14:59:19.228893+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261131__r1__pure_dual", "utc": "2026-11-28T14:59:20.044983+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.8010027930140495}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261131__r1__lp_newton", "utc": "2026-11-28T14:59:20.047309+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261131__r1__lp_newton", "utc": "2026-11-28T14:59:20.094506+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.042085529305040836}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:59:20.096298+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T14:59:20.842008+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.7293420727364719}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261132__r1__lp_newton", "utc": "2026-11-28T14:59:20.844909+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261132__r1__lp_newton", "utc": "2026-11-28T14:59:20.870396+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.019672456197440624}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261132__r1__pure_dual", "utc": "2026-11-28T14:59:20.871741+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261132__r1__pure_dual", "utc": "2026-11-28T14:59:21.432865+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.5486819590441883}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261128__r1__pure_dual", "utc": "2026-11-28T14:59:21.435479+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261128__r1__pure_dual", "utc": "2026-11-28T14:59:35.919788+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 14.402863148134202}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:59:35.921229+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T14:59:50.506709+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 14.505304023157805}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261128__r1__lp_newton", "utc": "2026-11-28T14:59:50.508705+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261128__r1__lp_newton", "utc": "2026-11-28T14:59:50.670495+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.12572891730815172}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261129__r1__pure_dual", "utc": "2026-11-28T14:59:50.672950+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261129__r1__pure_dual", "utc": "2026-11-28T15:00:02.482461+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 11.753167710732669}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261129__r1__lp_newton", "utc": "2026-11-28T15:00:02.484233+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261129__r1__lp_newton", "utc": "2026-11-28T15:00:02.666086+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.15013058576732874}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T15:00:02.667686+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T15:00:19.952882+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 17.205249995924532}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261130__r1__lp_newton", "utc": "2026-11-28T15:00:19.955869+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261130__r1__lp_newton", "utc": "2026-11-28T15:00:20.088315+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.11149350786581635}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T15:00:20.089905+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T15:00:41.525897+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 21.353465205058455}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261130__r1__pure_dual", "utc": "2026-11-28T15:00:41.527207+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261130__r1__pure_dual", "utc": "2026-11-28T15:01:04.831808+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 23.223356704227626}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261131__r1__lp_newton", "utc": "2026-11-28T15:01:04.834606+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261131__r1__lp_newton", "utc": "2026-11-28T15:01:05.051207+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.18722438858821988}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261131__r1__pure_dual", "utc": "2026-11-28T15:01:05.052774+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261131__r1__pure_dual", "utc": "2026-11-28T15:01:18.111993+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 13.003101266920567}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T15:01:18.113312+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T15:01:37.071297+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 18.874304696917534}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T15:01:37.074209+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T15:02:28.703919+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 51.468520522117615}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261132__r1__pure_dual", "utc": "2026-11-28T15:02:28.706043+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261132__r1__pure_dual", "utc": "2026-11-28T15:02:49.816805+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 21.016160137951374}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261132__r1__lp_newton", "utc": "2026-11-28T15:02:49.818585+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261132__r1__lp_newton", "utc": "2026-11-28T15:02:50.039935+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.2012268090620637}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T15:02:50.042371+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T15:03:50.202711+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.00890243705362}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261128__r1__lp_newton", "utc": "2026-11-28T15:03:50.204378+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261128__r1__lp_newton", "utc": "2026-11-28T15:03:50.465434+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.2137167863547802}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261128__r1__pure_dual", "utc": "2026-11-28T15:03:50.467599+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261128__r1__pure_dual", "utc": "2026-11-28T15:04:50.663633+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.00691767828539}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261129__r1__pure_dual", "utc": "2026-11-28T15:04:50.666896+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261129__r1__pure_dual", "utc": "2026-11-28T15:05:50.839235+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.01885957503691}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T15:05:50.841105+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261129__r1__guarded_hybrid", "utc": "2026-11-28T15:06:51.056781+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02211990626529}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261129__r1__lp_newton", "utc": "2026-11-28T15:06:51.058538+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261129__r1__lp_newton", "utc": "2026-11-28T15:06:51.274570+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.15780805330723524}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261130__r1__pure_dual", "utc": "2026-11-28T15:06:51.276958+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261130__r1__pure_dual", "utc": "2026-11-28T15:07:51.445927+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.020283153280616}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261130__r1__lp_newton", "utc": "2026-11-28T15:07:51.448093+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261130__r1__lp_newton", "utc": "2026-11-28T15:07:51.867942+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.3602289389818907}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T15:07:51.907882+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261130__r1__guarded_hybrid", "utc": "2026-11-28T15:08:52.151879+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.02407493488863}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261131__r1__lp_newton", "utc": "2026-11-28T15:08:52.156455+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261131__r1__lp_newton", "utc": "2026-11-28T15:08:52.602553+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.39424555003643036}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T15:08:52.605372+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261131__r1__guarded_hybrid", "utc": "2026-11-28T15:09:52.856913+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.03001912077889}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261131__r1__pure_dual", "utc": "2026-11-28T15:09:52.859579+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261131__r1__pure_dual", "utc": "2026-11-28T15:10:53.023349+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.00150057114661}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261132__r1__lp_newton", "utc": "2026-11-28T15:10:53.025478+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261132__r1__lp_newton", "utc": "2026-11-28T15:10:53.358130+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.29095798823982477}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261132__r1__pure_dual", "utc": "2026-11-28T15:10:53.360014+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261132__r1__pure_dual", "utc": "2026-11-28T15:11:53.514401+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.01562828477472}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T15:11:53.516222+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261132__r1__guarded_hybrid", "utc": "2026-11-28T15:12:53.708017+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 60.01894771819934}
+{"event": "start", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r2__pure_dual", "utc": "2026-11-28T15:12:53.712784+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r2__pure_dual", "utc": "2026-11-28T15:12:54.723433+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.9844815810211003}
+{"event": "start", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r2__lp_newton", "utc": "2026-11-28T15:12:54.725453+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r2__lp_newton", "utc": "2026-11-28T15:12:54.834110+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.06507179187610745}
+{"event": "start", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:12:54.836131+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:12:55.949169+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 1.079042315017432}
+{"event": "start", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r2__pure_dual", "utc": "2026-11-28T15:12:55.951467+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r2__pure_dual", "utc": "2026-11-28T15:12:56.328711+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.3655324662104249}
+{"event": "start", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r2__lp_newton", "utc": "2026-11-28T15:12:56.330312+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r2__lp_newton", "utc": "2026-11-28T15:12:56.385936+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.04422059375792742}
+{"event": "start", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:12:56.387462+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:12:56.826646+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.4245734098367393}
+{"event": "start", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r2__pure_dual", "utc": "2026-11-28T15:12:56.829878+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r2__pure_dual", "utc": "2026-11-28T15:12:59.362824+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.5067354748025537}
+{"event": "start", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:12:59.364491+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:13:02.104678+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.6987787862308323}
+{"event": "start", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r2__lp_newton", "utc": "2026-11-28T15:13:02.106504+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r2__lp_newton", "utc": "2026-11-28T15:13:02.260363+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.1082131857983768}
+{"event": "start", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:13:02.263281+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:13:11.180106+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 8.836701347958297}
+{"event": "start", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r2__pure_dual", "utc": "2026-11-28T15:13:11.182883+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r2__pure_dual", "utc": "2026-11-28T15:13:20.074902+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 8.832663758192211}
+{"event": "start", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r2__lp_newton", "utc": "2026-11-28T15:13:20.077940+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r2__lp_newton", "utc": "2026-11-28T15:13:20.576348+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.38702071411535144}
+{"event": "start", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r2__lp_newton", "utc": "2026-11-28T15:13:20.578504+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r2__lp_newton", "utc": "2026-11-28T15:13:20.602420+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.016602737829089165}
+{"event": "start", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:13:20.604773+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:13:21.599827+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.9748313748277724}
+{"event": "start", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r2__pure_dual", "utc": "2026-11-28T15:13:21.601349+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r2__pure_dual", "utc": "2026-11-28T15:13:22.329324+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6927726874127984}
+{"event": "start", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:13:22.332429+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r2__guarded_hybrid", "utc": "2026-11-28T15:13:36.007123+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 13.586378721054643}
+{"event": "start", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r2__lp_newton", "utc": "2026-11-28T15:13:36.008941+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r2__lp_newton", "utc": "2026-11-28T15:13:36.181436+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.1407521772198379}
+{"event": "start", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r2__pure_dual", "utc": "2026-11-28T15:13:36.183033+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r2__pure_dual", "utc": "2026-11-28T15:13:49.973500+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 13.704296191222966}
+{"event": "start", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r3__lp_newton", "utc": "2026-11-28T15:13:49.975473+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r3__lp_newton", "utc": "2026-11-28T15:13:50.101398+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.07063293596729636}
+{"event": "start", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:13:50.103345+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:13:51.358155+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 1.219108385965228}
+{"event": "start", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r3__pure_dual", "utc": "2026-11-28T15:13:51.360077+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__fhyz2009_m10_n200_s20261128__r3__pure_dual", "utc": "2026-11-28T15:13:52.351552+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.9675773279741406}
+{"event": "start", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r3__lp_newton", "utc": "2026-11-28T15:13:52.353111+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r3__lp_newton", "utc": "2026-11-28T15:13:52.407042+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.041906910948455334}
+{"event": "start", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:13:52.408606+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:13:52.841190+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.41773078218102455}
+{"event": "start", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r3__pure_dual", "utc": "2026-11-28T15:13:52.842736+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m10_n40_s20261128__r3__pure_dual", "utc": "2026-11-28T15:13:53.209400+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.35664507281035185}
+{"event": "start", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:13:53.211143+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:13:55.999611+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.750255730934441}
+{"event": "start", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r3__lp_newton", "utc": "2026-11-28T15:13:56.001339+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r3__lp_newton", "utc": "2026-11-28T15:13:56.149714+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.10935631301254034}
+{"event": "start", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r3__pure_dual", "utc": "2026-11-28T15:13:56.151337+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m20_n80_s20261128__r3__pure_dual", "utc": "2026-11-28T15:13:58.393925+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 2.216797894332558}
+{"event": "start", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r3__pure_dual", "utc": "2026-11-28T15:13:58.395659+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r3__pure_dual", "utc": "2026-11-28T15:14:06.728155+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 8.278248190879822}
+{"event": "start", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r3__lp_newton", "utc": "2026-11-28T15:14:06.730576+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r3__lp_newton", "utc": "2026-11-28T15:14:07.167148+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.3686615158803761}
+{"event": "start", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:14:07.168848+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__dense_feasible_m30_n120_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:14:16.386102+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 9.135939360130578}
+{"event": "start", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:14:16.387873+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:14:17.362713+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.956326519139111}
+{"event": "start", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r3__pure_dual", "utc": "2026-11-28T15:14:17.364135+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r3__pure_dual", "utc": "2026-11-28T15:14:18.008503+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.6342812539078295}
+{"event": "start", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r3__lp_newton", "utc": "2026-11-28T15:14:18.009964+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m10_n40_s20261128__r3__lp_newton", "utc": "2026-11-28T15:14:18.032917+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.01447738567367196}
+{"event": "start", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r3__lp_newton", "utc": "2026-11-28T15:14:18.035773+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r3__lp_newton", "utc": "2026-11-28T15:14:18.189576+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.11987900221720338}
+{"event": "start", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r3__pure_dual", "utc": "2026-11-28T15:14:18.191092+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r3__pure_dual", "utc": "2026-11-28T15:14:32.934457+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 14.665140321943909}
+{"event": "start", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:14:32.936291+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "repeat__designed_degenerate_m20_n80_s20261128__r3__guarded_hybrid", "utc": "2026-11-28T15:14:45.932879+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 12.920738400891423}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__r1__pure_dual", "utc": "2026-11-28T15:14:45.941689+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__r1__pure_dual", "utc": "2026-11-28T15:16:37.134991+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 110.99375054426491}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__r1__lp_newton", "utc": "2026-11-28T15:16:37.138735+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__r1__lp_newton", "utc": "2026-11-28T15:16:40.797559+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 3.2837567548267543}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T15:16:40.802063+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T15:18:59.185424+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 138.0982542708516}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__r1__lp_newton", "utc": "2026-11-28T15:18:59.195275+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__r1__lp_newton", "utc": "2026-11-28T15:19:41.468658+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 41.21943661617115}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T15:19:41.476657+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T15:22:41.808472+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 180.08643838902935}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__r1__pure_dual", "utc": "2026-11-28T15:22:41.816628+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__r1__pure_dual", "utc": "2026-11-28T15:25:42.032993+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 180.02033497206867}
+{"event": "start", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__r1__lp_newton", "utc": "2026-11-28T15:25:42.036680+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__r1__lp_newton", "utc": "2026-11-28T15:25:42.178491+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 0.11548781814053655}
+{"event": "start", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__r1__pure_dual", "utc": "2026-11-28T15:25:42.179429+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__r1__pure_dual", "utc": "2026-11-28T15:27:23.184814+00:00", "session": "20261128T140705391368Z", "status": "completed", "wall_s": 100.90055578295141}
+{"event": "start", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T15:27:23.186424+00:00", "session": "20261128T140705391368Z"}
+{"event": "finish", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__r1__guarded_hybrid", "utc": "2026-11-28T15:30:23.459371+00:00", "session": "20261128T140705391368Z", "status": "time_limit", "wall_s": 180.02614994486794}

@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Independent conditioning diagnostics. Each row contains three dimensions ($n=4,16,40$). Entries are $a\,(u)$ out of three runs: $a$ normal returns passing all independent checks, and $u$ normal returns failing at least one independent check. Other outcomes are failures or time limits.}
+\label{tab:conditioning}
+\begin{tabular}{llrrr}
+\toprule
+Transformation & Parameter & Guarded & Dual & Newton\\
+\midrule
+Canonical & -- & 3 (0) & 3 (0) & 3 (0)\\
+Near-dependent & $k=0$ & 3 (0) & 3 (0) & 3 (0)\\
+Near-dependent & $k=10$ & 3 (0) & 3 (0) & 1 (2)\\
+Near-dependent & $k=20$ & 3 (0) & 3 (0) & 0 (2)\\
+Near-dependent & $k=26$ & 1 (0) & 1 (0) & 0 (3)\\
+Near-dependent & $k=30$ & 0 (3) & 0 (2) & 0 (3)\\
+Near-dependent & $k=34$ & 0 (3) & 0 (3) & 0 (3)\\
+Near-dependent & $k=40$ & 0 (3) & 0 (3) & 0 (3)\\
+Near-dependent & $k=46$ & 0 (3) & 0 (3) & 0 (3)\\
+Near-dependent & $k=50$ & 0 (3) & 0 (3) & 0 (3)\\
+Row-scaled & $e=10$ & 3 (0) & 3 (0) & 0 (1)\\
+Row-scaled & $e=20$ & 3 (0) & 3 (0) & 0 (1)\\
+Row-scaled & $e=30$ & 0 (0) & 0 (0) & 0 (0)\\
+Row-scaled & $e=40$ & 0 (3) & 0 (3) & 0 (3)\\
+Redundant & -- & 3 (0) & 3 (0) & 3 (0)\\
+\bottomrule
+\end{tabular}
+\end{table}

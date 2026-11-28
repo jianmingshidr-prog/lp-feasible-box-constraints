@@ -1,0 +1,96 @@
+{
+  "method": "lp_newton",
+  "solver_status": "numerical_failure",
+  "status": "numerical_failure",
+  "error": "Wolfe repeated oracle column, gap=0.000244",
+  "started_utc": "2026-11-28T15:30:47.582032+00:00",
+  "wall_limit_s": 10.0,
+  "wall_s": 0.002308913040906191,
+  "cpu_s": 0.0022900000000003473,
+  "reference_objective": 9.84375,
+  "terminal_point": null,
+  "passes_primal_checks": false,
+  "passes_accuracy_checks": false,
+  "successful": false,
+  "metrics": {
+    "lp_calls_attempted": 0,
+    "lp_calls_completed": 0,
+    "phase_i_lp_wall_s": 0.0,
+    "master_lp_wall_s": 0.0,
+    "lp_wall_s": 0.0,
+    "lp_simplex_iterations_completed": 0,
+    "box_oracle_calls": 8,
+    "box_oracle_wall_s": 0.00010009296238422394,
+    "box_oracle_calls_by_context": {
+      "initial_box_upper_bound": 1,
+      "wolfe_initialization": 1,
+      "wolfe_pricing": 6
+    },
+    "box_oracle_wall_s_by_context": {
+      "initial_box_upper_bound": 3.0689407140016556e-05,
+      "wolfe_initialization": 1.0502059012651443e-05,
+      "wolfe_pricing": 5.890149623155594e-05
+    },
+    "geometry_calls": 0,
+    "geometry_wall_s": 0.0,
+    "newton_iterations_started": 1,
+    "completed_projections": 0,
+    "projection_wall_s": 0.002158507239073515,
+    "completed_wolfe_major": 0,
+    "completed_wolfe_minor": 0,
+    "completed_projection_oracle_calls": 0
+  },
+  "lp_trace": [],
+  "projection_trace": [],
+  "newton_target_trace": [
+    {
+      "iteration": 1,
+      "target": [
+        1572864.0,
+        7.152557373046875e-07,
+        1572864.0,
+        7.152557373046875e-07,
+        1572864.0,
+        7.152557373046875e-07,
+        1572864.0,
+        7.152557373046875e-07,
+        15.3125
+      ],
+      "completed": false
+    }
+  ],
+  "newton_returned_counts": {},
+  "newton_returned_history": [],
+  "terminal_role": "latest_completed_projection_not_certified_feasible",
+  "hybrid_state": null,
+  "final_master_support": null,
+  "study": "conditioning_v2",
+  "case_id": "scale_n16_p20",
+  "case_metadata": {
+    "case_id": "scale_n16_p20",
+    "n": 16,
+    "m": 8,
+    "blocks": 4,
+    "family": "scale",
+    "exponent": 20,
+    "numeric_row_rank": 8,
+    "exact_row_rank": 8,
+    "rank_absolute_tolerance": 7.450580596923828e-09,
+    "sigma_max": 2097152.0,
+    "sigma_min": 2.132480599880018e-06,
+    "row_condition_number": 983433096703.4327,
+    "condition_note": "Ratio of numerical extreme singular values; exact full row rank is independently certified.",
+    "input": "inputs/scale_n16_p20.npz",
+    "input_sha256": "ba243c978100488491f2e6901bfa2473b92818e91fc3eea1a004130a35c9c3a8",
+    "certificate": "inputs/scale_n16_p20_certificate.json",
+    "certificate_sha256": "b1ffcdb1c7d3302b0890f84fd7a27239a5e53b350b3269888b864024506afa0a",
+    "independent_optimal_value": 9.84375
+  },
+  "independent_check": {
+    "available": false,
+    "independently_accurate": false
+  },
+  "solver_declared_completion_but_independent_failure": false,
+  "input_sha256": "ba243c978100488491f2e6901bfa2473b92818e91fc3eea1a004130a35c9c3a8",
+  "certificate_sha256": "b1ffcdb1c7d3302b0890f84fd7a27239a5e53b350b3269888b864024506afa0a"
+}

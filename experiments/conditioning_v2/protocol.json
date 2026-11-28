@@ -1,0 +1,86 @@
+{
+  "study": "controlled_conditioning_diagnostics_v2",
+  "case_count": 45,
+  "methods": [
+    "guarded_hybrid",
+    "pure_dual",
+    "lp_newton"
+  ],
+  "dimensions_n": [
+    4,
+    16,
+    40
+  ],
+  "near_dependence_powers_k": [
+    0,
+    10,
+    20,
+    26,
+    30,
+    34,
+    40,
+    46,
+    50
+  ],
+  "row_scaling_powers_e": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "canonical_controls": 3,
+  "near_dependence_cases": 27,
+  "row_scaling_cases": 12,
+  "redundant_row_cases": 3,
+  "canonical_block": {
+    "A": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        -1,
+        2
+      ]
+    ],
+    "b": [
+      1.5,
+      0.75
+    ],
+    "c": [
+      1,
+      2,
+      -1,
+      0.5
+    ],
+    "x_star": [
+      0.75,
+      0.75,
+      0,
+      0
+    ],
+    "interior_witness": [
+      0.625,
+      0.625,
+      0.125,
+      0.125
+    ]
+  },
+  "block_weights": "1+j/16 for block index j=0,...,n/4-1; each block cost is multiplied by that weight.",
+  "near_transform": "r2 <- r1 + 2^(-k) r2, right-hand side transformed identically; r1 retained.",
+  "scale_transform": "r1 <- 2^e r1, r2 <- 2^(-e) r2, right-hand sides transformed identically.",
+  "redundancy_transform": "Each block includes r1,r2,2*r1,-r2; exact rank is n/2, while m=n.",
+  "independent_reference": "Exact rational primal feasibility and box-dual upper-bound equality for every stored binary64 input.",
+  "independent_acceptance_tolerance": 1e-07,
+  "independent_acceptance": "Absolute normalized objective error, canonical-coordinate scaled equality residual, and box violation all <=1e-7. Original residuals and solver statuses are also retained.",
+  "diagnostic_wall_limit_seconds": 10.0,
+  "comparative_timing_claim": false,
+  "execution_policy": "Sequential diagnostic runs after matched timing study; one attempt per method/case; no raw result is replaced by a reformulated solve.",
+  "conditioning_treatment": "No row conditioning is silently applied to a solver. Canonical controls are separate equivalent formulations. The known transformation is used only for independent post-run residual checks.",
+  "scope": "Small structured exact-certificate stress family; not a general-purpose robustness certification or application-LP benchmark.",
+  "generator_sha256": "8e58c58a5f3083a679ec9006687f0f1df1474b4bcf96ebf3abe4e9df7a23df49"
+}

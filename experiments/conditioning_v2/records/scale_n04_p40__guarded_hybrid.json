@@ -1,0 +1,339 @@
+{
+  "method": "guarded_hybrid",
+  "solver_status": "completed",
+  "status": "accuracy_failure",
+  "error": "",
+  "started_utc": "2026-11-28T15:30:44.309357+00:00",
+  "wall_limit_s": 10.0,
+  "wall_s": 0.02734460262581706,
+  "cpu_s": 0.026484000000000174,
+  "reference_objective": 2.25,
+  "terminal_point": {
+    "x": [
+      0.5,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "all_finite": true,
+    "objective": 2.5,
+    "scaled_equality_residual": 1.3786343542542101e-25,
+    "bound_violation": 0.0,
+    "relative_reference_gap": 0.07692307692307693
+  },
+  "passes_primal_checks": true,
+  "passes_accuracy_checks": false,
+  "successful": false,
+  "metrics": {
+    "lp_calls_attempted": 5,
+    "lp_calls_completed": 5,
+    "phase_i_lp_wall_s": 0.004457417875528336,
+    "master_lp_wall_s": 0.01972868526354432,
+    "lp_wall_s": 0.024186103139072657,
+    "lp_simplex_iterations_completed": 8,
+    "box_oracle_calls": 5,
+    "box_oracle_wall_s": 5.079386755824089e-05,
+    "box_oracle_calls_by_context": {
+      "initial_box_upper_bound": 1,
+      "dual_pricing": 4
+    },
+    "box_oracle_wall_s_by_context": {
+      "initial_box_upper_bound": 9.736046195030212e-06,
+      "dual_pricing": 4.105782136321068e-05
+    },
+    "geometry_calls": 4,
+    "geometry_wall_s": 0.0019096806645393372,
+    "newton_iterations_started": 0,
+    "completed_projections": 0,
+    "projection_wall_s": 0.0,
+    "completed_wolfe_major": 0,
+    "completed_wolfe_minor": 0,
+    "completed_projection_oracle_calls": 0
+  },
+  "lp_trace": [
+    {
+      "call": 1,
+      "stage": "phase_i",
+      "variables": 8,
+      "completed": true,
+      "simplex_iterations": 1,
+      "objective_min": -6.821210263296962e-13,
+      "wall_s": 0.004457417875528336
+    },
+    {
+      "call": 2,
+      "stage": "master",
+      "variables": 2,
+      "completed": true,
+      "simplex_iterations": 0,
+      "objective_min": 0.0,
+      "wall_s": 0.005390928126871586
+    },
+    {
+      "call": 3,
+      "stage": "master",
+      "variables": 3,
+      "completed": true,
+      "simplex_iterations": 2,
+      "objective_min": -1.2500000000000002,
+      "wall_s": 0.005640033166855574
+    },
+    {
+      "call": 4,
+      "stage": "master",
+      "variables": 4,
+      "completed": true,
+      "simplex_iterations": 2,
+      "objective_min": -2.375,
+      "wall_s": 0.004357081837952137
+    },
+    {
+      "call": 5,
+      "stage": "master",
+      "variables": 5,
+      "completed": true,
+      "simplex_iterations": 3,
+      "objective_min": -2.5,
+      "wall_s": 0.004340642131865025
+    }
+  ],
+  "projection_trace": [],
+  "newton_target_trace": [],
+  "newton_returned_counts": {},
+  "newton_returned_history": [],
+  "terminal_role": "last_accepted_incumbent_not_certified_optimal",
+  "hybrid_state": {
+    "algorithm3_iterations": 4,
+    "algorithm4_calls": 4,
+    "master_solves_attempted": 4,
+    "master_solves_completed": 4,
+    "geometric_additions": 0,
+    "dual_additions": 3,
+    "zero_gain_additions": 0,
+    "guard_activations": {
+      "compressed_point_not_preserved": 4
+    },
+    "master_trace": [
+      {
+        "master_solve": 1,
+        "outer_iteration": 0,
+        "algorithm4_calls_so_far": 0,
+        "cumulative_pool_size": 2,
+        "positive_weight_support_size": 2,
+        "objective": -0.0,
+        "scaled_equality_residual": 4.135903062762631e-25,
+        "bound_violation": 0.0
+      },
+      {
+        "master_solve": 2,
+        "outer_iteration": 1,
+        "algorithm4_calls_so_far": 1,
+        "cumulative_pool_size": 3,
+        "positive_weight_support_size": 2,
+        "objective": 1.2500000000000002,
+        "scaled_equality_residual": 8.271806125525262e-25,
+        "bound_violation": 0.0
+      },
+      {
+        "master_solve": 3,
+        "outer_iteration": 2,
+        "algorithm4_calls_so_far": 2,
+        "cumulative_pool_size": 4,
+        "positive_weight_support_size": 2,
+        "objective": 2.375,
+        "scaled_equality_residual": 4.135903062762631e-25,
+        "bound_violation": 0.0
+      },
+      {
+        "master_solve": 4,
+        "outer_iteration": 3,
+        "algorithm4_calls_so_far": 3,
+        "cumulative_pool_size": 5,
+        "positive_weight_support_size": 2,
+        "objective": 2.5,
+        "scaled_equality_residual": 1.3786343542542101e-25,
+        "bound_violation": 0.0
+      }
+    ],
+    "support_trace": [
+      {
+        "outer_iteration": 1,
+        "cumulative_pool_size": 2,
+        "positive_weight_support_size": 2,
+        "compressed_support_size": 1,
+        "guards_triggered": [
+          "compressed_point_not_preserved"
+        ],
+        "weight_sum_error": 0.0,
+        "negative_weight_violation": 0.0,
+        "compressed_equality_residual": 0.3333333333331312,
+        "compressed_objective_error": 0.5
+      },
+      {
+        "outer_iteration": 2,
+        "cumulative_pool_size": 3,
+        "positive_weight_support_size": 2,
+        "compressed_support_size": 1,
+        "guards_triggered": [
+          "compressed_point_not_preserved"
+        ],
+        "weight_sum_error": 0.0,
+        "negative_weight_violation": 0.0,
+        "compressed_equality_residual": 0.3333333333331312,
+        "compressed_objective_error": 0.3333333333333334
+      },
+      {
+        "outer_iteration": 3,
+        "cumulative_pool_size": 4,
+        "positive_weight_support_size": 2,
+        "compressed_support_size": 1,
+        "guards_triggered": [
+          "compressed_point_not_preserved"
+        ],
+        "weight_sum_error": 0.0,
+        "negative_weight_violation": 0.0,
+        "compressed_equality_residual": 0.3333333333331312,
+        "compressed_objective_error": 0.1111111111111111
+      },
+      {
+        "outer_iteration": 4,
+        "cumulative_pool_size": 5,
+        "positive_weight_support_size": 2,
+        "compressed_support_size": 1,
+        "guards_triggered": [
+          "compressed_point_not_preserved"
+        ],
+        "weight_sum_error": 0.0,
+        "negative_weight_violation": 0.0,
+        "compressed_equality_residual": 0.3333333333331312,
+        "compressed_objective_error": 0.14285714285714285
+      }
+    ],
+    "safeguard_trace": [
+      {
+        "call": 1,
+        "outer_iteration": 1,
+        "pool_size_on_entry": 2,
+        "reason": "geometric_guard"
+      },
+      {
+        "call": 2,
+        "outer_iteration": 2,
+        "pool_size_on_entry": 3,
+        "reason": "geometric_guard"
+      },
+      {
+        "call": 3,
+        "outer_iteration": 3,
+        "pool_size_on_entry": 4,
+        "reason": "geometric_guard"
+      },
+      {
+        "call": 4,
+        "outer_iteration": 4,
+        "pool_size_on_entry": 5,
+        "reason": "geometric_guard"
+      }
+    ],
+    "rejected_master_trace": [],
+    "initial_pool_size": 2,
+    "current_pool_size": 5,
+    "last_solved_pool_size": 5,
+    "max_iterate_scaled_equality_residual": 8.271806125525262e-25,
+    "max_iterate_bound_violation": 0.0,
+    "geometry_skipped_iterations": 0,
+    "certificate": "dual",
+    "certified_objective_upper_bound": 2.5,
+    "certified_objective_gap": 0
+  },
+  "final_master_support": {
+    "pool_indices": [
+      3,
+      4
+    ],
+    "vertices": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "pool_size": 5
+  },
+  "last_master_dual": {
+    "pi": [
+      9.094947017729282e-13,
+      0.0
+    ],
+    "alpha": 1.0,
+    "box_upper_bound": 2.5
+  },
+  "study": "conditioning_v2",
+  "case_id": "scale_n04_p40",
+  "case_metadata": {
+    "case_id": "scale_n04_p40",
+    "n": 4,
+    "m": 2,
+    "blocks": 1,
+    "family": "scale",
+    "exponent": 40,
+    "numeric_row_rank": 1,
+    "exact_row_rank": 2,
+    "rank_absolute_tolerance": 0.001953125,
+    "sigma_max": 2199023255552.0,
+    "sigma_min": 2.033691978340166e-12,
+    "row_condition_number": 1.0812961249651838e+24,
+    "condition_note": "Ratio of numerical extreme singular values; exact full row rank is independently certified.",
+    "input": "inputs/scale_n04_p40.npz",
+    "input_sha256": "c9c24285b86bb96d9b9bcabffe84871ccbe619b677c5932931d2c2aa7288a99f",
+    "certificate": "inputs/scale_n04_p40_certificate.json",
+    "certificate_sha256": "9122c96320eef526510a38fb29fbe8d5dc68766a03d78dc5a517c9b465b53685",
+    "independent_optimal_value": 2.25
+  },
+  "independent_check": {
+    "available": true,
+    "finite": true,
+    "objective_exact_rational": "5/2",
+    "objective_float": 2.5,
+    "optimal_value_exact_rational": "9/4",
+    "independent_relative_objective_error": 0.07692307692307693,
+    "original_scaled_equality_residual_exactly_evaluated": 1.3786343542542101e-25,
+    "original_row_residuals": [
+      0.0,
+      2.2737367544323206e-13
+    ],
+    "row_norm_scaled_residuals": [
+      0.0,
+      0.05263157894736842
+    ],
+    "max_row_norm_scaled_residual": 0.05263157894736842,
+    "canonical_residuals": [
+      0.0,
+      0.25
+    ],
+    "canonical_scaled_residuals": [
+      0.0,
+      0.14285714285714285
+    ],
+    "max_canonical_scaled_equality_residual": 0.14285714285714285,
+    "bound_violation_exactly_evaluated": 0.0,
+    "passes_independent_objective": false,
+    "passes_independent_canonical_feasibility": false,
+    "independently_accurate": false,
+    "metric_note": "All dot products and row recovery identities are evaluated as Fractions of the actual binary64 inputs and returned coordinates. Tolerances are applied after exact residual calculation."
+  },
+  "solver_declared_completion_but_independent_failure": true,
+  "input_sha256": "c9c24285b86bb96d9b9bcabffe84871ccbe619b677c5932931d2c2aa7288a99f",
+  "certificate_sha256": "9122c96320eef526510a38fb29fbe8d5dc68766a03d78dc5a517c9b465b53685"
+}

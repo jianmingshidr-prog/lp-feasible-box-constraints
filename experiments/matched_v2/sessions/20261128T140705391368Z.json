@@ -1,0 +1,43 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:22) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "platform": "macOS-26.7-x86_64-i386-64bit",
+  "machine": "x86_64",
+  "logical_cpus": 16,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "lp_options": {
+    "primal_feasibility_tolerance": 1e-09,
+    "dual_feasibility_tolerance": 1e-09,
+    "threads": 1
+  },
+  "run_started_utc": "2026-11-28T14:07:05.342611+00:00",
+  "source_sha256": {
+    "benchmark.py": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+    "supplementary_hybrid.py": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+    "matched_v2/matched_driver.py": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287"
+  },
+  "protocol_sha256": "f7ca3709b0dbad4e253d9fde1df38dfe37f0c7146ced6c52fe787256e1826520",
+  "warmup": [
+    {
+      "method": "guarded_hybrid",
+      "status": "completed",
+      "wall_s": 0.023765476886183023
+    },
+    {
+      "method": "pure_dual",
+      "status": "completed",
+      "wall_s": 0.020852779038250446
+    },
+    {
+      "method": "lp_newton",
+      "status": "completed",
+      "wall_s": 0.001121987123042345
+    }
+  ]
+}
