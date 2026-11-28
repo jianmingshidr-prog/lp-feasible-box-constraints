@@ -1,0 +1,16 @@
+{
+  "instances": 60,
+  "hybrid_status_counts": {
+    "completed": 35,
+    "time_limit": 25
+  },
+  "newton_status_counts": {
+    "ok": 56,
+    "numerical_failure": 3,
+    "timeout": 1
+  },
+  "hybrid_feasible_terminal_points": 60,
+  "all_inputs_full_row_rank": true,
+  "hybrid_guard_events": {},
+  "algorithm4_calls_total": 1108
+}

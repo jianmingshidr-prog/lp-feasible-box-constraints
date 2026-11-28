@@ -1,0 +1,18 @@
+{
+  "instances": 60,
+  "original_timing_records_unchanged": true,
+  "frozen_source_unchanged": true,
+  "all_reference_vectors_validated": true,
+  "all_incumbent_vectors_and_roles_validated": true,
+  "iteration_safeguard_and_working_set_counts_validated": true,
+  "status_counts": {
+    "completed": 35,
+    "time_limit": 25
+  },
+  "feasible_terminal_points": 60,
+  "max_completed_relative_objective_error": 2.5698596475325305e-13,
+  "total_algorithm4_calls": 1108,
+  "guard_activation_totals": {},
+  "closed_form_checks": 25,
+  "max_closed_form_relative_error": 2.571981744681608e-13
+}

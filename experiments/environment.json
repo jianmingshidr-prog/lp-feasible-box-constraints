@@ -1,0 +1,31 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:22) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "platform": "macOS-26.7-x86_64-i386-64bit",
+  "machine": "x86_64",
+  "processor": "i386",
+  "logical_cpus": 16,
+  "date_local": "2026-11-28",
+  "timing": "time.process_time and time.perf_counter; one measured completed attempt per method per instance; verification warmup; alternating algorithm order; instance generation excluded; phase I included; run resumed after external interruption (see interruption.json)",
+  "lp_method": "scipy.optimize.linprog highs-ds",
+  "lp_options": {
+    "primal_feasibility_tolerance": 1e-09,
+    "dual_feasibility_tolerance": 1e-09,
+    "threads": 1
+  },
+  "per_run_wall_limit_s": 60.0,
+  "source_sha256": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+  "resume_driver_sha256": "35a2e1037aaf0e4573a18e1020d3987ac2760df15cc8ca7aa1dd9af91601345e",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "cpu_model": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+  "hardware_model": "MacBookPro16,1",
+  "memory_bytes": 68719476736,
+  "memory_gib": 64,
+  "provenance": "sysctl -n machdep.cpu.brand_string hw.model hw.ncpu hw.memsize, queried 2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "record_kind": "supplementary_guarded_replay",
+  "not_original_timing_run": true,
+  "differences_from_frozen_run": [
+    "Instrumentation saves actual solution/incumbent vectors, outer iterations, safeguard invocations, active support and cumulative pool traces.",
+    "Compressed support is checked for convex weights, equality/objective preservation and row-scaled SVD rank.",
+    "Affine differences are formed before applying M; nonfinite, nearzero, poorly orthogonal or invalidly oriented directions bypass geometric pricing and use the full-pool dual safeguard.",
+    "Materially inconsistent objective upper bounds are rejected."
+  ],
+  "guard_thresholds": {
+    "weight_sum": 1e-10,
+    "negative_weight": 1e-12,
+    "compressed_equality": 1e-08,
+    "compressed_objective": 1e-08,
+    "rank_relative": 1e-11,
+    "lstsq_rcond": 1e-12,
+    "orthogonality": 1e-08,
+    "zero_direction": 1e-12,
+    "orientation": 1e-12,
+    "objective_stopping": 1e-08,
+    "strict_improvement": 1e-09
+  },
+  "wall_limit_seconds": 60.0,
+  "frozen_benchmark_sha256": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+  "supplementary_driver_sha256": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+  "original_results_sha256": "d578473548d0dc7ebfe2c8f8291801243ca9a53db5f5add23e7b0e465e30dd6e",
+  "meaning_algorithm3_iterations": "Number of entered outer cycles, including the final certificate cycle and any unfinished cycle.",
+  "meaning_algorithm4_calls": "Number of entries into the full-pool dual safeguard, not number of dual column additions.",
+  "coefficient_rank_rule": "SVD of A with absolute tolerance max(m,n)*machine_epsilon*sigma_max(A); singular extrema and row condition number saved per instance.",
+  "working_sets": "Master trace contains every completed master pool size and positive weight support size; support trace contains every attempted compressed active set and geometric guard result.",
+  "failed_run_solution": "Latest completed feasible master incumbent, or Phase I point if no master completed; never labeled optimal without certificate.",
+  "checkpoint_policy": "Atomic partial checkpoint at most five seconds apart at solver/iteration boundaries and on every terminal outcome; completed instance records skipped on resumption.",
+  "timing_policy": "Diagnostic elapsed time only; do not substitute these values into original comparative timing tables.",
+  "parallel_execution": "May run concurrently with separate Newton diagnostic replay; no comparative timings are claimed."
+}

@@ -1,0 +1,7 @@
+Independent near-dependence stress audit
+
+With zero-based coordinates, the intended exact equations are sum(x)=1.4 and x_1-x_2+2*x_3=0.9. The latter follows by subtracting the two printed rows and dividing by 1e-8. Substituting into c^T x gives 2.3-x_2-2.5*x_3. Since x_2,x_3>=0, the exact optimum is 2.3, attained by (0.5,0.9,0,0).
+
+An exact rational audit of the generated binary64 A and b gives optimum 2.299999991118216. The original saved guarded output has objective 2.399999999; its independent relative objective error is 0.03030303277, despite normalized equality residual 4.16667e-10 and zero reported difference from the shared HiGHS reference. Its residual in the normalized second equation is 0.1000000089.
+
+The separate preconditioned variant uses exact-rational row subtraction and normalization, followed by conversion to binary64. Guarded and direct solvers return objectives 2.299999991118216 and 2.299999991118216, respectively, both passing the independent objective check. These new diagnostic results do not replace the original stress outcome or the original benchmark timings. The failed raw stress case demonstrates a limitation of shared-solver validation and of geometric safeguards alone on poorly conditioned equality systems.

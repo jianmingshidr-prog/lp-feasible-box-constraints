@@ -1,0 +1,315 @@
+{
+  "total_records": 180,
+  "instances": 60,
+  "source_hash_verified": true,
+  "all_expected_unique_keys_verified": true,
+  "all_saved_inputs_match_generators": true,
+  "independent_closed_form_checks": [
+    {
+      "instance": "designed_degenerate_m10_n40_s20261128",
+      "method": "highs_ds",
+      "closed_form_optimum": 34.06829029238982,
+      "reported_objective": 34.068290292389825,
+      "relative_error": 2.0261687405795638e-16
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261128",
+      "method": "hybrid",
+      "closed_form_optimum": 34.06829029238982,
+      "reported_objective": 34.06829029239033,
+      "relative_error": 1.4588414932172858e-14
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261128",
+      "method": "lp_newton",
+      "closed_form_optimum": 34.06829029238982,
+      "reported_objective": 34.06829029238982,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261129",
+      "method": "highs_ds",
+      "closed_form_optimum": 30.8842298521375,
+      "reported_objective": 30.884229852137494,
+      "relative_error": 2.228508385039339e-16
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261129",
+      "method": "lp_newton",
+      "closed_form_optimum": 30.8842298521375,
+      "reported_objective": 30.8842298521375,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261129",
+      "method": "hybrid",
+      "closed_form_optimum": 30.8842298521375,
+      "reported_objective": 30.88422985213751,
+      "relative_error": 2.228508385039339e-16
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261130",
+      "method": "highs_ds",
+      "closed_form_optimum": 32.69242072033034,
+      "reported_objective": 32.69242072033034,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261130",
+      "method": "hybrid",
+      "closed_form_optimum": 32.69242072033034,
+      "reported_objective": 32.692420720330375,
+      "relative_error": 1.054454860424071e-15
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261130",
+      "method": "lp_newton",
+      "closed_form_optimum": 32.69242072033034,
+      "reported_objective": 32.69242072033034,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261131",
+      "method": "highs_ds",
+      "closed_form_optimum": 32.48304464143266,
+      "reported_objective": 32.48304464143266,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261131",
+      "method": "lp_newton",
+      "closed_form_optimum": 32.48304464143266,
+      "reported_objective": 32.48304464143266,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261131",
+      "method": "hybrid",
+      "closed_form_optimum": 32.48304464143266,
+      "reported_objective": 32.48304464142406,
+      "relative_error": 2.5698596475325305e-13
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261132",
+      "method": "highs_ds",
+      "closed_form_optimum": 31.441303378662617,
+      "reported_objective": 31.441303378662617,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261132",
+      "method": "hybrid",
+      "closed_form_optimum": 31.441303378662617,
+      "reported_objective": 31.441303378662653,
+      "relative_error": 1.0951205126786618e-15
+    },
+    {
+      "instance": "designed_degenerate_m10_n40_s20261132",
+      "method": "lp_newton",
+      "closed_form_optimum": 31.441303378662617,
+      "reported_objective": 31.441303378662617,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261128",
+      "method": "highs_ds",
+      "closed_form_optimum": 65.95965684532406,
+      "reported_objective": 65.95965684532406,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261128",
+      "method": "hybrid",
+      "closed_form_optimum": 65.95965684532406,
+      "reported_objective": 65.95965684532408,
+      "relative_error": 2.1223010070121617e-16
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261128",
+      "method": "lp_newton",
+      "closed_form_optimum": 65.95965684532406,
+      "reported_objective": 65.95965684533554,
+      "relative_error": 1.7148192136658265e-13
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261129",
+      "method": "highs_ds",
+      "closed_form_optimum": 62.01761183610702,
+      "reported_objective": 62.01761183610701,
+      "relative_error": 2.2550608157225743e-16
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261129",
+      "method": "lp_newton",
+      "closed_form_optimum": 62.01761183610702,
+      "reported_objective": 62.017611836112295,
+      "relative_error": 8.36627562633075e-14
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261129",
+      "method": "hybrid",
+      "closed_form_optimum": 62.01761183610702,
+      "reported_objective": 62.01761183610924,
+      "relative_error": 3.5178948725272154e-14
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261130",
+      "method": "highs_ds",
+      "closed_form_optimum": 63.66508067524737,
+      "reported_objective": 63.665080675247374,
+      "relative_error": 1.0988043753142385e-16
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261130",
+      "method": "hybrid",
+      "closed_form_optimum": 63.66508067524737,
+      "reported_objective": 63.66508067524737,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261130",
+      "method": "lp_newton",
+      "closed_form_optimum": 63.66508067524737,
+      "reported_objective": 63.66508067524737,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261131",
+      "method": "highs_ds",
+      "closed_form_optimum": 65.18441521969233,
+      "reported_objective": 65.18441521969233,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261131",
+      "method": "lp_newton",
+      "closed_form_optimum": 65.18441521969233,
+      "reported_objective": 65.18441521969231,
+      "relative_error": 2.1471602745193926e-16
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261131",
+      "method": "hybrid",
+      "closed_form_optimum": 65.18441521969233,
+      "reported_objective": 65.18441521969147,
+      "relative_error": 1.2882961647116355e-14
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261132",
+      "method": "highs_ds",
+      "closed_form_optimum": 60.652509278157574,
+      "reported_objective": 60.652509278157595,
+      "relative_error": 3.457488157802362e-16
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261132",
+      "method": "hybrid",
+      "closed_form_optimum": 60.652509278157574,
+      "reported_objective": 60.65250927815761,
+      "relative_error": 5.762480263003936e-16
+    },
+    {
+      "instance": "designed_degenerate_m20_n80_s20261132",
+      "method": "lp_newton",
+      "closed_form_optimum": 60.652509278157574,
+      "reported_objective": 60.65250927815757,
+      "relative_error": 1.1524960526007873e-16
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261128",
+      "method": "highs_ds",
+      "closed_form_optimum": 97.31919323763739,
+      "reported_objective": 97.31919323763739,
+      "relative_error": 0.0
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261128",
+      "method": "lp_newton",
+      "closed_form_optimum": 97.31919323763739,
+      "reported_objective": 97.31919323764279,
+      "relative_error": 5.4924421305254865e-14
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261129",
+      "method": "highs_ds",
+      "closed_form_optimum": 91.9429336458079,
+      "reported_objective": 91.94293364580787,
+      "relative_error": 3.0579742122962286e-16
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261129",
+      "method": "lp_newton",
+      "closed_form_optimum": 91.9429336458079,
+      "reported_objective": 91.94293364581772,
+      "relative_error": 1.0565300903483471e-13
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261129",
+      "method": "hybrid",
+      "closed_form_optimum": 91.9429336458079,
+      "reported_objective": 91.94293364580781,
+      "relative_error": 9.173922636888687e-16
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261130",
+      "method": "highs_ds",
+      "closed_form_optimum": 94.96778052508812,
+      "reported_objective": 94.96778052508809,
+      "relative_error": 2.961588699342061e-16
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261130",
+      "method": "lp_newton",
+      "closed_form_optimum": 94.96778052508812,
+      "reported_objective": 94.9677805250881,
+      "relative_error": 1.4807943496710306e-16
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261131",
+      "method": "highs_ds",
+      "closed_form_optimum": 99.18094751228877,
+      "reported_objective": 99.1809475122888,
+      "relative_error": 2.837037394452437e-16
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261131",
+      "method": "lp_newton",
+      "closed_form_optimum": 99.18094751228877,
+      "reported_objective": 99.18094751229134,
+      "relative_error": 2.5675188419794555e-14
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261132",
+      "method": "highs_ds",
+      "closed_form_optimum": 92.54210939370014,
+      "reported_objective": 92.5421093937002,
+      "relative_error": 6.076773255301028e-16
+    },
+    {
+      "instance": "designed_degenerate_m30_n120_s20261132",
+      "method": "lp_newton",
+      "closed_form_optimum": 92.54210939370014,
+      "reported_objective": 92.54210939370014,
+      "relative_error": 0.0
+    }
+  ],
+  "max_closed_form_relative_error": 2.5698596475325305e-13,
+  "all_successful_runs_pass_1e_minus_7_checks": true,
+  "available_hybrid_histories_have_nondecreasing_objectives_to_1e_minus_8": true,
+  "history_files_available_for": 80,
+  "history_limitation_documented_in": "interruption.json",
+  "status_counts": {
+    "hybrid": {
+      "failed": 24,
+      "ok": 36
+    },
+    "lp_newton": {
+      "failed": 4,
+      "ok": 56
+    },
+    "highs_ds": {
+      "failed": 0,
+      "ok": 60
+    }
+  }
+}

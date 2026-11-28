@@ -1,0 +1,173 @@
+{
+  "purpose": "Independent analytic audit; original stress outcome retained, not substituted.",
+  "index_convention": "zero-based coordinates x_0,x_1,x_2,x_3",
+  "source_hashes": {
+    "this_script_sha256": "24e70f01bb5d8640bbeffca5146b7bd9892ca2e5e76ccfea04b53d0e2ae31c5a",
+    "saved_smoke_sha256": "f3e6ffc5ecdf738eb0bb91f203d4880363fa40e781643b98cda730de8f81ecd9",
+    "guarded_driver_sha256": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+    "frozen_benchmark_sha256": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2"
+  },
+  "input_provenance": "A,b reconstructed using the exact NumPy definitions of case 7 in supplementary_hybrid.smoke; the original smoke file stores solutions, not input arrays.",
+  "generated_binary64_input": {
+    "A": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.00000001,
+        0.99999999,
+        1.00000002
+      ]
+    ],
+    "b": [
+      1.4000000000000001,
+      1.400000009
+    ],
+    "c": [
+      1.0,
+      2.0,
+      -1.0,
+      0.5
+    ],
+    "l": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "u": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "witness": [
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ]
+  },
+  "intended_exact_decimal_model": {
+    "equivalent_equalities": [
+      "x_0+x_1+x_2+x_3=1.4",
+      "x_1-x_2+2*x_3=0.9"
+    ],
+    "objective_identity": "c^T x=2.3-x_2-2.5*x_3",
+    "optimal_x": [
+      0.5,
+      0.9,
+      0.0,
+      0.0
+    ],
+    "optimal_value": 2.3
+  },
+  "exact_rational_audit_of_generated_binary64_input": {
+    "second_row_normalizer": "11258999/1125899906842624",
+    "normalized_second_row": [
+      "0",
+      "1",
+      "-90071993/90071992",
+      "90071993/45035996"
+    ],
+    "normalized_second_rhs": "10133099/11258999",
+    "objective_coefficients_for_x2_x3": [
+      "-90071991/90071992",
+      "-112589991/45035996"
+    ],
+    "optimal_x_rational": [
+      "25353012300842363039201/50706023700964787093504",
+      "10133099/11258999",
+      "0",
+      "0"
+    ],
+    "optimal_x_float": [
+      0.5000000088817844,
+      0.8999999911182157,
+      0.0,
+      0.0
+    ],
+    "optimal_value_rational": "116623854061859054333409/50706023700964787093504",
+    "optimal_value_float": 2.299999991118216,
+    "proof": "Both remaining objective coefficients are strictly negative and x_2,x_3>=0. Setting x_2=x_3=0 attains the resulting upper bound, with all bounds and original equations verified exactly as rational identities."
+  },
+  "original_saved_guarded_stress_result": {
+    "x": [
+      0.3999999990000001,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "objective": 2.3999999990000003,
+    "independent_relative_objective_error": 0.030303032773008845,
+    "scaled_original_equality_residual": 4.1666669957932107e-10,
+    "bound_violation": 0.0,
+    "normalized_second_equation_residual": 0.10000000888178429,
+    "saved_shared_reference_gap": 0.0,
+    "saved_guard_events": {
+      "invalid_affine_orientation": 4
+    },
+    "passes_saved_standard_checks": true,
+    "passes_independent_objective_check": false
+  },
+  "preconditioned_variant": {
+    "definition": "Exact rational row subtraction and normalization, then conversion to binary64 for new solves; rounding during this conversion is disclosed.",
+    "A": [
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        -1.0000000111022302,
+        2.0000000222044605
+      ]
+    ],
+    "b": [
+      1.4000000000000001,
+      0.8999999911182157
+    ],
+    "guarded_result_checked_against_original_input": {
+      "x": [
+        0.5000000088817844,
+        0.8999999911182157,
+        0.0,
+        0.0
+      ],
+      "objective": 2.2999999911182156,
+      "independent_relative_objective_error": 1.345724881955474e-16,
+      "scaled_original_equality_residual": 0.0,
+      "bound_violation": 0.0,
+      "normalized_second_equation_residual": 0.0,
+      "passes_independent_objective_check": true
+    },
+    "direct_result_checked_against_original_input": {
+      "x": [
+        0.5000000088817846,
+        0.8999999911182157,
+        0.0,
+        0.0
+      ],
+      "objective": 2.299999991118216,
+      "independent_relative_objective_error": 0.0,
+      "scaled_original_equality_residual": 9.2518585038485e-17,
+      "bound_violation": 0.0,
+      "normalized_second_equation_residual": 0.0,
+      "passes_independent_objective_check": true
+    },
+    "guarded_counters": {
+      "algorithm3_iterations": 1,
+      "algorithm4_calls": 0,
+      "guard_activations": {}
+    },
+    "separate_from_original_timing_and_stress_data": true
+  },
+  "conclusion": "The original near-dependent case passes shared-reference and ordinary residual checks but fails the independent objective check by about 3 percent. Geometric guards cannot compensate for the LP solver treating nearly redundant equalities within absolute tolerances. The separately preconditioned variant recovers the analytic optimum; it does not repair or replace the original outcome."
+}

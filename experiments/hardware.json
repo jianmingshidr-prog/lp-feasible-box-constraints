@@ -1,0 +1,8 @@
+{
+  "cpu_model": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+  "hardware_model": "MacBookPro16,1",
+  "logical_cpus": 16,
+  "memory_bytes": 68719476736,
+  "memory_gib": 64,
+  "provenance": "sysctl -n machdep.cpu.brand_string hw.model hw.ncpu hw.memsize, queried 2026-11-28"
+}

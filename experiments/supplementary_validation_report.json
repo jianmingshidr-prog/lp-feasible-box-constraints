@@ -1,0 +1,61 @@
+{
+  "instances_in_each_series": 60,
+  "hybrid_and_reference": {
+    "instances": 60,
+    "original_timing_records_unchanged": true,
+    "frozen_source_unchanged": true,
+    "all_reference_vectors_validated": true,
+    "all_incumbent_vectors_and_roles_validated": true,
+    "iteration_safeguard_and_working_set_counts_validated": true,
+    "status_counts": {
+      "completed": 35,
+      "time_limit": 25
+    },
+    "feasible_terminal_points": 60,
+    "max_completed_relative_objective_error": 2.5698596475325305e-13,
+    "total_algorithm4_calls": 1108,
+    "guard_activation_totals": {},
+    "closed_form_checks": 25,
+    "max_closed_form_relative_error": 2.571981744681608e-13
+  },
+  "newton": {
+    "status_counts": {
+      "ok": 56,
+      "numerical_failure": 3,
+      "timeout": 1
+    },
+    "saved_vectors": 60,
+    "vectors_satisfying_scaled_equalities": 57,
+    "all_saved_vectors_satisfy_box_bounds": true,
+    "successful_outputs_pass_accuracy_checks": true,
+    "projection_supports_and_counters_validated": true,
+    "max_successful_relative_objective_error": 2.8230955656563917e-09,
+    "independent_closed_form_checks": 15,
+    "max_closed_form_relative_error": 1.7148192136658265e-13
+  },
+  "parallel_shard": {
+    "selected_parallel_records": [
+      "fhyz2009_m100_n500_s20261135",
+      "fhyz2009_m100_n500_s20261134",
+      "fhyz2009_m100_n500_s20261133",
+      "fhyz2009_m100_n500_s20261129",
+      "fhyz2009_m100_n500_s20261128",
+      "fhyz2009_m100_n500_s20261132",
+      "fhyz2009_m100_n500_s20261131",
+      "fhyz2009_m100_n500_s20261130",
+      "fhyz2009_m100_n500_s20261137",
+      "fhyz2009_m100_n500_s20261136"
+    ],
+    "alternate_attempts_preserved": [],
+    "source_hashes_verified": true,
+    "comparative_timing_use": false
+  },
+  "independent_stress_audit": {
+    "exact_binary64_optimum_verified_rationally": "116623854061859054333409/50706023700964787093504",
+    "original_near_dependent_stress_independently_accurate": false,
+    "shared_reference_agreement_is_not_independent_accuracy": true,
+    "original_relative_objective_error": 0.030303032773008845,
+    "separate_preconditioned_variant_recovers_optimum": true
+  },
+  "interpretation": "These are separately executed diagnostic replays. Guarded hybrid trajectories may differ from the frozen timed solver. No replay elapsed times replace the original timing comparisons."
+}

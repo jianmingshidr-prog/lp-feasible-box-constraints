@@ -1,0 +1,21 @@
+{
+  "purpose": "Parallel diagnostic-only shard; no elapsed times are used in comparative timing tables.",
+  "guarded_solver_sha256": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+  "shard_driver_sha256": "ec2f8bee48452e848894d36aa65bec4924b20d94b6cb74572b9f59eaec420305",
+  "original_results_sha256": "d578473548d0dc7ebfe2c8f8291801243ca9a53db5f5add23e7b0e465e30dd6e",
+  "assigned_instances": [
+    "fhyz2009_m100_n500_s20261128",
+    "fhyz2009_m100_n500_s20261129",
+    "fhyz2009_m100_n500_s20261130",
+    "fhyz2009_m100_n500_s20261131",
+    "fhyz2009_m100_n500_s20261132",
+    "fhyz2009_m100_n500_s20261133",
+    "fhyz2009_m100_n500_s20261134",
+    "fhyz2009_m100_n500_s20261135",
+    "fhyz2009_m100_n500_s20261136",
+    "fhyz2009_m100_n500_s20261137"
+  ],
+  "wall_limit_seconds": 60,
+  "output_directory": "supplementary_hybrid_m100_shard",
+  "merge_policy": "Skip terminal or partial main records before starting. After completion atomically link record only if main destination does not exist. Main aggregation remains owned by the serial driver. Any overlapping diagnostic attempt remains preserved in this shard directory."
+}

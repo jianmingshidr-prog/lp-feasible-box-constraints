@@ -1,0 +1,14 @@
+{
+  "purpose": "Separate diagnostic reruns: vectors and projection supports, not comparative timings.",
+  "solver": "unchanged benchmark.lp_newton with a recording wrapper around wolfe_project",
+  "benchmark_sha256": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+  "driver_sha256": "f1b5d0eb732eca40035eb1cb785a604289dd5fafe67530d7a501a0c35ac60419",
+  "wall_limit_s": 60.0,
+  "threads": 1,
+  "parallel_diagnostics_permitted": true,
+  "failed_point_meaning": "Most recent completed projection; possibly infeasible for Ax=b.",
+  "support_history_scope": "Support at each completed projection, not every Wolfe minor cycle.",
+  "algorithm_3_iterations": "not applicable to LP-Newton",
+  "algorithm_4_calls": "not applicable to LP-Newton",
+  "original_timing_records_modified": false
+}

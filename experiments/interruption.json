@@ -1,0 +1,138 @@
+{
+  "reason": "External conversation execution interruption; original benchmark process was confirmed absent before resumption.",
+  "completed_instances_preserved": 20,
+  "completed_records_preserved": 60,
+  "interrupted_instance": {
+    "family": "fhyz2009",
+    "m": 100,
+    "n": 500,
+    "seed": 20261128
+  },
+  "handling": "The interrupted 21st instance is rerun completely. The old log retains its partial attempt; its unsaved timings are not mixed into the final table.",
+  "history_limitation": "Original benchmark.py checkpointed results but wrote detailed histories only at end. Per-iterate feasibility maxima remain in all completed hybrid records. Detailed histories of the first 20 instances were lost on interruption; histories_full.json contains available later histories only.",
+  "benchmark_source_sha256": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+  "completed_instance_keys": [
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261128
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261129
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261130
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261131
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261132
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261133
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261134
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261135
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261136
+    ],
+    [
+      "fhyz2009",
+      10,
+      200,
+      20261137
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261128
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261129
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261130
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261131
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261132
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261133
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261134
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261135
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261136
+    ],
+    [
+      "fhyz2009",
+      50,
+      350,
+      20261137
+    ]
+  ],
+  "preserved_records_file": "pre_interruption_results.json",
+  "preserved_records_sha256": "27a49406eea473cb071fc8645feeb042c66e5efe202e3ebaebfa53cb44238015"
+}
