@@ -1,0 +1,14 @@
+{
+  "case_id": "scale_n40_p20",
+  "certificate": null,
+  "elapsed_seconds_diagnostic_only": 2.4040229618549347e-05,
+  "input_file": "../conditioning_v2/inputs/scale_n40_p20.npz",
+  "input_sha256": "c52facb2c3ea55df9683c26996ec61b39c1d1715c5b157a07c352f60ed1ae294",
+  "method": "lp_newton",
+  "original_record_sha256": "ea7c3a6d0fbb2f762096c65e5bcecd59a0447f3d65d271081aec02fc1807f0fd",
+  "original_solver_status": "numerical_failure",
+  "outcome": "missing_candidate",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "scale_n40_p20__lp_newton",
+  "sanitized_sha256": "f1dd1bff6f8eb0bed51f04034f12e2694d42714b6191c7583045304913c2d5d4"
+}

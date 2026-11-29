@@ -1,0 +1,67 @@
+{
+  "expected_check_only": {
+    "bounds_infeasible": "no false exact acceptance",
+    "equality_inconsistent": "directly verified original-row inconsistency witness",
+    "row_redundant": "exact objective 3",
+    "unique_optimum": "exact objective 2"
+  },
+  "input_sha256": {
+    "bounds_infeasible": "8006f7829f275acff10342c1bcb2bad1f6d1eea060b6c36a69a32444ae07a2e3",
+    "equality_inconsistent": "4020c491582a4c354ef0ea78ef70359cc7107c1e972ab83ec9d66568d3bfba6a",
+    "row_redundant": "f220b88670a18123e65bdd346549c3675214ae097ef8d0149ebc99530a04d834",
+    "unique_optimum": "22a9afb718b39c9140a94c04674fd9200ee83e4573d0a0e5c66f6bcf6b564bf3"
+  },
+  "known_reference_or_recovery_map_supplied_to_cli": false,
+  "schedule": [
+    {
+      "case": "unique_optimum",
+      "method": "H"
+    },
+    {
+      "case": "unique_optimum",
+      "method": "D"
+    },
+    {
+      "case": "unique_optimum",
+      "method": "N"
+    },
+    {
+      "case": "bounds_infeasible",
+      "method": "H"
+    },
+    {
+      "case": "bounds_infeasible",
+      "method": "D"
+    },
+    {
+      "case": "bounds_infeasible",
+      "method": "N"
+    },
+    {
+      "case": "row_redundant",
+      "method": "H"
+    },
+    {
+      "case": "row_redundant",
+      "method": "D"
+    },
+    {
+      "case": "row_redundant",
+      "method": "N"
+    },
+    {
+      "case": "equality_inconsistent",
+      "method": "H"
+    }
+  ],
+  "scope": "Nine small generic CLI solves plus one exact equality-inconsistency witness check; not a benchmark",
+  "source_sha256": {
+    "certifier.py": "76f1bd33dfcff0a3f4cdd0d54511571e2764815fadddc10447dd58009a68ae88",
+    "normalized_runner.py": "911fe7c55b6fe280cef4030e5f389dc65070bd2249d18a5d1bcda570da353943",
+    "smoke_cli.py": "120c205bb75c1da9188d540f4d96b80b604a318bda2801f87e2bc71916d356b2",
+    "solve_certified.py": "d046d7a7dd01c317a97ba9f819ede3ff54958fff0e4500fed48be593a432e9f8",
+    "validate.py": "71a471b51896cb029c3d2143799e5c72d080aa498ebc5b46e5de50afb3f152d9"
+  },
+  "timing_scope": "diagnostic only; not a speed comparison",
+  "wall_limit_s": 10
+}

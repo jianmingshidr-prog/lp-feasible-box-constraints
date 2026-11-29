@@ -1,0 +1,201 @@
+{
+  "case_id": "near_n16_p20",
+  "certificate": {
+    "acceptance_gap": "347/320000000",
+    "dual_source": "canonical_interior_stationarity",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "315/32",
+    "pi": [
+      "-1048575",
+      "1048576",
+      "-17825775/16",
+      "1114112",
+      "-9437175/8",
+      "1179648",
+      "-19922925/16",
+      "1245184"
+    ],
+    "quality": "exact_optimum",
+    "upper": "315/32",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 8,
+  "dual_candidates": [
+    {
+      "pi": [
+        "-562949416564911/536870912",
+        "2251799813743293/2147483648",
+        "-2392535018728709/2147483648",
+        "299067162553761/268435456",
+        "-4831833601/4096",
+        "5066549581840387/4294967296",
+        "-1337004864677397/1073741824",
+        "334251534936453/268435456"
+      ],
+      "reduced_costs": [
+        "-1/2147483648",
+        "-1106621/2251799813685248",
+        "-2251799814675779/2251799813685248",
+        "-2814749767688893/1125899906842624",
+        "-3/2147483648",
+        "-191905/281474976710656",
+        "-299067163349599/281474976710656",
+        "-373833953439137/140737488355328",
+        "-3/4294967296",
+        "-4194307/4503599627370496",
+        "-5066549582888957/4503599627370496",
+        "-6333186978611203/2251799813685248",
+        "1/1073741824",
+        "169595/281474976710656",
+        "-334251534489211/281474976710656",
+        "-417814418516357/140737488355328"
+      ],
+      "source": "returned_master_dual",
+      "upper": "177329235397658199/18014398509481984"
+    },
+    {
+      "pi": [
+        "-1048575",
+        "1048576",
+        "-17825775/16",
+        "1114112",
+        "-9437175/8",
+        "1179648",
+        "-19922925/16",
+        "1245184"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2",
+        "0",
+        "0",
+        "-17/16",
+        "-85/32",
+        "0",
+        "0",
+        "-9/8",
+        "-45/16",
+        "0",
+        "0",
+        "-19/16",
+        "-95/32"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "315/32"
+    },
+    {
+      "pi": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2",
+        "17/16",
+        "17/8",
+        "-17/16",
+        "17/32",
+        "9/8",
+        "9/4",
+        "-9/8",
+        "9/16",
+        "19/16",
+        "19/8",
+        "-19/16",
+        "19/32"
+      ],
+      "source": "zero_multiplier",
+      "upper": "245/16"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.00799881899729371,
+  "input_file": "../conditioning_v2/inputs/near_n16_p20.npz",
+  "input_sha256": "f65adf7c21c3792e7bc2952f54f95ea6db28eab56498eaa6ce5319627bf858d6",
+  "max_absolute_primal_change": "500203/4503599627370496",
+  "method": "pure_dual",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "99617/9007199254740992"
+  },
+  "original_objective": "1418633882600071609/144115188075855872",
+  "original_record_sha256": "202e53aeded80145ba69be71325c38552764d0c86e4ab6c1a55beec7ba3ace37",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "99617/9007199254740992",
+      "source": "unchanged"
+    },
+    {
+      "feasible": true,
+      "fixed_bound_indices": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ],
+      "inconsistent": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "near_bound_affine_repair"
+    }
+  ],
+  "primal_source": "near_bound_affine_repair",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "near_n16_p20__pure_dual",
+  "sanitized_sha256": "6df778ae5260112b16b8cf67441d25bc46b1854b40d86fb5c9949cbfff95d087",
+  "stationarity_recovery": {
+    "equation_rank": 8,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ]
+  }
+}

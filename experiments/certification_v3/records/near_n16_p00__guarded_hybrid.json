@@ -1,0 +1,201 @@
+{
+  "case_id": "near_n16_p00",
+  "certificate": {
+    "acceptance_gap": "347/320000000",
+    "dual_source": "canonical_interior_stationarity",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "315/32",
+    "pi": [
+      "0",
+      "1",
+      "0",
+      "17/16",
+      "0",
+      "9/8",
+      "0",
+      "19/16"
+    ],
+    "quality": "exact_optimum",
+    "upper": "315/32",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 6,
+  "dual_candidates": [
+    {
+      "pi": [
+        "0",
+        "9007199254740971/9007199254740992",
+        "13/562949953421312",
+        "598134325510135/562949953421312",
+        "0",
+        "1266637395197947/1125899906842624",
+        "0",
+        "5348024557502469/4503599627370496"
+      ],
+      "reduced_costs": [
+        "21/9007199254740992",
+        "21/4503599627370496",
+        "-1",
+        "-22517998136852417/9007199254740992",
+        "-1/140737488355328",
+        "5/562949953421312",
+        "-598134325510157/562949953421312",
+        "-747667906887673/281474976710656",
+        "5/1125899906842624",
+        "5/562949953421312",
+        "-9/8",
+        "-3166593487994865/1125899906842624",
+        "-5/4503599627370496",
+        "-5/2251799813685248",
+        "-19/16",
+        "-13370061393756175/4503599627370496"
+      ],
+      "source": "returned_master_dual",
+      "upper": "354658470655427105/36028797018963968"
+    },
+    {
+      "pi": [
+        "0",
+        "1",
+        "0",
+        "17/16",
+        "0",
+        "9/8",
+        "0",
+        "19/16"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2",
+        "0",
+        "0",
+        "-17/16",
+        "-85/32",
+        "0",
+        "0",
+        "-9/8",
+        "-45/16",
+        "0",
+        "0",
+        "-19/16",
+        "-95/32"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "315/32"
+    },
+    {
+      "pi": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2",
+        "17/16",
+        "17/8",
+        "-17/16",
+        "17/32",
+        "9/8",
+        "9/4",
+        "-9/8",
+        "9/16",
+        "19/16",
+        "19/8",
+        "-19/16",
+        "19/32"
+      ],
+      "source": "zero_multiplier",
+      "upper": "245/16"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.006064991001039743,
+  "input_file": "../conditioning_v2/inputs/near_n16_p00.npz",
+  "input_sha256": "42dbc996796441b0bf8bf23c9a322195e744a0ff2f3b0f58ec936daee8d1e81d",
+  "max_absolute_primal_change": "3/4503599627370496",
+  "method": "guarded_hybrid",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "7/9007199254740992"
+  },
+  "original_objective": "709316941310852967/72057594037927936",
+  "original_record_sha256": "75b3fc892a4eb67a67357209b019df5f9886c04c31ca3b6d088cb52ef46691e2",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "7/9007199254740992",
+      "source": "unchanged"
+    },
+    {
+      "feasible": true,
+      "fixed_bound_indices": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ],
+      "inconsistent": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "near_bound_affine_repair"
+    }
+  ],
+  "primal_source": "near_bound_affine_repair",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "near_n16_p00__guarded_hybrid",
+  "sanitized_sha256": "70aaa0557af9bc00790aa0e817cde8e3cd3677a3c6c80465d66b5ed2fd1e268a",
+  "stationarity_recovery": {
+    "equation_rank": 8,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ]
+  }
+}

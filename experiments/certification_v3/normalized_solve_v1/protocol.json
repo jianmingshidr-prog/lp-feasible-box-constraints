@@ -1,0 +1,1870 @@
+{
+  "cases": [
+    {
+      "case_id": "canonical_n04",
+      "input": "../conditioning_v2/inputs/canonical_n04.npz",
+      "input_sha256": "969cd2e4ac0f105a2902bf1a63a250346da0ebcd0e4318f246e3da9875d6f577"
+    },
+    {
+      "case_id": "canonical_n16",
+      "input": "../conditioning_v2/inputs/canonical_n16.npz",
+      "input_sha256": "f47de10651a5afdace68f6fbde5f823dae178603554de0762458ac887c2514ec"
+    },
+    {
+      "case_id": "canonical_n40",
+      "input": "../conditioning_v2/inputs/canonical_n40.npz",
+      "input_sha256": "185ad5763a52561cd9f48f1dc65e75f90fb50c5a55d95a35bc1e391128fb4a64"
+    },
+    {
+      "case_id": "near_n04_p00",
+      "input": "../conditioning_v2/inputs/near_n04_p00.npz",
+      "input_sha256": "5815b8fb60791a6b2a80c9da133bef8375d81f37045e8a12c813ba71b1293849"
+    },
+    {
+      "case_id": "near_n04_p10",
+      "input": "../conditioning_v2/inputs/near_n04_p10.npz",
+      "input_sha256": "d267d3acb410f1676e446aa176d5c2f74f86c28a9ddc94d669a7c58166b3c902"
+    },
+    {
+      "case_id": "near_n04_p20",
+      "input": "../conditioning_v2/inputs/near_n04_p20.npz",
+      "input_sha256": "031dd974a9fcefb1db4a75827650b1dcb25fe0c7f95b526a78dbd5d0cb460e5f"
+    },
+    {
+      "case_id": "near_n04_p26",
+      "input": "../conditioning_v2/inputs/near_n04_p26.npz",
+      "input_sha256": "d40eb61e6e04f8b206dc0400a60b1aa709ffcd7c4cd619b73daec0c307cab212"
+    },
+    {
+      "case_id": "near_n04_p30",
+      "input": "../conditioning_v2/inputs/near_n04_p30.npz",
+      "input_sha256": "c8aa58fa3ff3046fa7e6b0856ad75c13f1f56557f565a310a208e4c87538f984"
+    },
+    {
+      "case_id": "near_n04_p34",
+      "input": "../conditioning_v2/inputs/near_n04_p34.npz",
+      "input_sha256": "9a58ffb2a42eda6ff4812d06da6d23a1b4831e9e5b10e888ae9de2df13492aec"
+    },
+    {
+      "case_id": "near_n04_p40",
+      "input": "../conditioning_v2/inputs/near_n04_p40.npz",
+      "input_sha256": "9cedfbc7f4de2593a342924d5c9445be4c2adfd8a7dd3ad072d503224e604d4f"
+    },
+    {
+      "case_id": "near_n04_p46",
+      "input": "../conditioning_v2/inputs/near_n04_p46.npz",
+      "input_sha256": "9972b7e40262fc5e1b789f2078b20536dd857c9d0e655289556b809bcbaeec19"
+    },
+    {
+      "case_id": "near_n04_p50",
+      "input": "../conditioning_v2/inputs/near_n04_p50.npz",
+      "input_sha256": "9b98f3e88639530403ba617d5e7cbc786a9b6467d0800107e7642e2cce9a9c02"
+    },
+    {
+      "case_id": "near_n16_p00",
+      "input": "../conditioning_v2/inputs/near_n16_p00.npz",
+      "input_sha256": "42dbc996796441b0bf8bf23c9a322195e744a0ff2f3b0f58ec936daee8d1e81d"
+    },
+    {
+      "case_id": "near_n16_p10",
+      "input": "../conditioning_v2/inputs/near_n16_p10.npz",
+      "input_sha256": "4e2f574de3f9460ebda352e912c675983860b55bf06019aa6c16f95ef75cb7f3"
+    },
+    {
+      "case_id": "near_n16_p20",
+      "input": "../conditioning_v2/inputs/near_n16_p20.npz",
+      "input_sha256": "f65adf7c21c3792e7bc2952f54f95ea6db28eab56498eaa6ce5319627bf858d6"
+    },
+    {
+      "case_id": "near_n16_p26",
+      "input": "../conditioning_v2/inputs/near_n16_p26.npz",
+      "input_sha256": "42eeda763cd8e4e10bbf8d50ea43beb70f2ea839ba01873efde33f5021bedca9"
+    },
+    {
+      "case_id": "near_n16_p30",
+      "input": "../conditioning_v2/inputs/near_n16_p30.npz",
+      "input_sha256": "65a4691d0f3c846cfc40042bda0c601e4d92c0d0ffc3dd1bca6d8f8692b9d623"
+    },
+    {
+      "case_id": "near_n16_p34",
+      "input": "../conditioning_v2/inputs/near_n16_p34.npz",
+      "input_sha256": "78537ce43a9a5be5282b1a74a74326b0c5e2b3ef446530452db64504d41a808a"
+    },
+    {
+      "case_id": "near_n16_p40",
+      "input": "../conditioning_v2/inputs/near_n16_p40.npz",
+      "input_sha256": "f39e6ada0c13fe940ffd7973a746bf2e9d3fa4f18e562fc8381c9329da9b9281"
+    },
+    {
+      "case_id": "near_n16_p46",
+      "input": "../conditioning_v2/inputs/near_n16_p46.npz",
+      "input_sha256": "08286302e18b23b29913e8fe453c4951c4d8562abc7dc9cdcdbb59f4fb921c15"
+    },
+    {
+      "case_id": "near_n16_p50",
+      "input": "../conditioning_v2/inputs/near_n16_p50.npz",
+      "input_sha256": "83e10bd85463cd470073f113d1bde62545ae34ce1f180f4933b57e46362f2857"
+    },
+    {
+      "case_id": "near_n40_p00",
+      "input": "../conditioning_v2/inputs/near_n40_p00.npz",
+      "input_sha256": "d5f5ff0ac253c8e1d7595cecaead4a33946a58d1d254d2a777325a3448bf349a"
+    },
+    {
+      "case_id": "near_n40_p10",
+      "input": "../conditioning_v2/inputs/near_n40_p10.npz",
+      "input_sha256": "50c1170667f2113c8a42dc2bc59e3f59f9d1d4fdd9d99a5d4863849e1709c787"
+    },
+    {
+      "case_id": "near_n40_p20",
+      "input": "../conditioning_v2/inputs/near_n40_p20.npz",
+      "input_sha256": "25b358cea9908d6d912e3878806433ee7819f853998fb01f4331a8921e630255"
+    },
+    {
+      "case_id": "near_n40_p26",
+      "input": "../conditioning_v2/inputs/near_n40_p26.npz",
+      "input_sha256": "7af04440aadbfdfdadf1eb21a588eabbf559b308a9dbe8534d98fe380278387b"
+    },
+    {
+      "case_id": "near_n40_p30",
+      "input": "../conditioning_v2/inputs/near_n40_p30.npz",
+      "input_sha256": "68444b11f159cdedc80d407f32035246807b7618d1b9ca3c6a6fcea8ffc994a7"
+    },
+    {
+      "case_id": "near_n40_p34",
+      "input": "../conditioning_v2/inputs/near_n40_p34.npz",
+      "input_sha256": "7129dd4526b4fbbde13559270fb9afd3135f925d2665ab0d1aaa25b4fcb98a2a"
+    },
+    {
+      "case_id": "near_n40_p40",
+      "input": "../conditioning_v2/inputs/near_n40_p40.npz",
+      "input_sha256": "980c735d57c53b558e94bea34742bb7478a97107f4ba71bac1f857879f29979b"
+    },
+    {
+      "case_id": "near_n40_p46",
+      "input": "../conditioning_v2/inputs/near_n40_p46.npz",
+      "input_sha256": "f929d20de7e01b303ec97dc85da338fa9697890920498c179646cde322a8526a"
+    },
+    {
+      "case_id": "near_n40_p50",
+      "input": "../conditioning_v2/inputs/near_n40_p50.npz",
+      "input_sha256": "887cfd500a0fc545c35a870326db1fec861587834bef42b0bf1370e5f0041b4c"
+    },
+    {
+      "case_id": "redundant_n04",
+      "input": "../conditioning_v2/inputs/redundant_n04.npz",
+      "input_sha256": "70a6cea18e3629db55e4297ff55f56a2089b3f01815f8205a14ddd4d4f3d9d76"
+    },
+    {
+      "case_id": "redundant_n16",
+      "input": "../conditioning_v2/inputs/redundant_n16.npz",
+      "input_sha256": "f660f7a3884ab20986a72dffabefaf0050946a17622abc4d485a40d7937c981c"
+    },
+    {
+      "case_id": "redundant_n40",
+      "input": "../conditioning_v2/inputs/redundant_n40.npz",
+      "input_sha256": "e39ccae4b555b901aa672ea680cf1e6445d7f9d5218131d7826c56025e96cb6e"
+    },
+    {
+      "case_id": "scale_n04_p10",
+      "input": "../conditioning_v2/inputs/scale_n04_p10.npz",
+      "input_sha256": "52cf13c694d9b4222382e72bf9a6f25604d995f44c8a164a0208cbbd6b740d2c"
+    },
+    {
+      "case_id": "scale_n04_p20",
+      "input": "../conditioning_v2/inputs/scale_n04_p20.npz",
+      "input_sha256": "1e0f32e3996ca54608ddc0a2bc3b498962ae0c4caacb6457a7b056993bbab8fe"
+    },
+    {
+      "case_id": "scale_n04_p30",
+      "input": "../conditioning_v2/inputs/scale_n04_p30.npz",
+      "input_sha256": "2bb781e4695e8d2dbe284026a169460492a235ddb9565314a7d5720901638ea5"
+    },
+    {
+      "case_id": "scale_n04_p40",
+      "input": "../conditioning_v2/inputs/scale_n04_p40.npz",
+      "input_sha256": "c9c24285b86bb96d9b9bcabffe84871ccbe619b677c5932931d2c2aa7288a99f"
+    },
+    {
+      "case_id": "scale_n16_p10",
+      "input": "../conditioning_v2/inputs/scale_n16_p10.npz",
+      "input_sha256": "09d897a629723ff0e68cbadb147d0234b2531a800a2a0967ab1e9486d15fbab9"
+    },
+    {
+      "case_id": "scale_n16_p20",
+      "input": "../conditioning_v2/inputs/scale_n16_p20.npz",
+      "input_sha256": "ba243c978100488491f2e6901bfa2473b92818e91fc3eea1a004130a35c9c3a8"
+    },
+    {
+      "case_id": "scale_n16_p30",
+      "input": "../conditioning_v2/inputs/scale_n16_p30.npz",
+      "input_sha256": "34e00a261b5c3a4e4661282f085643967391cf6010702968d1b7c67261bf4dda"
+    },
+    {
+      "case_id": "scale_n16_p40",
+      "input": "../conditioning_v2/inputs/scale_n16_p40.npz",
+      "input_sha256": "45a77afe12860d1f57217c02e0ad744139d80d046a7614dacbf28fa80099970a"
+    },
+    {
+      "case_id": "scale_n40_p10",
+      "input": "../conditioning_v2/inputs/scale_n40_p10.npz",
+      "input_sha256": "e960b4ec6dbe1155f42ebf7b0f7f520f8f7106c96916defad9f56c21f475d625"
+    },
+    {
+      "case_id": "scale_n40_p20",
+      "input": "../conditioning_v2/inputs/scale_n40_p20.npz",
+      "input_sha256": "c52facb2c3ea55df9683c26996ec61b39c1d1715c5b157a07c352f60ed1ae294"
+    },
+    {
+      "case_id": "scale_n40_p30",
+      "input": "../conditioning_v2/inputs/scale_n40_p30.npz",
+      "input_sha256": "5a6bf8dab861d2bc00da1cd14cd0b761d77c05269cd15dbb510a159efe9de341"
+    },
+    {
+      "case_id": "scale_n40_p40",
+      "input": "../conditioning_v2/inputs/scale_n40_p40.npz",
+      "input_sha256": "cb4eb94d4a4673c533eeea12417b90ba5977bf5437ce425676602e18a807abb5"
+    }
+  ],
+  "design": "NORMALIZED_SOLVE_PRESET.txt",
+  "frozen_before_fresh_solves_utc": "2026-11-29T16:00:57.483535+00:00",
+  "known_optimum_or_stored_transform_used": false,
+  "planned_attempts": 135,
+  "postsolve_certifier_uses": "original LP arrays and fresh terminal vector only",
+  "preprocessing_uses": "actual A,b only; rational RREF then binary64 conversion",
+  "prior_candidate_audit_outcomes_sha256": "3e4f241984bd32ca4848c4a0f649c0644232911b162f82fbac3b2028147be206",
+  "schedule": [
+    {
+      "case_id": "canonical_n04",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "canonical_n04__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "canonical_n04",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "canonical_n04__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "canonical_n04",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "canonical_n04__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "canonical_n16",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "canonical_n16__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "canonical_n16",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "canonical_n16__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "canonical_n16",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "canonical_n16__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "canonical_n40",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "canonical_n40__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "canonical_n40",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "canonical_n40__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "canonical_n40",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "canonical_n40__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p00",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p00__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p00",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p00__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p00",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p00__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p10",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p10__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p10",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p10__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p10",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p10__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p20",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p20__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p20",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p20__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p20",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p20__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p26",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p26__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p26",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p26__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p26",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p26__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p30",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p30__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p30",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p30__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p30",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p30__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p34",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p34__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p34",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p34__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p34",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p34__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p40",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p40__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p40",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p40__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p40",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p40__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p46",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p46__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p46",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p46__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p46",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p46__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p50",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n04_p50__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p50",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n04_p50__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n04_p50",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n04_p50__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p00",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p00__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p00",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p00__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p00",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p00__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p10",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p10__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p10",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p10__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p10",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p10__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p20",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p20__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p20",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p20__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p20",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p20__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p26",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p26__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p26",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p26__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p26",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p26__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p30",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p30__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p30",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p30__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p30",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p30__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p34",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p34__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p34",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p34__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p34",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p34__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p40",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p40__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p40",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p40__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p40",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p40__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p46",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p46__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p46",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p46__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p46",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p46__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p50",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n16_p50__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p50",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n16_p50__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n16_p50",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n16_p50__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p00",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p00__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p00",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p00__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p00",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p00__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p10",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p10__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p10",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p10__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p10",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p10__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p20",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p20__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p20",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p20__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p20",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p20__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p26",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p26__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p26",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p26__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p26",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p26__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p30",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p30__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p30",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p30__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p30",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p30__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p34",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p34__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p34",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p34__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p34",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p34__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p40",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p40__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p40",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p40__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p40",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p40__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p46",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p46__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p46",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p46__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p46",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p46__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p50",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "near_n40_p50__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p50",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "near_n40_p50__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "near_n40_p50",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "near_n40_p50__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n04",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "redundant_n04__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n04",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "redundant_n04__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n04",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "redundant_n04__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n16",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "redundant_n16__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n16",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "redundant_n16__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n16",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "redundant_n16__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n40",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "redundant_n40__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n40",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "redundant_n40__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "redundant_n40",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "redundant_n40__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p10",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n04_p10__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p10",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n04_p10__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p10",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n04_p10__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p20",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n04_p20__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p20",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n04_p20__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p20",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n04_p20__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p30",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n04_p30__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p30",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n04_p30__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p30",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n04_p30__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p40",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n04_p40__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p40",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n04_p40__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n04_p40",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n04_p40__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p10",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n16_p10__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p10",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n16_p10__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p10",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n16_p10__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p20",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n16_p20__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p20",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n16_p20__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p20",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n16_p20__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p30",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n16_p30__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p30",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n16_p30__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p30",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n16_p30__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p40",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n16_p40__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p40",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n16_p40__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n16_p40",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n16_p40__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p10",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n40_p10__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p10",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n40_p10__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p10",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n40_p10__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p20",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n40_p20__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p20",
+      "method": "pure_dual",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n40_p20__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p20",
+      "method": "lp_newton",
+      "method_order": [
+        "guarded_hybrid",
+        "pure_dual",
+        "lp_newton"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n40_p20__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p30",
+      "method": "pure_dual",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n40_p30__pure_dual",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p30",
+      "method": "lp_newton",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n40_p30__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p30",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "pure_dual",
+        "lp_newton",
+        "guarded_hybrid"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n40_p30__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p40",
+      "method": "lp_newton",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 1,
+      "run_id": "scale_n40_p40__lp_newton",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p40",
+      "method": "guarded_hybrid",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 2,
+      "run_id": "scale_n40_p40__guarded_hybrid",
+      "solver_wall_limit_s": 10.0
+    },
+    {
+      "case_id": "scale_n40_p40",
+      "method": "pure_dual",
+      "method_order": [
+        "lp_newton",
+        "guarded_hybrid",
+        "pure_dual"
+      ],
+      "order_position": 3,
+      "run_id": "scale_n40_p40__pure_dual",
+      "solver_wall_limit_s": 10.0
+    }
+  ],
+  "solver_reference_argument": "None: recorder stores it but does not inspect it",
+  "source_sha256": {
+    "NORMALIZED_SOLVE_PRESET.txt": "638c08607ca7aa09fb7ad97342793808111a6b3a02fca8af3c8ecafd7081c176",
+    "benchmark.py": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+    "certifier.py": "76f1bd33dfcff0a3f4cdd0d54511571e2764815fadddc10447dd58009a68ae88",
+    "matched_driver.py": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287",
+    "normalized_runner.py": "911fe7c55b6fe280cef4030e5f389dc65070bd2249d18a5d1bcda570da353943",
+    "supplementary_hybrid.py": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+    "validate.py": "71a471b51896cb029c3d2143799e5c72d080aa498ebc5b46e5de50afb3f152d9"
+  },
+  "study": "generic_exact_rref_fresh_solves_v1",
+  "timing_scope": "diagnostic preprocessing, solver and postprocessor times separately; no speed claim"
+}

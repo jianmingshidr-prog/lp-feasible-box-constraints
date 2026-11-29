@@ -1,0 +1,49 @@
+SECOND STAGE: GENERIC EXACT-RREF PREPROCESSING AND FRESH SOLVES
+
+This stage is proposed after the frozen saved-candidate audit and before
+any fresh normalized solve. It is not a blind held-out benchmark: the same
+45 previously studied row representations of three LPs are reused.
+
+Population: all 45 actual conditioning_v2 inputs, all three frozen H/D/N
+methods, one fresh attempt each, 10-second solver wall limit, serial and
+single threaded. Method order rotates by case. No new LP method is added.
+
+For each input, read only actual binary64 A,b,c,l,u. Compute exact rational
+RREF of [A|b] using certifier.rref_system, retaining Cx=d and the row-combination
+witness T. Convert C,d to binary64 for the unchanged solver functions. Record
+whether this conversion is exact coefficient by coefficient. Reject a
+nonfinite conversion or inconsistent equality system explicitly. If a finite
+conversion is inexact, retain that fact and still require the original-input
+exact postsolve certificate; do not equate rounded and original feasibility.
+
+Run frozen supplementary_hybrid.guarded_hybrid for H and for D with only the
+same geometric_direction=matched_driver.geometry_disabled hook. Use the same
+MatchedRecorder but reference=None; its feasible-master acceptance and
+geometric guards do not inspect a reference value. Run frozen
+benchmark.lp_newton for N, retaining the latest completed projection on
+failure. No reference objective, preexisting candidate, known optimal point,
+certificate, or supplied canonical/recovery map enters a fresh solve.
+The wrapper records solver completion separately and contains no
+known-reference objective acceptance. Timed solver calls include required
+initialization and in-memory output capture. No warmup or comparative speed
+claim is planned for this diagnostic stage.
+
+After each fresh solve, run the frozen reference-free certifier against the
+ORIGINAL rational input, using the new terminal vector. Use its canonical
+stationarity multiplier recovery and zero fallback; do not transfer a
+multiplier from the normalized row coordinates without a proved mapping.
+The existing certifier's fixed primal repair sequence and exact gap tests
+remain unchanged. A postprocessor certificate never rewrites solver_status.
+
+Record exact preprocessing wall/CPU time separately per original input,
+solver wall/CPU time per attempt, and postprocessing wall/CPU time per
+attempt. Preprocessing can be shared by the three methods on an input; its
+cost is not silently omitted or presented as three independent measurements.
+All times are diagnostic; this is not a speed comparison with frozen v1/v2.
+
+Freeze code, old solver, and original-input hashes before this stage's
+outcomes. Preserve every raw attempt and failed candidate. Validate
+certificates against original A,b,c,l,u before opening withheld exact optima.
+The shared matched-driver advisory lock is opened read-only to prevent
+overlap with other scheduled solver studies; fresh runs require explicit
+coordination with the parent agent.

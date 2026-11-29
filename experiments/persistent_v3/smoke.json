@@ -1,0 +1,329 @@
+{
+  "kind": "development_correctness_only",
+  "benchmark_timing_claim": false,
+  "checks_passed": true,
+  "solves": [
+    {
+      "case": "two_variable",
+      "pricing": "affine",
+      "status": "completed",
+      "objective": 2.5,
+      "reference_objective": 2.5,
+      "master_solves": 3,
+      "warm_starts": 2,
+      "column_additions": 2,
+      "guards": {}
+    },
+    {
+      "case": "two_variable",
+      "pricing": "dual",
+      "status": "completed",
+      "objective": 2.5,
+      "reference_objective": 2.5,
+      "master_solves": 3,
+      "warm_starts": 2,
+      "column_additions": 2,
+      "guards": {}
+    },
+    {
+      "case": "two_variable",
+      "pricing": "direct",
+      "status": "completed",
+      "objective": 2.5,
+      "reference_objective": 2.5,
+      "master_solves": 3,
+      "warm_starts": 2,
+      "column_additions": 2,
+      "guards": {}
+    },
+    {
+      "case": "two_variable",
+      "pricing": "intrinsic",
+      "status": "completed",
+      "objective": 2.5,
+      "reference_objective": 2.5,
+      "master_solves": 3,
+      "warm_starts": 2,
+      "column_additions": 2,
+      "guards": {}
+    },
+    {
+      "case": "dependent_rows",
+      "pricing": "affine",
+      "status": "completed",
+      "objective": 2.0,
+      "reference_objective": 2.0,
+      "master_solves": 2,
+      "warm_starts": 1,
+      "column_additions": 1,
+      "guards": {}
+    },
+    {
+      "case": "dependent_rows",
+      "pricing": "dual",
+      "status": "completed",
+      "objective": 2.0,
+      "reference_objective": 2.0,
+      "master_solves": 1,
+      "warm_starts": 0,
+      "column_additions": 0,
+      "guards": {}
+    },
+    {
+      "case": "dependent_rows",
+      "pricing": "direct",
+      "status": "completed",
+      "objective": 2.0,
+      "reference_objective": 2.0,
+      "master_solves": 2,
+      "warm_starts": 1,
+      "column_additions": 1,
+      "guards": {}
+    },
+    {
+      "case": "dependent_rows",
+      "pricing": "intrinsic",
+      "status": "completed",
+      "objective": 2.0,
+      "reference_objective": 2.0,
+      "master_solves": 1,
+      "warm_starts": 0,
+      "column_additions": 0,
+      "guards": {}
+    },
+    {
+      "case": "fixed_box",
+      "pricing": "affine",
+      "status": "completed",
+      "objective": 0.0,
+      "reference_objective": -0.0,
+      "master_solves": 1,
+      "warm_starts": 0,
+      "column_additions": 0,
+      "guards": {}
+    },
+    {
+      "case": "fixed_box",
+      "pricing": "dual",
+      "status": "completed",
+      "objective": 0.0,
+      "reference_objective": -0.0,
+      "master_solves": 1,
+      "warm_starts": 0,
+      "column_additions": 0,
+      "guards": {}
+    },
+    {
+      "case": "fixed_box",
+      "pricing": "direct",
+      "status": "completed",
+      "objective": 0.0,
+      "reference_objective": -0.0,
+      "master_solves": 1,
+      "warm_starts": 0,
+      "column_additions": 0,
+      "guards": {}
+    },
+    {
+      "case": "fixed_box",
+      "pricing": "intrinsic",
+      "status": "completed",
+      "objective": 0.0,
+      "reference_objective": -0.0,
+      "master_solves": 1,
+      "warm_starts": 0,
+      "column_additions": 0,
+      "guards": {}
+    },
+    {
+      "case": "zero_rows",
+      "pricing": "affine",
+      "status": "completed",
+      "objective": 4.0,
+      "reference_objective": 4.0,
+      "master_solves": 2,
+      "warm_starts": 1,
+      "column_additions": 1,
+      "guards": {}
+    },
+    {
+      "case": "zero_rows",
+      "pricing": "dual",
+      "status": "completed",
+      "objective": 4.0,
+      "reference_objective": 4.0,
+      "master_solves": 2,
+      "warm_starts": 1,
+      "column_additions": 1,
+      "guards": {}
+    },
+    {
+      "case": "zero_rows",
+      "pricing": "direct",
+      "status": "completed",
+      "objective": 4.0,
+      "reference_objective": 4.0,
+      "master_solves": 2,
+      "warm_starts": 1,
+      "column_additions": 1,
+      "guards": {}
+    },
+    {
+      "case": "zero_rows",
+      "pricing": "intrinsic",
+      "status": "completed",
+      "objective": 4.0,
+      "reference_objective": 4.0,
+      "master_solves": 2,
+      "warm_starts": 1,
+      "column_additions": 1,
+      "guards": {}
+    },
+    {
+      "case": "fhyz2009",
+      "pricing": "affine",
+      "status": "completed",
+      "objective": 16.839442862872616,
+      "reference_objective": 16.839442862872612,
+      "master_solves": 18,
+      "warm_starts": 17,
+      "column_additions": 17,
+      "guards": {}
+    },
+    {
+      "case": "fhyz2009",
+      "pricing": "dual",
+      "status": "completed",
+      "objective": 16.839442862872612,
+      "reference_objective": 16.839442862872612,
+      "master_solves": 15,
+      "warm_starts": 14,
+      "column_additions": 14,
+      "guards": {}
+    },
+    {
+      "case": "fhyz2009",
+      "pricing": "direct",
+      "status": "completed",
+      "objective": 16.839442862872616,
+      "reference_objective": 16.839442862872612,
+      "master_solves": 16,
+      "warm_starts": 15,
+      "column_additions": 15,
+      "guards": {}
+    },
+    {
+      "case": "fhyz2009",
+      "pricing": "intrinsic",
+      "status": "completed",
+      "objective": 16.83944286287262,
+      "reference_objective": 16.839442862872612,
+      "master_solves": 18,
+      "warm_starts": 17,
+      "column_additions": 17,
+      "guards": {}
+    },
+    {
+      "case": "dense_feasible",
+      "pricing": "affine",
+      "status": "completed",
+      "objective": 5.6017713705552765,
+      "reference_objective": 5.6017713705552765,
+      "master_solves": 20,
+      "warm_starts": 19,
+      "column_additions": 19,
+      "guards": {}
+    },
+    {
+      "case": "dense_feasible",
+      "pricing": "dual",
+      "status": "completed",
+      "objective": 5.601771370555275,
+      "reference_objective": 5.6017713705552765,
+      "master_solves": 21,
+      "warm_starts": 20,
+      "column_additions": 20,
+      "guards": {}
+    },
+    {
+      "case": "dense_feasible",
+      "pricing": "direct",
+      "status": "completed",
+      "objective": 5.6017713705552765,
+      "reference_objective": 5.6017713705552765,
+      "master_solves": 22,
+      "warm_starts": 21,
+      "column_additions": 21,
+      "guards": {}
+    },
+    {
+      "case": "dense_feasible",
+      "pricing": "intrinsic",
+      "status": "completed",
+      "objective": 5.6017713705552765,
+      "reference_objective": 5.6017713705552765,
+      "master_solves": 19,
+      "warm_starts": 18,
+      "column_additions": 18,
+      "guards": {}
+    },
+    {
+      "case": "designed_degenerate",
+      "pricing": "affine",
+      "status": "completed",
+      "objective": 12.381583648591699,
+      "reference_objective": 12.381583648591699,
+      "master_solves": 18,
+      "warm_starts": 17,
+      "column_additions": 17,
+      "guards": {}
+    },
+    {
+      "case": "designed_degenerate",
+      "pricing": "dual",
+      "status": "completed",
+      "objective": 12.381583648591699,
+      "reference_objective": 12.381583648591699,
+      "master_solves": 16,
+      "warm_starts": 15,
+      "column_additions": 15,
+      "guards": {}
+    },
+    {
+      "case": "designed_degenerate",
+      "pricing": "direct",
+      "status": "completed",
+      "objective": 12.381583648591699,
+      "reference_objective": 12.381583648591699,
+      "master_solves": 18,
+      "warm_starts": 17,
+      "column_additions": 17,
+      "guards": {}
+    },
+    {
+      "case": "designed_degenerate",
+      "pricing": "intrinsic",
+      "status": "completed",
+      "objective": 12.381583648591699,
+      "reference_objective": 12.381583648591699,
+      "master_solves": 11,
+      "warm_starts": 10,
+      "column_additions": 10,
+      "guards": {}
+    }
+  ],
+  "intrinsic_row_representation_errors": [
+    4.440892098500626e-15,
+    4.440892098500626e-15,
+    3.552713678800501e-15
+  ],
+  "intrinsic_basis_rotation_error": 2.220446049250313e-15,
+  "infeasible_phase_i_detected": true,
+  "highs_version": "1.12.0",
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.18.1",
+  "source_sha256": {
+    "persistent.py": "5aaa0d545164679875ec2dfca6d10d2e95473feaff15835c9d5f00ebe3ddc0dd",
+    "smoke.py": "60e95a7f46f8c8936034211a282e62cdd30dac8344d93e45bb5eba5f12582672"
+  }
+}

@@ -1,0 +1,631 @@
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261128__persistent_affine", "status": "completed", "cpu_s": 0.16602099999999986, "wall_s": 0.16652267519384623}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261128__persistent_dual", "status": "completed", "cpu_s": 0.07095699999999994, "wall_s": 0.07125574257224798}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 0.13914999999999988, "wall_s": 0.1397296069189906}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261128__lp_newton", "status": "completed", "cpu_s": 0.04657, "wall_s": 0.04661382781341672}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261128__direct_highs", "status": "completed", "cpu_s": 0.005849999999999911, "wall_s": 0.005890259984880686}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261129__persistent_dual", "status": "completed", "cpu_s": 0.06714499999999979, "wall_s": 0.06727261515334249}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261129__persistent_intrinsic", "status": "completed", "cpu_s": 0.13587799999999994, "wall_s": 0.13625930435955524}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261129__lp_newton", "status": "completed", "cpu_s": 0.10253800000000002, "wall_s": 0.10270240111276507}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261129__direct_highs", "status": "completed", "cpu_s": 0.00692500000000007, "wall_s": 0.006938336882740259}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261129__persistent_affine", "status": "completed", "cpu_s": 0.16801299999999997, "wall_s": 0.1689217803068459}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261130__persistent_intrinsic", "status": "completed", "cpu_s": 0.1290199999999997, "wall_s": 0.12965873163193464}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261130__lp_newton", "status": "completed", "cpu_s": 0.04998900000000006, "wall_s": 0.050317577086389065}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261130__direct_highs", "status": "completed", "cpu_s": 0.007464999999999833, "wall_s": 0.00768708623945713}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261130__persistent_affine", "status": "completed", "cpu_s": 0.16683400000000015, "wall_s": 0.16766574513167143}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261130__persistent_dual", "status": "completed", "cpu_s": 0.07430999999999965, "wall_s": 0.07504897890612483}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261131__lp_newton", "status": "completed", "cpu_s": 0.05693400000000004, "wall_s": 0.05711733689531684}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261131__direct_highs", "status": "completed", "cpu_s": 0.0061069999999996405, "wall_s": 0.006253773812204599}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261131__persistent_affine", "status": "completed", "cpu_s": 0.15514099999999997, "wall_s": 0.15588233200833201}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261131__persistent_dual", "status": "completed", "cpu_s": 0.0667629999999999, "wall_s": 0.06697981804609299}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261131__persistent_intrinsic", "status": "completed", "cpu_s": 0.17268499999999998, "wall_s": 0.17346323374658823}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261132__direct_highs", "status": "completed", "cpu_s": 0.007465999999999973, "wall_s": 0.007667448837310076}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261132__persistent_affine", "status": "completed", "cpu_s": 0.15384900000000012, "wall_s": 0.15445209527388215}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261132__persistent_dual", "status": "completed", "cpu_s": 0.06746699999999972, "wall_s": 0.06766616506502032}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261132__persistent_intrinsic", "status": "completed", "cpu_s": 0.13864800000000033, "wall_s": 0.13909917324781418}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261132__lp_newton", "status": "completed", "cpu_s": 0.083955, "wall_s": 0.0845721741206944}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261133__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261133__persistent_affine", "status": "completed", "cpu_s": 0.15322799999999992, "wall_s": 0.1536017800681293}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261133__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261133__persistent_dual", "status": "completed", "cpu_s": 0.07088899999999976, "wall_s": 0.07163863815367222}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261133__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261133__persistent_intrinsic", "status": "completed", "cpu_s": 0.1264479999999999, "wall_s": 0.12697960017248988}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261133__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261133__lp_newton", "status": "completed", "cpu_s": 0.056170000000000275, "wall_s": 0.05640024412423372}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261133__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261133__direct_highs", "status": "completed", "cpu_s": 0.006738000000000355, "wall_s": 0.006804353091865778}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261134__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261134__persistent_dual", "status": "completed", "cpu_s": 0.07974999999999977, "wall_s": 0.0802694819867611}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261134__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261134__persistent_intrinsic", "status": "completed", "cpu_s": 0.15521299999999982, "wall_s": 0.15676892176270485}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261134__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261134__lp_newton", "status": "completed", "cpu_s": 0.06345000000000045, "wall_s": 0.06397576164454222}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261134__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261134__direct_highs", "status": "completed", "cpu_s": 0.007823000000000135, "wall_s": 0.008111170958727598}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261134__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261134__persistent_affine", "status": "completed", "cpu_s": 0.2013910000000001, "wall_s": 0.20476926676928997}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261135__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261135__persistent_intrinsic", "status": "completed", "cpu_s": 0.1363500000000002, "wall_s": 0.1380160520784557}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261135__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261135__lp_newton", "status": "completed", "cpu_s": 0.06298399999999926, "wall_s": 0.06358271511271596}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261135__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261135__direct_highs", "status": "completed", "cpu_s": 0.006680000000000241, "wall_s": 0.007120901253074408}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261135__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261135__persistent_affine", "status": "completed", "cpu_s": 0.1644060000000005, "wall_s": 0.16623498871922493}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261135__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261135__persistent_dual", "status": "completed", "cpu_s": 0.07487099999999991, "wall_s": 0.07547187758609653}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261136__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261136__lp_newton", "status": "completed", "cpu_s": 0.06802899999999923, "wall_s": 0.06908942200243473}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261136__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261136__direct_highs", "status": "completed", "cpu_s": 0.008752999999999567, "wall_s": 0.008811151143163443}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261136__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261136__persistent_affine", "status": "completed", "cpu_s": 0.22113899999999997, "wall_s": 0.23010631185024977}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261136__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261136__persistent_dual", "status": "completed", "cpu_s": 0.07794599999999985, "wall_s": 0.07889180490747094}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261136__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261136__persistent_intrinsic", "status": "completed", "cpu_s": 0.1575949999999997, "wall_s": 0.15935937082394958}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261137__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261137__direct_highs", "status": "completed", "cpu_s": 0.008744000000000085, "wall_s": 0.009080813731998205}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261137__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261137__persistent_affine", "status": "completed", "cpu_s": 0.19479800000000047, "wall_s": 0.1964657288044691}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261137__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261137__persistent_dual", "status": "completed", "cpu_s": 0.08624800000000032, "wall_s": 0.08668009098619223}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261137__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261137__persistent_intrinsic", "status": "completed", "cpu_s": 0.1463649999999994, "wall_s": 0.14696395490318537}
+{"event": "start", "run_id": "primary__fhyz2009_m10_n200_s20261137__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m10_n200_s20261137__lp_newton", "status": "completed", "cpu_s": 0.06832399999999961, "wall_s": 0.06847855495288968}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261128__persistent_affine", "status": "completed", "cpu_s": 10.195459, "wall_s": 10.422313540708274}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261128__persistent_dual", "status": "completed", "cpu_s": 6.354174, "wall_s": 6.500221360940486}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 11.549416, "wall_s": 11.661935342941433}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261128__lp_newton", "status": "completed", "cpu_s": 3.4077039999999954, "wall_s": 3.4419794701971114}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261128__direct_highs", "status": "completed", "cpu_s": 0.03878699999999924, "wall_s": 0.03931555803865194}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261129__persistent_dual", "status": "completed", "cpu_s": 6.32105, "wall_s": 6.382744419854134}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261129__persistent_intrinsic", "status": "completed", "cpu_s": 11.928953999999997, "wall_s": 12.05987768387422}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261129__lp_newton", "status": "completed", "cpu_s": 5.027386, "wall_s": 5.150198940187693}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261129__direct_highs", "status": "completed", "cpu_s": 0.035835999999996204, "wall_s": 0.036376632284373045}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261129__persistent_affine", "status": "completed", "cpu_s": 12.818908999999998, "wall_s": 13.119649269152433}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261130__persistent_intrinsic", "status": "completed", "cpu_s": 13.113439, "wall_s": 13.270798462908715}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261130__lp_newton", "status": "numerical_failure", "cpu_s": 3.8264700000000005, "wall_s": 3.8787601199001074}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261130__direct_highs", "status": "completed", "cpu_s": 0.03233799999999576, "wall_s": 0.032555710058659315}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261130__persistent_affine", "status": "completed", "cpu_s": 15.174342999999993, "wall_s": 15.46366494288668}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261130__persistent_dual", "status": "completed", "cpu_s": 7.748994999999994, "wall_s": 7.931212183088064}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261131__lp_newton", "status": "completed", "cpu_s": 3.3911209999999983, "wall_s": 3.435796483885497}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261131__direct_highs", "status": "completed", "cpu_s": 0.03244700000000478, "wall_s": 0.03250920493155718}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261131__persistent_affine", "status": "completed", "cpu_s": 13.069673000000009, "wall_s": 13.212559076957405}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261131__persistent_dual", "status": "completed", "cpu_s": 7.305034000000006, "wall_s": 7.542085669003427}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261131__persistent_intrinsic", "status": "completed", "cpu_s": 12.109401999999989, "wall_s": 12.285915999207646}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261132__direct_highs", "status": "completed", "cpu_s": 0.03441599999999312, "wall_s": 0.034473052714020014}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261132__persistent_affine", "status": "completed", "cpu_s": 14.215912000000003, "wall_s": 14.38880976010114}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261132__persistent_dual", "status": "completed", "cpu_s": 7.343105000000008, "wall_s": 7.489605398848653}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261132__persistent_intrinsic", "status": "completed", "cpu_s": 14.937385000000006, "wall_s": 15.395465748384595}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261132__lp_newton", "status": "time_limit", "cpu_s": 58.75204500000001, "wall_s": 60.000491166953}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261133__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261133__persistent_affine", "status": "completed", "cpu_s": 18.033033999999986, "wall_s": 18.567451991140842}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261133__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261133__persistent_dual", "status": "completed", "cpu_s": 7.019538000000011, "wall_s": 7.08719944069162}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261133__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261133__persistent_intrinsic", "status": "completed", "cpu_s": 13.179108999999983, "wall_s": 13.32423548027873}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261133__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261133__lp_newton", "status": "completed", "cpu_s": 4.055345999999986, "wall_s": 4.111425906885415}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261133__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261133__direct_highs", "status": "completed", "cpu_s": 0.0377250000000231, "wall_s": 0.03791199717670679}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261134__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261134__persistent_dual", "status": "completed", "cpu_s": 6.354799000000014, "wall_s": 6.488976129796356}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261134__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261134__persistent_intrinsic", "status": "completed", "cpu_s": 13.232485999999994, "wall_s": 13.388430912047625}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261134__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261134__lp_newton", "status": "completed", "cpu_s": 3.062958999999978, "wall_s": 3.104053023736924}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261134__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261134__direct_highs", "status": "completed", "cpu_s": 0.03615899999999783, "wall_s": 0.03675819095224142}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261134__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261134__persistent_affine", "status": "completed", "cpu_s": 13.542224999999974, "wall_s": 13.705631172284484}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261135__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261135__persistent_intrinsic", "status": "completed", "cpu_s": 12.551953000000026, "wall_s": 12.73655358189717}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261135__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261135__lp_newton", "status": "completed", "cpu_s": 4.370103999999969, "wall_s": 4.552907112985849}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261135__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261135__direct_highs", "status": "completed", "cpu_s": 0.032300000000020646, "wall_s": 0.032434457913041115}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261135__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261135__persistent_affine", "status": "completed", "cpu_s": 15.030589999999961, "wall_s": 15.212496974971145}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261135__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261135__persistent_dual", "status": "completed", "cpu_s": 7.0913589999999544, "wall_s": 7.167678338941187}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261136__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261136__lp_newton", "status": "completed", "cpu_s": 3.9955620000000067, "wall_s": 4.052947632968426}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261136__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261136__direct_highs", "status": "completed", "cpu_s": 0.034463000000016564, "wall_s": 0.03448517108336091}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261136__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261136__persistent_affine", "status": "completed", "cpu_s": 12.046620000000019, "wall_s": 12.262519874144346}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261136__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261136__persistent_dual", "status": "completed", "cpu_s": 6.518367000000012, "wall_s": 6.590890467166901}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261136__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261136__persistent_intrinsic", "status": "completed", "cpu_s": 11.867277000000001, "wall_s": 12.006151013076305}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261137__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261137__direct_highs", "status": "completed", "cpu_s": 0.03195099999999229, "wall_s": 0.0319965947419405}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261137__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261137__persistent_affine", "status": "completed", "cpu_s": 15.324387999999999, "wall_s": 15.518312333151698}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261137__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261137__persistent_dual", "status": "completed", "cpu_s": 7.295665000000042, "wall_s": 7.465701310895383}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261137__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261137__persistent_intrinsic", "status": "completed", "cpu_s": 13.338098000000002, "wall_s": 13.482758588157594}
+{"event": "start", "run_id": "primary__fhyz2009_m50_n350_s20261137__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m50_n350_s20261137__lp_newton", "status": "completed", "cpu_s": 3.863090999999997, "wall_s": 3.915908355265856}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261128__persistent_affine", "status": "time_limit", "cpu_s": 59.184789999999964, "wall_s": 60.00341822486371}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261128__persistent_dual", "status": "time_limit", "cpu_s": 59.45488800000004, "wall_s": 60.004365833010525}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261128__persistent_intrinsic", "status": "time_limit", "cpu_s": 58.96562499999993, "wall_s": 60.001834276132286}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261128__lp_newton", "status": "completed", "cpu_s": 56.69233900000006, "wall_s": 57.817502544261515}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261128__direct_highs", "status": "completed", "cpu_s": 0.11863800000003266, "wall_s": 0.12002722127363086}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261129__persistent_dual", "status": "time_limit", "cpu_s": 58.85292300000003, "wall_s": 60.00372588587925}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261129__persistent_intrinsic", "status": "time_limit", "cpu_s": 58.72425499999997, "wall_s": 60.00168121885508}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261129__lp_newton", "status": "completed", "cpu_s": 56.32335999999998, "wall_s": 58.0077497670427}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261129__direct_highs", "status": "completed", "cpu_s": 0.1250799999999117, "wall_s": 0.12535071885213256}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261129__persistent_affine", "status": "time_limit", "cpu_s": 58.925174000000084, "wall_s": 60.001922418829054}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261130__persistent_intrinsic", "status": "time_limit", "cpu_s": 59.049450999999976, "wall_s": 60.0039974860847}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261130__lp_newton", "status": "time_limit", "cpu_s": 59.00179200000002, "wall_s": 60.00062558893114}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261130__direct_highs", "status": "completed", "cpu_s": 0.14560300000016468, "wall_s": 0.14795326860621572}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261130__persistent_affine", "status": "time_limit", "cpu_s": 58.81130700000017, "wall_s": 60.00833939900622}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261130__persistent_dual", "status": "time_limit", "cpu_s": 59.26833600000009, "wall_s": 60.00687753781676}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261131__lp_newton", "status": "time_limit", "cpu_s": 58.8457249999999, "wall_s": 60.00482259411365}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261131__direct_highs", "status": "completed", "cpu_s": 0.13766800000007606, "wall_s": 0.13886223314329982}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261131__persistent_affine", "status": "time_limit", "cpu_s": 59.030189000000064, "wall_s": 60.00614722631872}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261131__persistent_dual", "status": "time_limit", "cpu_s": 59.209519, "wall_s": 60.012603347189724}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261131__persistent_intrinsic", "status": "time_limit", "cpu_s": 58.875819999999976, "wall_s": 60.00196534814313}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261132__direct_highs", "status": "completed", "cpu_s": 0.14139000000000124, "wall_s": 0.1428179619833827}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261132__persistent_affine", "status": "time_limit", "cpu_s": 58.82584100000008, "wall_s": 60.010341650340706}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261132__persistent_dual", "status": "time_limit", "cpu_s": 58.67598799999996, "wall_s": 60.00254320213571}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261132__persistent_intrinsic", "status": "time_limit", "cpu_s": 58.739585000000034, "wall_s": 60.003929713740945}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261132__lp_newton", "status": "completed", "cpu_s": 38.40393100000006, "wall_s": 39.13369739893824}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261133__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261133__persistent_affine", "status": "time_limit", "cpu_s": 58.65370900000016, "wall_s": 60.01969202281907}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261133__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261133__persistent_dual", "status": "time_limit", "cpu_s": 59.144047, "wall_s": 60.00305644189939}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261133__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261133__persistent_intrinsic", "status": "time_limit", "cpu_s": 58.84326599999986, "wall_s": 60.00160110089928}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261133__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261133__lp_newton", "status": "completed", "cpu_s": 52.74424700000009, "wall_s": 52.86626966530457}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261133__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261133__direct_highs", "status": "completed", "cpu_s": 0.10637599999995473, "wall_s": 0.10640767402946949}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261134__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261134__persistent_dual", "status": "time_limit", "cpu_s": 59.849586000000045, "wall_s": 60.014219905249774}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261134__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261134__persistent_intrinsic", "status": "time_limit", "cpu_s": 59.96442400000001, "wall_s": 60.007101732771844}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261134__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261134__lp_newton", "status": "completed", "cpu_s": 50.80817500000012, "wall_s": 51.14812680892646}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261134__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261134__direct_highs", "status": "completed", "cpu_s": 0.10318600000005063, "wall_s": 0.10320480586960912}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261134__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261134__persistent_affine", "status": "time_limit", "cpu_s": 59.9338580000001, "wall_s": 60.01436230679974}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261135__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261135__persistent_intrinsic", "status": "time_limit", "cpu_s": 59.773135999999795, "wall_s": 60.000499138142914}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261135__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261135__lp_newton", "status": "completed", "cpu_s": 46.02598100000023, "wall_s": 46.13335656002164}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261135__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261135__direct_highs", "status": "completed", "cpu_s": 0.1178939999999784, "wall_s": 0.11791714793071151}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261135__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261135__persistent_affine", "status": "time_limit", "cpu_s": 58.451758000000154, "wall_s": 60.00071174558252}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261135__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261135__persistent_dual", "status": "time_limit", "cpu_s": 59.49931400000014, "wall_s": 60.00585657497868}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261136__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261136__lp_newton", "status": "completed", "cpu_s": 54.71346399999993, "wall_s": 55.69626082200557}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261136__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261136__direct_highs", "status": "completed", "cpu_s": 0.11838799999986804, "wall_s": 0.11841277917847037}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261136__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261136__persistent_affine", "status": "time_limit", "cpu_s": 59.706812999999784, "wall_s": 60.00732739176601}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261136__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261136__persistent_dual", "status": "time_limit", "cpu_s": 59.952050999999756, "wall_s": 60.000461293850094}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261136__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261136__persistent_intrinsic", "status": "time_limit", "cpu_s": 59.08121900000015, "wall_s": 60.003770771902055}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261137__direct_highs"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261137__direct_highs", "status": "completed", "cpu_s": 0.1451720000000023, "wall_s": 0.1458224761299789}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261137__persistent_affine"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261137__persistent_affine", "status": "time_limit", "cpu_s": 58.85411299999987, "wall_s": 60.00131118204445}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261137__persistent_dual"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261137__persistent_dual", "status": "time_limit", "cpu_s": 59.05283700000018, "wall_s": 60.00282261893153}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261137__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261137__persistent_intrinsic", "status": "time_limit", "cpu_s": 59.292817000000014, "wall_s": 60.016953374724835}
+{"event": "start", "run_id": "primary__fhyz2009_m100_n500_s20261137__lp_newton"}
+{"event": "finish", "run_id": "primary__fhyz2009_m100_n500_s20261137__lp_newton", "status": "time_limit", "cpu_s": 59.25580500000024, "wall_s": 60.008833040017635}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261128__persistent_affine", "status": "completed", "cpu_s": 0.08238900000014837, "wall_s": 0.0825933450832963}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261128__persistent_dual", "status": "completed", "cpu_s": 0.038532000000031985, "wall_s": 0.038623534608632326}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 0.07559200000014243, "wall_s": 0.07584107294678688}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261128__lp_newton", "status": "completed", "cpu_s": 0.036674999999831925, "wall_s": 0.03678946569561958}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261128__direct_highs", "status": "completed", "cpu_s": 0.004323999999996886, "wall_s": 0.004329205024987459}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261129__persistent_dual", "status": "completed", "cpu_s": 0.04972600000019156, "wall_s": 0.04990958236157894}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261129__persistent_intrinsic", "status": "completed", "cpu_s": 0.0818160000003445, "wall_s": 0.08205762412399054}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261129__lp_newton", "status": "completed", "cpu_s": 0.036450000000058935, "wall_s": 0.03673148714005947}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261129__direct_highs", "status": "completed", "cpu_s": 0.005192999999962922, "wall_s": 0.005252659320831299}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261129__persistent_affine", "status": "completed", "cpu_s": 0.10683800000015253, "wall_s": 0.1075602499768138}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261130__persistent_intrinsic", "status": "completed", "cpu_s": 0.0783779999997023, "wall_s": 0.07893342524766922}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261130__lp_newton", "status": "completed", "cpu_s": 0.03277600000001257, "wall_s": 0.03295623091980815}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261130__direct_highs", "status": "completed", "cpu_s": 0.004597999999987223, "wall_s": 0.004609484691172838}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261130__persistent_affine", "status": "completed", "cpu_s": 0.08342900000025111, "wall_s": 0.08361563878133893}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261130__persistent_dual", "status": "completed", "cpu_s": 0.036507999999685126, "wall_s": 0.03659051610156894}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261131__lp_newton", "status": "completed", "cpu_s": 0.0456570000001193, "wall_s": 0.045694186352193356}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261131__direct_highs", "status": "completed", "cpu_s": 0.004631000000244967, "wall_s": 0.0046490998938679695}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261131__persistent_affine", "status": "completed", "cpu_s": 0.08839999999963766, "wall_s": 0.08866703603416681}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261131__persistent_dual", "status": "completed", "cpu_s": 0.04359400000021196, "wall_s": 0.043891030829399824}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261131__persistent_intrinsic", "status": "completed", "cpu_s": 0.08305400000017471, "wall_s": 0.08370613539591432}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261132__direct_highs", "status": "completed", "cpu_s": 0.004719999999906577, "wall_s": 0.004730521701276302}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261132__persistent_affine", "status": "completed", "cpu_s": 0.07667799999990166, "wall_s": 0.07688377797603607}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261132__persistent_dual", "status": "completed", "cpu_s": 0.0360169999999016, "wall_s": 0.036166802048683167}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261132__persistent_intrinsic", "status": "completed", "cpu_s": 0.06932699999970282, "wall_s": 0.06940051820129156}
+{"event": "start", "run_id": "primary__dense_feasible_m10_n40_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m10_n40_s20261132__lp_newton", "status": "completed", "cpu_s": 0.03270799999972951, "wall_s": 0.03283751616254449}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261128__persistent_affine", "status": "completed", "cpu_s": 1.5279579999996713, "wall_s": 1.5424992921762168}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261128__persistent_dual", "status": "completed", "cpu_s": 0.3420219999998153, "wall_s": 0.3456537136808038}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 1.3191249999999854, "wall_s": 1.3320819209329784}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261128__lp_newton", "status": "completed", "cpu_s": 0.11288299999978335, "wall_s": 0.11442276136949658}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261128__direct_highs", "status": "completed", "cpu_s": 0.01236399999970672, "wall_s": 0.012445518746972084}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261129__persistent_dual", "status": "completed", "cpu_s": 0.39661300000034316, "wall_s": 0.39950952120125294}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261129__persistent_intrinsic", "status": "completed", "cpu_s": 1.3740069999998923, "wall_s": 1.384930974803865}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261129__lp_newton", "status": "completed", "cpu_s": 0.14092800000025818, "wall_s": 0.14145477674901485}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261129__direct_highs", "status": "completed", "cpu_s": 0.01319999999986976, "wall_s": 0.013584529049694538}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261129__persistent_affine", "status": "completed", "cpu_s": 1.4473080000002483, "wall_s": 1.599239198025316}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261130__persistent_intrinsic", "status": "completed", "cpu_s": 1.6361959999999272, "wall_s": 1.6585219609551132}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261130__lp_newton", "status": "completed", "cpu_s": 0.10361700000021301, "wall_s": 0.10458730300888419}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261130__direct_highs", "status": "completed", "cpu_s": 0.011775999999827036, "wall_s": 0.011802538763731718}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261130__persistent_affine", "status": "completed", "cpu_s": 1.8535080000001471, "wall_s": 1.9413212221115828}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261130__persistent_dual", "status": "completed", "cpu_s": 0.4194079999997484, "wall_s": 0.42257270915433764}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261131__lp_newton", "status": "completed", "cpu_s": 0.16339000000016313, "wall_s": 0.1642165412195027}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261131__direct_highs", "status": "completed", "cpu_s": 0.006394000000000233, "wall_s": 0.006417974829673767}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261131__persistent_affine", "status": "completed", "cpu_s": 1.5413939999998547, "wall_s": 1.572366364300251}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261131__persistent_dual", "status": "completed", "cpu_s": 0.4442519999997785, "wall_s": 0.4555280217900872}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261131__persistent_intrinsic", "status": "completed", "cpu_s": 1.5672289999997702, "wall_s": 1.583404169883579}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261132__direct_highs", "status": "completed", "cpu_s": 0.0065230000000156, "wall_s": 0.006548712030053139}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261132__persistent_affine", "status": "completed", "cpu_s": 1.628657000000203, "wall_s": 1.6467281896620989}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261132__persistent_dual", "status": "completed", "cpu_s": 0.37479499999972177, "wall_s": 0.37777660181745887}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261132__persistent_intrinsic", "status": "completed", "cpu_s": 1.586203999999725, "wall_s": 1.5993956769816577}
+{"event": "start", "run_id": "primary__dense_feasible_m20_n80_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m20_n80_s20261132__lp_newton", "status": "completed", "cpu_s": 0.10648500000024796, "wall_s": 0.10683785006403923}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261128__persistent_affine", "status": "completed", "cpu_s": 2.831032999999934, "wall_s": 2.8578677088953555}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261128__persistent_dual", "status": "completed", "cpu_s": 1.376488999999765, "wall_s": 1.4336003386415541}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 3.076281999999992, "wall_s": 3.127693152986467}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261128__lp_newton", "status": "completed", "cpu_s": 0.33853199999975914, "wall_s": 0.34145452501252294}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261128__direct_highs", "status": "completed", "cpu_s": 0.020085000000108266, "wall_s": 0.020208343863487244}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261129__persistent_dual", "status": "completed", "cpu_s": 1.3105109999996785, "wall_s": 1.353514265269041}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261129__persistent_intrinsic", "status": "completed", "cpu_s": 3.008947999999691, "wall_s": 3.086059729102999}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261129__lp_newton", "status": "completed", "cpu_s": 0.4220879999998033, "wall_s": 0.4243754530325532}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261129__direct_highs", "status": "completed", "cpu_s": 0.01979399999981979, "wall_s": 0.01983147906139493}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261129__persistent_affine", "status": "completed", "cpu_s": 3.3389459999998508, "wall_s": 3.3805358349345624}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261130__persistent_intrinsic", "status": "completed", "cpu_s": 3.9302739999998266, "wall_s": 3.9794627050869167}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261130__lp_newton", "status": "completed", "cpu_s": 0.3185440000002018, "wall_s": 0.3275542161427438}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261130__direct_highs", "status": "completed", "cpu_s": 0.02038700000002791, "wall_s": 0.020442286040633917}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261130__persistent_affine", "status": "completed", "cpu_s": 3.790240999999696, "wall_s": 3.8353397990576923}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261130__persistent_dual", "status": "completed", "cpu_s": 1.464614999999867, "wall_s": 1.4797198041342199}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261131__lp_newton", "status": "completed", "cpu_s": 0.4797310000003563, "wall_s": 0.4815096780657768}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261131__direct_highs", "status": "completed", "cpu_s": 0.02335300000004281, "wall_s": 0.023377134930342436}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261131__persistent_affine", "status": "completed", "cpu_s": 3.3656310000001213, "wall_s": 3.4806807176209986}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261131__persistent_dual", "status": "completed", "cpu_s": 1.3109519999998156, "wall_s": 1.3232457279227674}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261131__persistent_intrinsic", "status": "completed", "cpu_s": 3.295419000000038, "wall_s": 3.3269002200104296}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261132__direct_highs", "status": "completed", "cpu_s": 0.017888000000311877, "wall_s": 0.018324068747460842}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261132__persistent_affine", "status": "completed", "cpu_s": 3.4604029999995873, "wall_s": 3.494891416747123}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261132__persistent_dual", "status": "completed", "cpu_s": 1.5274289999997563, "wall_s": 1.548756329342723}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261132__persistent_intrinsic", "status": "completed", "cpu_s": 3.0940489999998135, "wall_s": 3.121776472311467}
+{"event": "start", "run_id": "primary__dense_feasible_m30_n120_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__dense_feasible_m30_n120_s20261132__lp_newton", "status": "completed", "cpu_s": 0.32097299999986717, "wall_s": 0.32213978515937924}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261128__persistent_affine", "status": "completed", "cpu_s": 0.06405599999970946, "wall_s": 0.06423336826264858}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261128__persistent_dual", "status": "completed", "cpu_s": 0.04413799999974799, "wall_s": 0.04423679877072573}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 0.08030400000006921, "wall_s": 0.08062996808439493}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261128__lp_newton", "status": "completed", "cpu_s": 0.013713000000279862, "wall_s": 0.013767099007964134}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261128__direct_highs", "status": "completed", "cpu_s": 0.00487699999985125, "wall_s": 0.004900556057691574}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261129__persistent_dual", "status": "completed", "cpu_s": 0.04366600000003018, "wall_s": 0.04382212832570076}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261129__persistent_intrinsic", "status": "completed", "cpu_s": 0.080663000000186, "wall_s": 0.08069997513666749}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261129__lp_newton", "status": "completed", "cpu_s": 0.029596000000310596, "wall_s": 0.029673641081899405}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261129__direct_highs", "status": "completed", "cpu_s": 0.004928000000290922, "wall_s": 0.004945211112499237}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261129__persistent_affine", "status": "completed", "cpu_s": 0.09479600000031496, "wall_s": 0.0954132848419249}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261130__persistent_intrinsic", "status": "completed", "cpu_s": 0.06513799999993353, "wall_s": 0.0655666827224195}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261130__lp_newton", "status": "completed", "cpu_s": 0.02915000000029977, "wall_s": 0.029343376867473125}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261130__direct_highs", "status": "completed", "cpu_s": 0.005075000000033469, "wall_s": 0.005135044921189547}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261130__persistent_affine", "status": "completed", "cpu_s": 0.07631500000024971, "wall_s": 0.07669341890141368}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261130__persistent_dual", "status": "completed", "cpu_s": 0.04383299999972223, "wall_s": 0.04404287412762642}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261131__lp_newton", "status": "completed", "cpu_s": 0.05327399999987392, "wall_s": 0.05340965325012803}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261131__direct_highs", "status": "completed", "cpu_s": 0.004654999999729625, "wall_s": 0.004661039914935827}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261131__persistent_affine", "status": "completed", "cpu_s": 0.06821300000001429, "wall_s": 0.06832465901970863}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261131__persistent_dual", "status": "completed", "cpu_s": 0.05092300000023897, "wall_s": 0.05128631182014942}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261131__persistent_intrinsic", "status": "completed", "cpu_s": 0.07418400000005931, "wall_s": 0.07449717121198773}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261132__direct_highs", "status": "completed", "cpu_s": 0.005682999999862659, "wall_s": 0.005704695824533701}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261132__persistent_affine", "status": "completed", "cpu_s": 0.0887910000001284, "wall_s": 0.08910288894549012}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261132__persistent_dual", "status": "completed", "cpu_s": 0.04168500000014319, "wall_s": 0.041781757958233356}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261132__persistent_intrinsic", "status": "completed", "cpu_s": 0.08847100000002683, "wall_s": 0.08873029984533787}
+{"event": "start", "run_id": "primary__designed_degenerate_m10_n40_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m10_n40_s20261132__lp_newton", "status": "completed", "cpu_s": 0.01389100000005783, "wall_s": 0.013923623133450747}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261128__persistent_affine", "status": "completed", "cpu_s": 1.0987900000000081, "wall_s": 1.1067312830127776}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261128__persistent_dual", "status": "completed", "cpu_s": 0.2316160000000309, "wall_s": 0.2322602686472237}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 1.011880999999903, "wall_s": 1.020078597124666}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261128__lp_newton", "status": "completed", "cpu_s": 0.10210099999994782, "wall_s": 0.10236835340037942}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261128__direct_highs", "status": "completed", "cpu_s": 0.004888999999820953, "wall_s": 0.00490551395341754}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261129__persistent_dual", "status": "completed", "cpu_s": 0.25128499999982523, "wall_s": 0.2517287638038397}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261129__persistent_intrinsic", "status": "completed", "cpu_s": 1.081554999999753, "wall_s": 1.0887104151770473}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261129__lp_newton", "status": "completed", "cpu_s": 0.13263300000016898, "wall_s": 0.1330681242980063}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261129__direct_highs", "status": "completed", "cpu_s": 0.004624000000148953, "wall_s": 0.004627889953553677}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261129__persistent_affine", "status": "completed", "cpu_s": 1.0268780000001243, "wall_s": 1.0408259150572121}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261130__persistent_intrinsic", "status": "completed", "cpu_s": 1.1034440000003087, "wall_s": 1.1138770156539977}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261130__lp_newton", "status": "completed", "cpu_s": 0.098109999999906, "wall_s": 0.09858610387891531}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261130__direct_highs", "status": "completed", "cpu_s": 0.0045860000000175205, "wall_s": 0.004591285716742277}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261130__persistent_affine", "status": "completed", "cpu_s": 0.8448159999998097, "wall_s": 0.8510936591774225}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261130__persistent_dual", "status": "completed", "cpu_s": 0.21594800000002579, "wall_s": 0.21646083984524012}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261131__lp_newton", "status": "completed", "cpu_s": 0.17150600000013583, "wall_s": 0.17204639734700322}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261131__direct_highs", "status": "completed", "cpu_s": 0.004903999999896769, "wall_s": 0.004923034925013781}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261131__persistent_affine", "status": "completed", "cpu_s": 0.9502650000003996, "wall_s": 0.9580396842211485}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261131__persistent_dual", "status": "completed", "cpu_s": 0.2635089999998854, "wall_s": 0.2644234662875533}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261131__persistent_intrinsic", "status": "completed", "cpu_s": 1.0596369999998387, "wall_s": 1.0674036159180105}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261132__direct_highs", "status": "completed", "cpu_s": 0.004911999999876571, "wall_s": 0.004918959457427263}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261132__persistent_affine", "status": "completed", "cpu_s": 1.163054000000102, "wall_s": 1.173881584778428}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261132__persistent_dual", "status": "completed", "cpu_s": 0.24369200000001, "wall_s": 0.2445531920529902}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261132__persistent_intrinsic", "status": "completed", "cpu_s": 1.1013449999995828, "wall_s": 1.1106016049161553}
+{"event": "start", "run_id": "primary__designed_degenerate_m20_n80_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m20_n80_s20261132__lp_newton", "status": "completed", "cpu_s": 0.16018299999996088, "wall_s": 0.16103137796744704}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261128__persistent_affine", "status": "completed", "cpu_s": 1.9909370000000308, "wall_s": 2.0021619903855026}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261128__persistent_dual", "status": "completed", "cpu_s": 1.2648520000002463, "wall_s": 1.2714958097785711}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 4.398604999999861, "wall_s": 4.43512684199959}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261128__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261128__lp_newton", "status": "completed", "cpu_s": 0.18660099999988233, "wall_s": 0.18750545615330338}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261128__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261128__direct_highs", "status": "completed", "cpu_s": 0.005187000000205444, "wall_s": 0.005231644958257675}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261129__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261129__persistent_dual", "status": "completed", "cpu_s": 0.7410379999996621, "wall_s": 0.7436307081952691}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261129__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261129__persistent_intrinsic", "status": "completed", "cpu_s": 2.391787000000022, "wall_s": 2.408997079823166}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261129__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261129__lp_newton", "status": "completed", "cpu_s": 0.0907640000000356, "wall_s": 0.09091732278466225}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261129__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261129__direct_highs", "status": "completed", "cpu_s": 0.005152999999609165, "wall_s": 0.005158558953553438}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261129__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261129__persistent_affine", "status": "completed", "cpu_s": 3.2577860000001237, "wall_s": 3.309472227934748}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261130__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261130__persistent_intrinsic", "status": "completed", "cpu_s": 3.860910000000331, "wall_s": 3.9133398570120335}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261130__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261130__lp_newton", "status": "completed", "cpu_s": 0.2539240000000973, "wall_s": 0.25449285842478275}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261130__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261130__direct_highs", "status": "completed", "cpu_s": 0.004902999999558233, "wall_s": 0.00490778312087059}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261130__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261130__persistent_affine", "status": "completed", "cpu_s": 3.7234490000000733, "wall_s": 3.842057288158685}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261130__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261130__persistent_dual", "status": "completed", "cpu_s": 1.5024129999997058, "wall_s": 1.5128067047335207}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261131__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261131__lp_newton", "status": "completed", "cpu_s": 0.26180599999997867, "wall_s": 0.2624707520008087}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261131__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261131__direct_highs", "status": "completed", "cpu_s": 0.005200999999942724, "wall_s": 0.005229031667113304}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261131__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261131__persistent_affine", "status": "completed", "cpu_s": 4.258303999999953, "wall_s": 4.291590483859181}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261131__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261131__persistent_dual", "status": "completed", "cpu_s": 1.0452900000000227, "wall_s": 1.048523548990488}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261131__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261131__persistent_intrinsic", "status": "completed", "cpu_s": 3.3781960000001163, "wall_s": 3.4030012618750334}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261132__direct_highs"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261132__direct_highs", "status": "completed", "cpu_s": 0.005130999999892083, "wall_s": 0.005135932005941868}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261132__persistent_affine"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261132__persistent_affine", "status": "completed", "cpu_s": 3.5697700000000623, "wall_s": 3.5962192569859326}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261132__persistent_dual"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261132__persistent_dual", "status": "completed", "cpu_s": 1.5232379999997647, "wall_s": 1.5311775631271303}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261132__persistent_intrinsic"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261132__persistent_intrinsic", "status": "completed", "cpu_s": 3.8944189999997434, "wall_s": 3.931870276108384}
+{"event": "start", "run_id": "primary__designed_degenerate_m30_n120_s20261132__lp_newton"}
+{"event": "finish", "run_id": "primary__designed_degenerate_m30_n120_s20261132__lp_newton", "status": "completed", "cpu_s": 0.25887699999975666, "wall_s": 0.25966588966548443}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__persistent_affine", "status": "completed", "cpu_s": 28.404034999999567, "wall_s": 28.76984188426286}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__persistent_dual", "status": "completed", "cpu_s": 10.273177999999916, "wall_s": 10.384451446123421}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 23.449495000000297, "wall_s": 23.661106609273702}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__lp_newton"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__lp_newton", "status": "completed", "cpu_s": 8.237482, "wall_s": 8.3277728529647}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__direct_highs"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m50_n350_s20261128__direct_highs", "status": "completed", "cpu_s": 0.054342999999789754, "wall_s": 0.05470265820622444}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__persistent_dual", "status": "time_limit", "cpu_s": 178.45675699999993, "wall_s": 180.02434736676514}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__persistent_intrinsic", "status": "time_limit", "cpu_s": 177.83736499999986, "wall_s": 180.00313268695027}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__lp_newton"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__lp_newton", "status": "completed", "cpu_s": 79.83260100000007, "wall_s": 81.20270270528272}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__direct_highs"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__direct_highs", "status": "completed", "cpu_s": 0.11579800000026808, "wall_s": 0.11589934676885605}
+{"event": "start", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "sensitivity__fhyz2009_m100_n500_s20261128__persistent_affine", "status": "time_limit", "cpu_s": 179.76439200000004, "wall_s": 180.0438153767027}
+{"event": "start", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__persistent_intrinsic"}
+{"event": "finish", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__persistent_intrinsic", "status": "completed", "cpu_s": 2.2368729999998322, "wall_s": 2.2383095188997686}
+{"event": "start", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__lp_newton"}
+{"event": "finish", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__lp_newton", "status": "completed", "cpu_s": 0.13767299999972238, "wall_s": 0.13767831679433584}
+{"event": "start", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__direct_highs"}
+{"event": "finish", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__direct_highs", "status": "completed", "cpu_s": 0.005094000000099186, "wall_s": 0.005107634700834751}
+{"event": "start", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__persistent_affine"}
+{"event": "finish", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__persistent_affine", "status": "completed", "cpu_s": 3.0019999999999527, "wall_s": 3.0045509939081967}
+{"event": "start", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__persistent_dual"}
+{"event": "finish", "run_id": "sensitivity__designed_degenerate_m30_n120_s20261128__persistent_dual", "status": "completed", "cpu_s": 0.9788250000001426, "wall_s": 0.9795485706999898}
+{"attempts_saved": 315, "primary_attempts_saved": 300, "primary_status_counts": {"persistent_affine": {"completed": 50, "time_limit": 10}, "persistent_dual": {"completed": 50, "time_limit": 10}, "persistent_intrinsic": {"completed": 50, "time_limit": 10}, "lp_newton": {"completed": 55, "time_limit": 4, "numerical_failure": 1}, "direct_highs": {"completed": 60}}, "paired_cpu": [{"numerator": "persistent_affine", "denominator": "persistent_dual", "common_successes": 50, "median_paired_cpu_ratio": 2.2729337681229005, "numerator_faster": 0}, {"numerator": "persistent_intrinsic", "denominator": "persistent_dual", "common_successes": 50, "median_paired_cpu_ratio": 2.0299318529448223, "numerator_faster": 0}, {"numerator": "persistent_intrinsic", "denominator": "persistent_affine", "common_successes": 50, "median_paired_cpu_ratio": 0.9237157951948931, "numerator_faster": 36}], "complete": true, "source_sha256": {"persistent_v3/persistent.py": "5aaa0d545164679875ec2dfca6d10d2e95473feaff15835c9d5f00ebe3ddc0dd", "persistent_v3/driver.py": "a31343b291505b038b917be553cc5dc3e2f7b1c753199fdbee44888b9f1c39e8", "benchmark.py": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2", "supplementary_hybrid.py": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651", "matched_v2/matched_driver.py": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287"}}

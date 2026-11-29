@@ -1,0 +1,123 @@
+{
+  "case_id": "near_n04_p50",
+  "certificate": {
+    "acceptance_gap": "13/40000000",
+    "dual_source": "canonical_interior_stationarity",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "9/4",
+    "pi": [
+      "-1125899906842623",
+      "1125899906842624"
+    ],
+    "quality": "exact_optimum",
+    "upper": "9/4",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 2,
+  "dual_candidates": [
+    {
+      "pi": [
+        "0",
+        "1/2"
+      ],
+      "reduced_costs": [
+        "1/2",
+        "3377699720527871/2251799813685248",
+        "-3377699720527871/2251799813685248",
+        "-1/1125899906842624"
+      ],
+      "source": "returned_projection_ratio",
+      "upper": "24769797950537727/9007199254740992"
+    },
+    {
+      "pi": [
+        "-1125899906842623",
+        "1125899906842624"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "9/4"
+    },
+    {
+      "pi": [
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2"
+      ],
+      "source": "zero_multiplier",
+      "upper": "7/2"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.0009096632711589336,
+  "input_file": "../conditioning_v2/inputs/near_n04_p50.npz",
+  "input_sha256": "9b98f3e88639530403ba617d5e7cbc786a9b6467d0800107e7642e2cce9a9c02",
+  "max_absolute_primal_change": "1/4",
+  "method": "lp_newton",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "3/9007199254740992"
+  },
+  "original_objective": "22517998136852481/9007199254740992",
+  "original_record_sha256": "cd8d6075b0aee6f864d668711037825cae58719a8d0e7346e8a24825abbe7d94",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "3/9007199254740992",
+      "source": "unchanged"
+    },
+    {
+      "fixed_bound_indices": [
+        1,
+        2,
+        3
+      ],
+      "inconsistent": true,
+      "source": "near_bound_affine_repair"
+    },
+    {
+      "feasible": true,
+      "fixed_bound_indices": [],
+      "inconsistent": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "equality_only_repair"
+    }
+  ],
+  "primal_source": "equality_only_repair",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "near_n04_p50__lp_newton",
+  "sanitized_sha256": "7e83fb2bf51a0e10499f3ffe01afa7dfb91d1e4ef4a70d6aa65320fd41c7c035",
+  "stationarity_recovery": {
+    "equation_rank": 2,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1
+    ]
+  }
+}

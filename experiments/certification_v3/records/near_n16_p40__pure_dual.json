@@ -1,0 +1,210 @@
+{
+  "case_id": "near_n16_p40",
+  "certificate": {
+    "acceptance_gap": "347/320000000",
+    "dual_source": "canonical_interior_stationarity",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "315/32",
+    "pi": [
+      "-1099511627775",
+      "1099511627776",
+      "-18691697672175/16",
+      "1168231104512",
+      "-9895604649975/8",
+      "1236950581248",
+      "-20890720927725/16",
+      "1305670057984"
+    ],
+    "quality": "exact_optimum",
+    "upper": "315/32",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 8,
+  "dual_candidates": [
+    {
+      "pi": [
+        "1",
+        "0",
+        "17/16",
+        "0",
+        "9/8",
+        "0",
+        "19/16",
+        "0"
+      ],
+      "reduced_costs": [
+        "0",
+        "1",
+        "-2",
+        "-1/2",
+        "0",
+        "17/16",
+        "-17/8",
+        "-17/32",
+        "0",
+        "9/8",
+        "-9/4",
+        "-9/16",
+        "0",
+        "19/16",
+        "-19/8",
+        "-19/32"
+      ],
+      "source": "returned_master_dual",
+      "upper": "175/16"
+    },
+    {
+      "pi": [
+        "-1099511627775",
+        "1099511627776",
+        "-18691697672175/16",
+        "1168231104512",
+        "-9895604649975/8",
+        "1236950581248",
+        "-20890720927725/16",
+        "1305670057984"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2",
+        "0",
+        "0",
+        "-17/16",
+        "-85/32",
+        "0",
+        "0",
+        "-9/8",
+        "-45/16",
+        "0",
+        "0",
+        "-19/16",
+        "-95/32"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "315/32"
+    },
+    {
+      "pi": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2",
+        "17/16",
+        "17/8",
+        "-17/16",
+        "17/32",
+        "9/8",
+        "9/4",
+        "-9/8",
+        "9/16",
+        "19/16",
+        "19/8",
+        "-19/16",
+        "19/32"
+      ],
+      "source": "zero_multiplier",
+      "upper": "245/16"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.00903420802205801,
+  "input_file": "../conditioning_v2/inputs/near_n16_p40.npz",
+  "input_sha256": "f39e6ada0c13fe940ffd7973a746bf2e9d3fa4f18e562fc8381c9329da9b9281",
+  "max_absolute_primal_change": "4503599627370497/18014398509481984",
+  "method": "pure_dual",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "1/4398046511104"
+  },
+  "original_objective": "788129934789836791/72057594037927936",
+  "original_record_sha256": "daf2f7eebdc39705e1ef7099125c234cfa1a4c52c5b74d394c4fd02fcf1022da",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "1/4398046511104",
+      "source": "unchanged"
+    },
+    {
+      "fixed_bound_indices": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "inconsistent": true,
+      "source": "near_bound_affine_repair"
+    },
+    {
+      "feasible": true,
+      "fixed_bound_indices": [],
+      "inconsistent": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "equality_only_repair"
+    }
+  ],
+  "primal_source": "equality_only_repair",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "near_n16_p40__pure_dual",
+  "sanitized_sha256": "9c889bddde497741d8c6a31ed224fc6dd787e1de32f91ad84285267e672edd58",
+  "stationarity_recovery": {
+    "equation_rank": 8,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ]
+  }
+}

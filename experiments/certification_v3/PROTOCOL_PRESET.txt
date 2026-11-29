@@ -1,0 +1,80 @@
+REFERENCE-FREE POSTSOLVE CERTIFICATION: PRESPECIFIED DESIGN
+
+This design is fixed before computing certification outcomes.
+
+Population: all 45 stored conditioning_v2 NPZ inputs and each of their three
+saved guarded_hybrid, pure_dual, and lp_newton records (135 attempts).
+No LP solver is run. No old scientific source, input, or observation changes.
+The scientific question is whether a separate algebraic postprocessor can
+produce an exactly verifiable feasible point and optimality bound from a
+saved output, without a known optimum or a supplied conditioning transform.
+
+Allowed numerical inputs to certification: actual binary64 A,b,c,l,u;
+terminal_point.x; last_master_dual.pi, if present; the last completed Newton
+projection_residual, if present. Identity and solver_status are provenance
+only. All other saved output fields are excluded from sanitized inputs.
+In particular no reference_objective, independent_check, optimal_x, exact
+certificate, or stored canonical/row-recovery transform enters computation.
+
+Canonicalization: exact Fraction Gauss-Jordan reduction of [A|b], tracking
+the row-operation matrix. Pivoting selects the first available nonzero row
+in column order. An inconsistent row is explicitly rejected. For consistent
+systems keep independent rows Cx=d, with C=T*A and d=T*b. This uses A,b only.
+
+Primal sequence, fixed before outcomes, stopping at the first exactly
+feasible point:
+  1. Check the saved binary64 candidate as exact rational coordinates.
+  2. Fix every coordinate within tau=1e-7*max(1,abs(l_j),abs(u_j)) of a
+     bound to its closest bound (lower on an exact tie). Solve that augmented
+     equality system by exact RREF, keeping nonpivot coordinates at the
+     saved candidate clipped to the box. Reject inconsistent systems or
+     any exact bound/equality violation.
+  3. Apply the same pivot-coordinate solve to Cx=d alone, keeping nonpivot
+     coordinates at the clipped saved candidate; check every original
+     equality and bound exactly.
+No objective values enter primal repair or choose between primal points.
+An already exactly feasible suboptimal point is not changed. There is no
+active-set search, bound switching, simplex pivot, column generation, or
+additional optimization solve. Missing/nonfinite candidates are rejected.
+
+Fixed dual candidates:
+  a. Saved H/D multiplier as exact binary64 rationals, where available.
+  b. For N only, -r_first/r_last from the last stored projection residual
+     if r_last<0, using exact rational division of those stored components.
+  c. For the first feasible primal point, solve C_j^T*lambda=c_j for every
+     exactly interior coordinate. Use the unique RREF solution with all
+     free multiplier coordinates set to zero. If inconsistent, omit this
+     candidate. Map pi=T^T*lambda back to the original row coordinates.
+     This is one equality solve, with no dual inequality/active-set search.
+  d. pi=0 as a guaranteed finite box-bound fallback.
+Evaluate each candidate's exact original-coordinate box bound
+  U(pi)=pi^T*b+sum_j max(l_j*(c-A^T*pi)_j,u_j*(c-A^T*pi)_j).
+Select the smallest of this finite prespecified set of valid bounds, with
+the listed source order breaking ties. Selecting among these algebraically
+constructed bounds is not an LP optimization routine.
+
+Certificate: original-input exact primal feasibility and exact box bounds;
+lower=c^T*x, upper=U(pi), gap=upper-lower. gap=0 certifies exact optimality.
+A positive gap at most 1e-7*(1+abs(lower)) certifies the stated absolute
+objective enclosure (not a known-optimum relative error). Larger gaps are
+reported as feasible_gap_open, not successful optimality certification.
+Certificate artifacts include rational x, pi, lower, upper, gap and original
+input hash, allowing verification without trusting RREF or any known optimum.
+
+Outcome labels distinguish unchanged vs repaired points, exact vs bounded-gap
+certification, feasible-only outcomes, failed repairs, and absent candidates.
+Original solver_status is never rewritten; postprocessing success is not
+reported as an original solver success. Repair distance/changed coordinates
+are retained. Timings are diagnostic only; no heavy or comparative timing.
+
+Before outcomes, prepare freezes sanitized inputs, original file hashes,
+this design and implementation hashes in protocol.json. Each raw attempt is
+recorded individually with append-only start/finish events. Completed outputs
+are immutable under resumption. No adaptive changes after results without
+a separately identified amended study.
+
+Validation is a separate phase after outcomes.json and its SHA256 are
+frozen. It independently verifies every certificate against original A,b,
+c,l,u. Only then may it read the existing exact certificates for truth checks
+and original independent outcomes for cross-tabulation. These truth values
+cannot affect certification. Failures remain visible.

@@ -1,0 +1,106 @@
+{
+  "case_id": "near_n04_p00",
+  "certificate": {
+    "acceptance_gap": "13/40000000",
+    "dual_source": "returned_master_dual",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "9/4",
+    "pi": [
+      "0",
+      "1"
+    ],
+    "quality": "exact_optimum",
+    "upper": "9/4",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 0,
+  "dual_candidates": [
+    {
+      "pi": [
+        "0",
+        "1"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2"
+      ],
+      "source": "returned_master_dual",
+      "upper": "9/4"
+    },
+    {
+      "pi": [
+        "0",
+        "1"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "9/4"
+    },
+    {
+      "pi": [
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2"
+      ],
+      "source": "zero_multiplier",
+      "upper": "7/2"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.0004990878514945507,
+  "input_file": "../conditioning_v2/inputs/near_n04_p00.npz",
+  "input_sha256": "5815b8fb60791a6b2a80c9da133bef8375d81f37045e8a12c813ba71b1293849",
+  "max_absolute_primal_change": "0",
+  "method": "guarded_hybrid",
+  "original_exact_feasibility": {
+    "feasible": true,
+    "max_bound_violation": "0",
+    "max_equality_residual": "0"
+  },
+  "original_objective": "9/4",
+  "original_record_sha256": "ee06b9af65c3f80e5a4228122a3d2542a585fe09700a962ae46f56087ba350a9",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "unchanged"
+    }
+  ],
+  "primal_source": "unchanged",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "near_n04_p00__guarded_hybrid",
+  "sanitized_sha256": "f29f86e8737aa5e39f3e0c567c999db57c5154470be861632cdbdd487d0910b7",
+  "stationarity_recovery": {
+    "equation_rank": 2,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1
+    ]
+  }
+}

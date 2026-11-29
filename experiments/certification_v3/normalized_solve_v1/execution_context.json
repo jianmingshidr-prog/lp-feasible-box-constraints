@@ -1,0 +1,103 @@
+{
+  "cost_scope": "Not a controlled timing comparison. Total charges each method the same shared once-measured per-input preprocessing cost. Import and JSON I/O are excluded; the three stages are recorded separately.",
+  "diagnostic_costs_by_method": {
+    "guarded_hybrid": {
+      "postprocessing_wall": {
+        "maximum_s": 0.03289234638214111,
+        "median_s": 0.004020537715405226,
+        "total_s": 0.3924752725288272
+      },
+      "preprocessing_wall": {
+        "maximum_s": 0.01563934702426195,
+        "median_s": 0.000870916061103344,
+        "total_s": 0.10350068937987089
+      },
+      "solver_cpu": {
+        "maximum_s": 0.7274219999999989,
+        "median_s": 0.11849099999999879,
+        "total_s": 12.547604999999997
+      },
+      "solver_wall": {
+        "maximum_s": 0.7281469237059355,
+        "median_s": 0.11856286693364382,
+        "total_s": 12.554960703011602
+      },
+      "total_wall": {
+        "maximum_s": 0.7541794404387474,
+        "median_s": 0.12321431655436754,
+        "total_s": 13.0509366649203
+      }
+    },
+    "lp_newton": {
+      "postprocessing_wall": {
+        "maximum_s": 0.03815170377492905,
+        "median_s": 0.004066403955221176,
+        "total_s": 0.401722373906523
+      },
+      "preprocessing_wall": {
+        "maximum_s": 0.01563934702426195,
+        "median_s": 0.000870916061103344,
+        "total_s": 0.10350068937987089
+      },
+      "solver_cpu": {
+        "maximum_s": 0.02354300000000009,
+        "median_s": 0.00588500000000014,
+        "total_s": 0.4437620000000011
+      },
+      "solver_wall": {
+        "maximum_s": 0.023589182645082474,
+        "median_s": 0.005885002203285694,
+        "total_s": 0.443891400936991
+      },
+      "total_wall": {
+        "maximum_s": 0.06657213950529695,
+        "median_s": 0.010719613172113895,
+        "total_s": 0.9491144642233849
+      }
+    },
+    "pure_dual": {
+      "postprocessing_wall": {
+        "maximum_s": 0.03607243811711669,
+        "median_s": 0.004046933725476265,
+        "total_s": 0.391892755869776
+      },
+      "preprocessing_wall": {
+        "maximum_s": 0.01563934702426195,
+        "median_s": 0.000870916061103344,
+        "total_s": 0.10350068937987089
+      },
+      "solver_cpu": {
+        "maximum_s": 0.6017089999999996,
+        "median_s": 0.10057399999999816,
+        "total_s": 10.490858999999997
+      },
+      "solver_wall": {
+        "maximum_s": 0.6021333006210625,
+        "median_s": 0.10062090074643493,
+        "total_s": 10.496323255822062
+      },
+      "total_wall": {
+        "maximum_s": 0.6354500949382782,
+        "median_s": 0.10582639882341027,
+        "total_s": 10.99171670107171
+      }
+    }
+  },
+  "environment_record_scope": "Recorded after completion using the same interpreter and frozen imported modules",
+  "exact_artifacts_independently_verified": 135,
+  "execution_scope": "135 fresh frozen H/D/N solver calls after exact RREF, independently checked against original LP arrays",
+  "frozen_sources_unchanged": true,
+  "initial_default_python_import_attempt": {
+    "fresh_records_created": 0,
+    "outcome": "numpy unavailable; stopped before preprocessing or solver call"
+  },
+  "interpreter": "/tmp/or-strengthening-clean-20261027-venv/bin/python",
+  "known_reference_used_for_solving_or_certification": false,
+  "numpy": "2.3.5",
+  "outcomes_sha256": "f68dd00bb18d7bcf1f2e87866f2e1a7840527fd643bd5011d01c015372d413cb",
+  "protocol_sha256": "8013df7eec8a7762f1460f926c607716b6aefda3fe158314d6f8f729e1fa404c",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:22) [Clang 22.1.3 ]",
+  "roundtrip_exact_reductions": 45,
+  "scipy": "1.18.1",
+  "solver_calls": 135
+}

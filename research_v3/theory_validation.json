@@ -1,0 +1,18 @@
+{
+  "validation": "PASS",
+  "arithmetic": "fractions.Fraction",
+  "script_sha256": "5e0550bbd44d89a16d16ed410a25542ea84b98be36941874877eaff7f4b64aad",
+  "checks": [
+    "PASS: fixed LP, 7 exact rational row transforms, unbounded-gap identity, SPD construction",
+    "PASS: row changes, reordered redundant rows, objective shifts/scaling, full-support agreement",
+    "PASS: intrinsic failure family, sharp span examples, disjoint restricted-dual example",
+    "PASS: sharp conditioned multiplier construction and Su residual-metric coincidence/separation",
+    "All checks used exact Fraction arithmetic. They verify examples, not replace the proofs."
+  ],
+  "scope": "Exact checks of illustrative examples and metric constructions; these do not replace the general proofs.",
+  "algebraic_review": {
+    "reader": "Separate Codex agent",
+    "scope": "Orbit metric pullback and nonhomogeneous reachability; full-pool rank iff and homogeneous exception; conditioned sensitivity proof, sharp construction and projected-radius gap bound; intrinsic formula and fixed-support invariances; both gap counterexamples; Su metric relationship and coincidence/separation.",
+    "limitations": "Internal mathematical consistency review, not a formal-proof certificate, human peer review, or literature-priority proof."
+  }
+}

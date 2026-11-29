@@ -1,0 +1,52 @@
+{
+  "case_id": "scale_n16_p30",
+  "certificate": null,
+  "elapsed_seconds_diagnostic_only": 0.006403070874512196,
+  "input_file": "../conditioning_v2/inputs/scale_n16_p30.npz",
+  "input_sha256": "34e00a261b5c3a4e4661282f085643967391cf6010702968d1b7c67261bf4dda",
+  "method": "pure_dual",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "5/4294967296"
+  },
+  "original_objective": "-165/128",
+  "original_record_sha256": "c501eef000e5600663b8fb54c5226d69557fc33353907648e7ba454fd017bf9d",
+  "original_solver_status": "numerical_failure",
+  "outcome": "repair_failed",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "5/4294967296",
+      "source": "unchanged"
+    },
+    {
+      "fixed_bound_indices": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "inconsistent": true,
+      "source": "near_bound_affine_repair"
+    },
+    {
+      "feasible": false,
+      "fixed_bound_indices": [],
+      "inconsistent": false,
+      "max_bound_violation": "5/4",
+      "max_equality_residual": "0",
+      "source": "equality_only_repair"
+    }
+  ],
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "scale_n16_p30__pure_dual",
+  "sanitized_sha256": "e792a6cdf672c0a8d02c429affdeb2c7e014a266bc234c6353eb989f41860b83"
+}

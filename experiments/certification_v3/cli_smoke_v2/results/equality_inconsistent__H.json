@@ -1,0 +1,49 @@
+{
+  "accepted_exact": false,
+  "accepted_original_solver_point": false,
+  "certified_equality_infeasible": true,
+  "infeasibility_certificate": {
+    "independently_checked_against_original_equalities": true,
+    "kind": "exact_equality_inconsistency",
+    "y": [
+      "-1",
+      "1"
+    ],
+    "y_transpose_A": [
+      "0"
+    ],
+    "y_transpose_b": "1"
+  },
+  "input_name": "equality_inconsistent.npz",
+  "known_reference_or_supplied_transform_used": false,
+  "method": "guarded_hybrid",
+  "normalization": {
+    "inconsistent_equalities": true,
+    "independent_rows": 1,
+    "kind": "generic_exact_rref_of_A_b",
+    "original_rows": 2,
+    "pivot_columns": [
+      0
+    ]
+  },
+  "original_input_sha256": "4020c491582a4c354ef0ea78ef70359cc7107c1e972ab83ec9d66568d3bfba6a",
+  "postsolve": null,
+  "preprocessing_cpu_s_diagnostic_only": 0.0003389999999999921,
+  "preprocessing_wall_s_diagnostic_only": 0.0003437921404838562,
+  "problem": "max c^T x, A x=b, l<=x<=u",
+  "raw_solver": null,
+  "result_kind": "certified_equality_infeasibility",
+  "shape": {
+    "m": 2,
+    "n": 1
+  },
+  "solver_wall_limit_s": 10.0,
+  "source_sha256": {
+    "certifier.py": "76f1bd33dfcff0a3f4cdd0d54511571e2764815fadddc10447dd58009a68ae88",
+    "normalized_runner.py": "911fe7c55b6fe280cef4030e5f389dc65070bd2249d18a5d1bcda570da353943",
+    "solve_certified.py": "d046d7a7dd01c317a97ba9f819ede3ff54958fff0e4500fed48be593a432e9f8",
+    "validate.py": "71a471b51896cb029c3d2143799e5c72d080aa498ebc5b46e5de50afb3f152d9"
+  },
+  "verified_feasible": false,
+  "wall_limit_scope": "practical solver-call limit; no mathematical complexity claim"
+}

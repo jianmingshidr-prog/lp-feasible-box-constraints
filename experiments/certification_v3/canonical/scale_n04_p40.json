@@ -1,0 +1,43 @@
+{
+  "case_id": "scale_n04_p40",
+  "elapsed_seconds_diagnostic_only": 7.453281432390213e-05,
+  "input_sha256": "c9c24285b86bb96d9b9bcabffe84871ccbe619b677c5932931d2c2aa7288a99f",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "rref": {
+    "C": [
+      [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ]
+    ],
+    "T": [
+      [
+        "1/1099511627776",
+        "-1099511627776"
+      ],
+      [
+        "0",
+        "1099511627776"
+      ]
+    ],
+    "d": [
+      "3/4",
+      "3/4"
+    ],
+    "inconsistent": false,
+    "pivots": [
+      0,
+      1
+    ],
+    "rank": 2,
+    "variables": 4
+  }
+}

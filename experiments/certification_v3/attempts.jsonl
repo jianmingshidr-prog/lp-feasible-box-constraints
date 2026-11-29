@@ -1,0 +1,270 @@
+{"event": "start", "run_id": "canonical_n04__guarded_hybrid", "utc": "2026-11-29T15:12:22.304891+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "9f2e2fcb5dd00d668c9170deda6c8bf96a18fc99ef15958259cbdbdce302a24c", "run_id": "canonical_n04__guarded_hybrid", "utc": "2026-11-29T15:12:22.307613+00:00"}
+{"event": "start", "run_id": "canonical_n04__pure_dual", "utc": "2026-11-29T15:12:22.307982+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "a88b05239b1a764fe27185278d2b1e1d80cfc9405ea376febd279f66fc8bced4", "run_id": "canonical_n04__pure_dual", "utc": "2026-11-29T15:12:22.309149+00:00"}
+{"event": "start", "run_id": "canonical_n04__lp_newton", "utc": "2026-11-29T15:12:22.309477+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "b93de479a0623a4b63fa02b6a0fb289a66361bfdddd4b6e18596a6074ada5c3f", "run_id": "canonical_n04__lp_newton", "utc": "2026-11-29T15:12:22.311007+00:00"}
+{"event": "start", "run_id": "canonical_n16__guarded_hybrid", "utc": "2026-11-29T15:12:22.311329+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "efd5821d237e922606447efc09be3f3860a7b20a1993ec1c5df1c177938130c3", "run_id": "canonical_n16__guarded_hybrid", "utc": "2026-11-29T15:12:22.316836+00:00"}
+{"event": "start", "run_id": "canonical_n16__pure_dual", "utc": "2026-11-29T15:12:22.317154+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "b69697bbec1b29386b69d7abb76bc5dc4d9205188aff281977e3617031573254", "run_id": "canonical_n16__pure_dual", "utc": "2026-11-29T15:12:22.322885+00:00"}
+{"event": "start", "run_id": "canonical_n16__lp_newton", "utc": "2026-11-29T15:12:22.323359+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "90f51365216265e8d727eacece405dcfc79fe71b1ca7380c0c4f0f8f03cd12ec", "run_id": "canonical_n16__lp_newton", "utc": "2026-11-29T15:12:22.329887+00:00"}
+{"event": "start", "run_id": "canonical_n40__guarded_hybrid", "utc": "2026-11-29T15:12:22.330300+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "471e4cc1e2a7f3afbb8b75141c3c9262773a777894924b31ca52de2b1de8a1a9", "run_id": "canonical_n40__guarded_hybrid", "utc": "2026-11-29T15:12:22.363614+00:00"}
+{"event": "start", "run_id": "canonical_n40__pure_dual", "utc": "2026-11-29T15:12:22.364030+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "839b5e2c09fd8faa65563c93ea80c94062d95d6c225e02efd9e52dc64a7cf06e", "run_id": "canonical_n40__pure_dual", "utc": "2026-11-29T15:12:22.394878+00:00"}
+{"event": "start", "run_id": "canonical_n40__lp_newton", "utc": "2026-11-29T15:12:22.395380+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "8a50b00ddf9d7598b191079ce9119ceaf8e929158c9a9823eb8275d05bd2bb96", "run_id": "canonical_n40__lp_newton", "utc": "2026-11-29T15:12:22.426824+00:00"}
+{"event": "start", "run_id": "near_n04_p00__guarded_hybrid", "utc": "2026-11-29T15:12:22.427284+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "7b0fe21a1121c1ccb0ecdb1dbeb5f171f4f76b5ca3dc60cf02736b1da636118b", "run_id": "near_n04_p00__guarded_hybrid", "utc": "2026-11-29T15:12:22.428611+00:00"}
+{"event": "start", "run_id": "near_n04_p00__pure_dual", "utc": "2026-11-29T15:12:22.429008+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "99efc7b6a2cd92ec35fc1ee6a8da0a68a04d403005a322d876b60f2049c0297c", "run_id": "near_n04_p00__pure_dual", "utc": "2026-11-29T15:12:22.430304+00:00"}
+{"event": "start", "run_id": "near_n04_p00__lp_newton", "utc": "2026-11-29T15:12:22.430679+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "cdefdc3a54f34cdb729bd1275199167dca1ff9fcb47f9b9b14aaa8422fd1a040", "run_id": "near_n04_p00__lp_newton", "utc": "2026-11-29T15:12:22.432416+00:00"}
+{"event": "start", "run_id": "near_n04_p10__guarded_hybrid", "utc": "2026-11-29T15:12:22.432827+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "a73c504520dbba805da92b0a7ad9a68557cbbed73fb93f03b1973fe7e2d25517", "run_id": "near_n04_p10__guarded_hybrid", "utc": "2026-11-29T15:12:22.434163+00:00"}
+{"event": "start", "run_id": "near_n04_p10__pure_dual", "utc": "2026-11-29T15:12:22.434614+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "bb69189a66049878e99f160f8f25f2c5bd4da4ecdc88d3b9220953f45b17adef", "run_id": "near_n04_p10__pure_dual", "utc": "2026-11-29T15:12:22.436062+00:00"}
+{"event": "start", "run_id": "near_n04_p10__lp_newton", "utc": "2026-11-29T15:12:22.436444+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "f347613c426aade0b0092380697ee128f75390bef093a3de69cab2e67875dc92", "run_id": "near_n04_p10__lp_newton", "utc": "2026-11-29T15:12:22.438585+00:00"}
+{"event": "start", "run_id": "near_n04_p20__guarded_hybrid", "utc": "2026-11-29T15:12:22.438983+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "05da1e6ee2f529729c56f1eeb7e35ec35d00008aa5d276f41b63de946dc61daa", "run_id": "near_n04_p20__guarded_hybrid", "utc": "2026-11-29T15:12:22.440383+00:00"}
+{"event": "start", "run_id": "near_n04_p20__pure_dual", "utc": "2026-11-29T15:12:22.440830+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "aeafcd28c57c701da25f8c48dea2a4f2f072c335760782072a1b900d1b32229c", "run_id": "near_n04_p20__pure_dual", "utc": "2026-11-29T15:12:22.442569+00:00"}
+{"event": "start", "run_id": "near_n04_p20__lp_newton", "utc": "2026-11-29T15:12:22.443116+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "eaad1fe0a79c50f6b20b04a3119d8b7eae9349dfc5109da5ed96d199bed9e106", "run_id": "near_n04_p20__lp_newton", "utc": "2026-11-29T15:12:22.445433+00:00"}
+{"event": "start", "run_id": "near_n04_p26__guarded_hybrid", "utc": "2026-11-29T15:12:22.446055+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "2566ce6b75973aee029deca8e09acbd41f68625eef80f40abab9c9c9f786029f", "run_id": "near_n04_p26__guarded_hybrid", "utc": "2026-11-29T15:12:22.448360+00:00"}
+{"event": "start", "run_id": "near_n04_p26__pure_dual", "utc": "2026-11-29T15:12:22.449044+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "89d5f0aa0a85e9a4108567247b6523c4bef1285f738f81f8b5c72d79a9dc6013", "run_id": "near_n04_p26__pure_dual", "utc": "2026-11-29T15:12:22.451226+00:00"}
+{"event": "start", "run_id": "near_n04_p26__lp_newton", "utc": "2026-11-29T15:12:22.451813+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "244a947eddc565b743add20010aa814b517f7ea27bf88820714a340cf3a3b678", "run_id": "near_n04_p26__lp_newton", "utc": "2026-11-29T15:12:22.454602+00:00"}
+{"event": "start", "run_id": "near_n04_p30__guarded_hybrid", "utc": "2026-11-29T15:12:22.455166+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "96889b7cdeed15e67234943fafe7bd9eda35d723489780d7aa9a5fece729993a", "run_id": "near_n04_p30__guarded_hybrid", "utc": "2026-11-29T15:12:22.457595+00:00"}
+{"event": "start", "run_id": "near_n04_p30__pure_dual", "utc": "2026-11-29T15:12:22.457942+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "d1b9ac4b69a604d41b996de28b62fb1009bc782c3105cbf036b5e829928b49bd", "run_id": "near_n04_p30__pure_dual", "utc": "2026-11-29T15:12:22.459601+00:00"}
+{"event": "start", "run_id": "near_n04_p30__lp_newton", "utc": "2026-11-29T15:12:22.460101+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "0d7711453d374b35e50f6e196f31d718afbc2c6b4bf44900f86c428753869cbf", "run_id": "near_n04_p30__lp_newton", "utc": "2026-11-29T15:12:22.461797+00:00"}
+{"event": "start", "run_id": "near_n04_p34__guarded_hybrid", "utc": "2026-11-29T15:12:22.462212+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "796b2345b59ec3366a8197b25a24798f10db791388e7e3c9ecdea2d008f1450b", "run_id": "near_n04_p34__guarded_hybrid", "utc": "2026-11-29T15:12:22.464005+00:00"}
+{"event": "start", "run_id": "near_n04_p34__pure_dual", "utc": "2026-11-29T15:12:22.464381+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "39ed8a56eeb32b7539a5836b3087e8a1f92a0f991ac49686bda74f4f33fb42ca", "run_id": "near_n04_p34__pure_dual", "utc": "2026-11-29T15:12:22.465924+00:00"}
+{"event": "start", "run_id": "near_n04_p34__lp_newton", "utc": "2026-11-29T15:12:22.466371+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "43f8800741eb1c6e4d4ea63f496f9af0803f3e73887e16a467f8bb2fe07a3d66", "run_id": "near_n04_p34__lp_newton", "utc": "2026-11-29T15:12:22.467913+00:00"}
+{"event": "start", "run_id": "near_n04_p40__guarded_hybrid", "utc": "2026-11-29T15:12:22.468287+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "bf23b7f9b654856932ce4a1d7c96fa93607af1bbca29b594f58d6cd719001de1", "run_id": "near_n04_p40__guarded_hybrid", "utc": "2026-11-29T15:12:22.469804+00:00"}
+{"event": "start", "run_id": "near_n04_p40__pure_dual", "utc": "2026-11-29T15:12:22.470257+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "c015a9be254ff210b04aad00c3983270837d5ae0895202bb0ab2ccfad2e6ab51", "run_id": "near_n04_p40__pure_dual", "utc": "2026-11-29T15:12:22.471840+00:00"}
+{"event": "start", "run_id": "near_n04_p40__lp_newton", "utc": "2026-11-29T15:12:22.472178+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "295a964e6b30af68c08e454d911b0477fe93a67d72732bd9ca62e0b796526518", "run_id": "near_n04_p40__lp_newton", "utc": "2026-11-29T15:12:22.473787+00:00"}
+{"event": "start", "run_id": "near_n04_p46__guarded_hybrid", "utc": "2026-11-29T15:12:22.474170+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "d8fe2c885935b4eaacbcfc470f8e49b67fd01dbbe6ad53cdc137980d79613b1f", "run_id": "near_n04_p46__guarded_hybrid", "utc": "2026-11-29T15:12:22.476156+00:00"}
+{"event": "start", "run_id": "near_n04_p46__pure_dual", "utc": "2026-11-29T15:12:22.476598+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "fb5d84d90a0b75d4791380b9ca64fe970b3bca9dfb99c180cb49b9a2572748ab", "run_id": "near_n04_p46__pure_dual", "utc": "2026-11-29T15:12:22.478473+00:00"}
+{"event": "start", "run_id": "near_n04_p46__lp_newton", "utc": "2026-11-29T15:12:22.479022+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "032a6370a0988f756d28f0956595494a4e72d16bd491b5582fcc6b41cb580235", "run_id": "near_n04_p46__lp_newton", "utc": "2026-11-29T15:12:22.481793+00:00"}
+{"event": "start", "run_id": "near_n04_p50__guarded_hybrid", "utc": "2026-11-29T15:12:22.482290+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "24a2ac1e018fb8c5fb5c286b2b18b996b6a5b738e25247d5703bbc5d423f0af6", "run_id": "near_n04_p50__guarded_hybrid", "utc": "2026-11-29T15:12:22.484397+00:00"}
+{"event": "start", "run_id": "near_n04_p50__pure_dual", "utc": "2026-11-29T15:12:22.484787+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "fcf76c533d2ceb45bc42ecab6683c7cdb21d3ea1077f1486e2655aa0df4ebba7", "run_id": "near_n04_p50__pure_dual", "utc": "2026-11-29T15:12:22.487555+00:00"}
+{"event": "start", "run_id": "near_n04_p50__lp_newton", "utc": "2026-11-29T15:12:22.488275+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "c38349c361f76197a9b4de90c29f750490b52aef28dbb308cd099ed86f9dab89", "run_id": "near_n04_p50__lp_newton", "utc": "2026-11-29T15:12:22.490084+00:00"}
+{"event": "start", "run_id": "near_n16_p00__guarded_hybrid", "utc": "2026-11-29T15:12:22.490494+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "c0a3aa0dd1ba1c19ac86fdc94bf5388bd955f873857872ab5ab52b869103a006", "run_id": "near_n16_p00__guarded_hybrid", "utc": "2026-11-29T15:12:22.498074+00:00"}
+{"event": "start", "run_id": "near_n16_p00__pure_dual", "utc": "2026-11-29T15:12:22.498703+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "4d2429629e87db7fb69deb06f119a8bb92140d634d6c0cff16a5fa4319f00453", "run_id": "near_n16_p00__pure_dual", "utc": "2026-11-29T15:12:22.509444+00:00"}
+{"event": "start", "run_id": "near_n16_p00__lp_newton", "utc": "2026-11-29T15:12:22.509926+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "91057d3c116e83416b23ae55db83bdb3afc3346af86b11aa88c815d41714388c", "run_id": "near_n16_p00__lp_newton", "utc": "2026-11-29T15:12:22.516156+00:00"}
+{"event": "start", "run_id": "near_n16_p10__guarded_hybrid", "utc": "2026-11-29T15:12:22.516612+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "3021201d4d6942404a2bd72159813fbb8ee0caa53eb3347e5cde42e4074b46fe", "run_id": "near_n16_p10__guarded_hybrid", "utc": "2026-11-29T15:12:22.522911+00:00"}
+{"event": "start", "run_id": "near_n16_p10__pure_dual", "utc": "2026-11-29T15:12:22.523275+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "9104a9865a948f091d0976373bcf22f89a7a9156d4d411cb64a099cd12e64065", "run_id": "near_n16_p10__pure_dual", "utc": "2026-11-29T15:12:22.529765+00:00"}
+{"event": "start", "run_id": "near_n16_p10__lp_newton", "utc": "2026-11-29T15:12:22.530365+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "25903dafc5edb3223e04ac1800e3bc3e4685a6c148e9dab0b539a49ba71eefa7", "run_id": "near_n16_p10__lp_newton", "utc": "2026-11-29T15:12:22.536438+00:00"}
+{"event": "start", "run_id": "near_n16_p20__guarded_hybrid", "utc": "2026-11-29T15:12:22.536845+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "653e348a2058a30e05d0d5ae5466dd282677fa81b27c2487f7c1406b5c795c10", "run_id": "near_n16_p20__guarded_hybrid", "utc": "2026-11-29T15:12:22.542996+00:00"}
+{"event": "start", "run_id": "near_n16_p20__pure_dual", "utc": "2026-11-29T15:12:22.543391+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "a354b82adf2dc830e4f3974c4f9aecc4b72bba4d7b43db41ac9675006a73aeff", "run_id": "near_n16_p20__pure_dual", "utc": "2026-11-29T15:12:22.552975+00:00"}
+{"event": "start", "run_id": "near_n16_p20__lp_newton", "utc": "2026-11-29T15:12:22.553828+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "49dec7e6f79ce6734f633f322c538e1c35f77efa4c87f14dfde8bf4401c4519d", "run_id": "near_n16_p20__lp_newton", "utc": "2026-11-29T15:12:22.562824+00:00"}
+{"event": "start", "run_id": "near_n16_p26__guarded_hybrid", "utc": "2026-11-29T15:12:22.563198+00:00"}
+{"event": "finish", "outcome": "feasible_gap_open", "record_sha256": "56dbcfb7638725cf58c875182e98666e3bd50209891bb03c28e54c62d36d499c", "run_id": "near_n16_p26__guarded_hybrid", "utc": "2026-11-29T15:12:22.568482+00:00"}
+{"event": "start", "run_id": "near_n16_p26__pure_dual", "utc": "2026-11-29T15:12:22.568827+00:00"}
+{"event": "finish", "outcome": "feasible_gap_open", "record_sha256": "78e0efb45b860b8320ff47ee20b251d7ac7e5869914bacc39daba784edfd5ed9", "run_id": "near_n16_p26__pure_dual", "utc": "2026-11-29T15:12:22.574518+00:00"}
+{"event": "start", "run_id": "near_n16_p26__lp_newton", "utc": "2026-11-29T15:12:22.574982+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "996684cade779cd32f85f55962f76deb1ca1e75ca15a65c2e13cfaddfdb0b745", "run_id": "near_n16_p26__lp_newton", "utc": "2026-11-29T15:12:22.583716+00:00"}
+{"event": "start", "run_id": "near_n16_p30__guarded_hybrid", "utc": "2026-11-29T15:12:22.584246+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "49c7802ad404c23b088f21ae6acfb52a46a2f58e8b15d104fc9f6aadd97189c8", "run_id": "near_n16_p30__guarded_hybrid", "utc": "2026-11-29T15:12:22.592905+00:00"}
+{"event": "start", "run_id": "near_n16_p30__pure_dual", "utc": "2026-11-29T15:12:22.593325+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "9815a3f372ef279c6b5c33cd2707573d9f00300571b76836366bd2b1e2985537", "run_id": "near_n16_p30__pure_dual", "utc": "2026-11-29T15:12:22.605319+00:00"}
+{"event": "start", "run_id": "near_n16_p30__lp_newton", "utc": "2026-11-29T15:12:22.606146+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "f520db688249c1b3cc4be926521c94509da407d828d46418adde39ee86f64dc5", "run_id": "near_n16_p30__lp_newton", "utc": "2026-11-29T15:12:22.614096+00:00"}
+{"event": "start", "run_id": "near_n16_p34__guarded_hybrid", "utc": "2026-11-29T15:12:22.614462+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "4c3e402b238935d8ea2eba724e13dec826c5e8814f50147672cf228b143906e7", "run_id": "near_n16_p34__guarded_hybrid", "utc": "2026-11-29T15:12:22.622158+00:00"}
+{"event": "start", "run_id": "near_n16_p34__pure_dual", "utc": "2026-11-29T15:12:22.622657+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "86d690c8c06b5ee512b1c133cf76600091b30906fe37e2933363bce9f065ccde", "run_id": "near_n16_p34__pure_dual", "utc": "2026-11-29T15:12:22.630939+00:00"}
+{"event": "start", "run_id": "near_n16_p34__lp_newton", "utc": "2026-11-29T15:12:22.631324+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "c251cb9e89610bb40b9607eb4e8810d20cad5bf206fa9a0eccbfc9b0d786df3e", "run_id": "near_n16_p34__lp_newton", "utc": "2026-11-29T15:12:22.639464+00:00"}
+{"event": "start", "run_id": "near_n16_p40__guarded_hybrid", "utc": "2026-11-29T15:12:22.639831+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "a86275f2f197275654191d488f97370a6eb5df3d0922c585ecc78aacd043ea5f", "run_id": "near_n16_p40__guarded_hybrid", "utc": "2026-11-29T15:12:22.649799+00:00"}
+{"event": "start", "run_id": "near_n16_p40__pure_dual", "utc": "2026-11-29T15:12:22.650360+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "e26109fb0f2605f866c963026db589364e4d9b61eec930c5fe3dd745abde2705", "run_id": "near_n16_p40__pure_dual", "utc": "2026-11-29T15:12:22.660635+00:00"}
+{"event": "start", "run_id": "near_n16_p40__lp_newton", "utc": "2026-11-29T15:12:22.661006+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "682a3348a7c7ea929d0d9c6e65e91de522b09226e83ffebf19908b3e05194a67", "run_id": "near_n16_p40__lp_newton", "utc": "2026-11-29T15:12:22.676703+00:00"}
+{"event": "start", "run_id": "near_n16_p46__guarded_hybrid", "utc": "2026-11-29T15:12:22.677435+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "5a6b3319ebf19703035e299d4e77cd3f273460b3d354a59343c8f1620b7fd8ad", "run_id": "near_n16_p46__guarded_hybrid", "utc": "2026-11-29T15:12:22.685395+00:00"}
+{"event": "start", "run_id": "near_n16_p46__pure_dual", "utc": "2026-11-29T15:12:22.685869+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "6e02960abb52cbe33e9f79294bcbf42b18494352c55a2f88e399c32ed053eecc", "run_id": "near_n16_p46__pure_dual", "utc": "2026-11-29T15:12:22.694519+00:00"}
+{"event": "start", "run_id": "near_n16_p46__lp_newton", "utc": "2026-11-29T15:12:22.695510+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "362fd0060e33bdb3cde0733e94b4d3015360c43effb41178043cef50e988d212", "run_id": "near_n16_p46__lp_newton", "utc": "2026-11-29T15:12:22.708046+00:00"}
+{"event": "start", "run_id": "near_n16_p50__guarded_hybrid", "utc": "2026-11-29T15:12:22.708405+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "00a174a9809c29cd79fcb8bd109b2b87ff4894221fae29b8663c9774903879fd", "run_id": "near_n16_p50__guarded_hybrid", "utc": "2026-11-29T15:12:22.715757+00:00"}
+{"event": "start", "run_id": "near_n16_p50__pure_dual", "utc": "2026-11-29T15:12:22.716120+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "6bffaaba0d47f1e18f5143c63e9335f1f6bdd7d9b9b30018952060dbd5fb9ddd", "run_id": "near_n16_p50__pure_dual", "utc": "2026-11-29T15:12:22.724336+00:00"}
+{"event": "start", "run_id": "near_n16_p50__lp_newton", "utc": "2026-11-29T15:12:22.725135+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "3e415fc2fd11b85af3e76a48b3028b46d288a8b707111f351fccfca00155245d", "run_id": "near_n16_p50__lp_newton", "utc": "2026-11-29T15:12:22.733669+00:00"}
+{"event": "start", "run_id": "near_n40_p00__guarded_hybrid", "utc": "2026-11-29T15:12:22.734083+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "06c31a7eb6277962fecda4b3f5c5c0b49b883c74412d45d0cd784b2e10c16938", "run_id": "near_n40_p00__guarded_hybrid", "utc": "2026-11-29T15:12:22.765466+00:00"}
+{"event": "start", "run_id": "near_n40_p00__pure_dual", "utc": "2026-11-29T15:12:22.765880+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "01d45a5859e45c065e29c474554ba0077a666ac622d19517d272c487c083d8fd", "run_id": "near_n40_p00__pure_dual", "utc": "2026-11-29T15:12:22.792805+00:00"}
+{"event": "start", "run_id": "near_n40_p00__lp_newton", "utc": "2026-11-29T15:12:22.793328+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "1be7f84bb3e95f256e58dc02c2a543af44a46eab0ab6c2a20f1ab418d1ebe224", "run_id": "near_n40_p00__lp_newton", "utc": "2026-11-29T15:12:22.825890+00:00"}
+{"event": "start", "run_id": "near_n40_p10__guarded_hybrid", "utc": "2026-11-29T15:12:22.826301+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "e6debef9532ee4f65787d9577404a7ee421177fd1888cf778b9e2da20b3657f5", "run_id": "near_n40_p10__guarded_hybrid", "utc": "2026-11-29T15:12:22.859644+00:00"}
+{"event": "start", "run_id": "near_n40_p10__pure_dual", "utc": "2026-11-29T15:12:22.860015+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "fa3f4d8bc10bf4e5918301304386e9bf1a5414b7242fef38c61fc5e6b1a26b80", "run_id": "near_n40_p10__pure_dual", "utc": "2026-11-29T15:12:22.886979+00:00"}
+{"event": "start", "run_id": "near_n40_p10__lp_newton", "utc": "2026-11-29T15:12:22.887472+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "d02f8d888f16541035725b1b710ec42d790aa41143af0a74fb0e011e53cfa738", "run_id": "near_n40_p10__lp_newton", "utc": "2026-11-29T15:12:22.916520+00:00"}
+{"event": "start", "run_id": "near_n40_p20__guarded_hybrid", "utc": "2026-11-29T15:12:22.916902+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "59f6877e25b0987581f3a2ed55703ba8712e1783a43837a13b4a216774846419", "run_id": "near_n40_p20__guarded_hybrid", "utc": "2026-11-29T15:12:22.945225+00:00"}
+{"event": "start", "run_id": "near_n40_p20__pure_dual", "utc": "2026-11-29T15:12:22.945733+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "114d5dda667d661a37bf276ab3919eb68ffffaa3b33ff6466863fd7628a27a14", "run_id": "near_n40_p20__pure_dual", "utc": "2026-11-29T15:12:22.976242+00:00"}
+{"event": "start", "run_id": "near_n40_p20__lp_newton", "utc": "2026-11-29T15:12:22.976676+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "33ca35a946b63ac6922606b72ab5c5b337d6dc321a1c438a1d3252d275118d35", "run_id": "near_n40_p20__lp_newton", "utc": "2026-11-29T15:12:23.016123+00:00"}
+{"event": "start", "run_id": "near_n40_p26__guarded_hybrid", "utc": "2026-11-29T15:12:23.016516+00:00"}
+{"event": "finish", "outcome": "repair_failed", "record_sha256": "6b78f76369558c83042d94cad46d85d383f49b9d364208bd9b28542060f0094d", "run_id": "near_n40_p26__guarded_hybrid", "utc": "2026-11-29T15:12:23.049171+00:00"}
+{"event": "start", "run_id": "near_n40_p26__pure_dual", "utc": "2026-11-29T15:12:23.049682+00:00"}
+{"event": "finish", "outcome": "repair_failed", "record_sha256": "71cccedc1de27a0bc48a699329f521ae6361f358b472b21075c0beef09e5323c", "run_id": "near_n40_p26__pure_dual", "utc": "2026-11-29T15:12:23.078359+00:00"}
+{"event": "start", "run_id": "near_n40_p26__lp_newton", "utc": "2026-11-29T15:12:23.078865+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "3e911737eccc40579847a3bc9c4ba4f3ad3754d182ad36e5c07cbf1cacc6cdc9", "run_id": "near_n40_p26__lp_newton", "utc": "2026-11-29T15:12:23.120869+00:00"}
+{"event": "start", "run_id": "near_n40_p30__guarded_hybrid", "utc": "2026-11-29T15:12:23.121313+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "5da3ef4d219ef67c7f33df0df3cbea11b91d1760ca77cc253a41806209bb52e5", "run_id": "near_n40_p30__guarded_hybrid", "utc": "2026-11-29T15:12:23.160465+00:00"}
+{"event": "start", "run_id": "near_n40_p30__pure_dual", "utc": "2026-11-29T15:12:23.160828+00:00"}
+{"event": "finish", "outcome": "feasible_gap_open", "record_sha256": "36945ce7f2d8f3f6dbad38c1b72d5b98ac188ab31f50099dd135ca19b575a249", "run_id": "near_n40_p30__pure_dual", "utc": "2026-11-29T15:12:23.229593+00:00"}
+{"event": "start", "run_id": "near_n40_p30__lp_newton", "utc": "2026-11-29T15:12:23.230121+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "590d3288813ff1aad5246680818b1d28b7066616ee7378ec334eb70734bd30e0", "run_id": "near_n40_p30__lp_newton", "utc": "2026-11-29T15:12:23.268156+00:00"}
+{"event": "start", "run_id": "near_n40_p34__guarded_hybrid", "utc": "2026-11-29T15:12:23.268640+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "4de2d87d81c2e4c86c3c1fbca4aed0bc89b734bf0692768df1ae045e02f7a951", "run_id": "near_n40_p34__guarded_hybrid", "utc": "2026-11-29T15:12:23.324503+00:00"}
+{"event": "start", "run_id": "near_n40_p34__pure_dual", "utc": "2026-11-29T15:12:23.325407+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "52ee162f35cb207ecc281b6f2c256899f345fd7967e6883bb3e4ebc21a6f2e29", "run_id": "near_n40_p34__pure_dual", "utc": "2026-11-29T15:12:23.364161+00:00"}
+{"event": "start", "run_id": "near_n40_p34__lp_newton", "utc": "2026-11-29T15:12:23.364729+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "699c727eed51642f9f3bdbc743ff08c9ff2f344ca1565097411da9ede10af0f7", "run_id": "near_n40_p34__lp_newton", "utc": "2026-11-29T15:12:23.399934+00:00"}
+{"event": "start", "run_id": "near_n40_p40__guarded_hybrid", "utc": "2026-11-29T15:12:23.400328+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "11f95ea280d3f2285e82c129145105de2a08e4db216d57cae38b9e2c5734879b", "run_id": "near_n40_p40__guarded_hybrid", "utc": "2026-11-29T15:12:23.438172+00:00"}
+{"event": "start", "run_id": "near_n40_p40__pure_dual", "utc": "2026-11-29T15:12:23.438674+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "90a34d07cc15f8f2d8a0b76abebde817a1d886d6cf250e4d73bd0e28a4ccce65", "run_id": "near_n40_p40__pure_dual", "utc": "2026-11-29T15:12:23.481764+00:00"}
+{"event": "start", "run_id": "near_n40_p40__lp_newton", "utc": "2026-11-29T15:12:23.482277+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "ba98c6313514fd54f06fe651c9105b3c931d5bc4dbdca7807351cdbced0491bb", "run_id": "near_n40_p40__lp_newton", "utc": "2026-11-29T15:12:23.523843+00:00"}
+{"event": "start", "run_id": "near_n40_p46__guarded_hybrid", "utc": "2026-11-29T15:12:23.524492+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "8e52d9aa474490e91c4805f0e7f547df53fa399026a9dbab0babbe9b6e235fe9", "run_id": "near_n40_p46__guarded_hybrid", "utc": "2026-11-29T15:12:23.567784+00:00"}
+{"event": "start", "run_id": "near_n40_p46__pure_dual", "utc": "2026-11-29T15:12:23.568213+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "a603cd4e2837ff7d68c0947eb7eccece34c2af98011a02c368a208f5eb422737", "run_id": "near_n40_p46__pure_dual", "utc": "2026-11-29T15:12:23.610543+00:00"}
+{"event": "start", "run_id": "near_n40_p46__lp_newton", "utc": "2026-11-29T15:12:23.611047+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "f31c05bc6b669d06d987f27bc36c4e3972bb94cd6a16f0ea85324dfc3510471d", "run_id": "near_n40_p46__lp_newton", "utc": "2026-11-29T15:12:23.655389+00:00"}
+{"event": "start", "run_id": "near_n40_p50__guarded_hybrid", "utc": "2026-11-29T15:12:23.656159+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "5f987eb457918f8791b3659ea581cdc028ac23a1cad72ab36808a00ca2335d83", "run_id": "near_n40_p50__guarded_hybrid", "utc": "2026-11-29T15:12:23.695360+00:00"}
+{"event": "start", "run_id": "near_n40_p50__pure_dual", "utc": "2026-11-29T15:12:23.695980+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "cb201bec24bae13fe004da65c541b133e15f8bc8fde092f4501feb516ab57c83", "run_id": "near_n40_p50__pure_dual", "utc": "2026-11-29T15:12:23.734452+00:00"}
+{"event": "start", "run_id": "near_n40_p50__lp_newton", "utc": "2026-11-29T15:12:23.734837+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "823ea8ac08a006c3f0c9d3cc9f776394f4fec7fc7de640cba0a4351ab9db4fc7", "run_id": "near_n40_p50__lp_newton", "utc": "2026-11-29T15:12:23.771368+00:00"}
+{"event": "start", "run_id": "redundant_n04__guarded_hybrid", "utc": "2026-11-29T15:12:23.771794+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "d4bc2f7531768fd41dd7fe023d78c01aabeb7ffe0bf6fe960ab423e10564ba47", "run_id": "redundant_n04__guarded_hybrid", "utc": "2026-11-29T15:12:23.773244+00:00"}
+{"event": "start", "run_id": "redundant_n04__pure_dual", "utc": "2026-11-29T15:12:23.773819+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "da036e61e1793bafecec94c3aa8de1a6c46396c74466440aaa17fb27a5167897", "run_id": "redundant_n04__pure_dual", "utc": "2026-11-29T15:12:23.776063+00:00"}
+{"event": "start", "run_id": "redundant_n04__lp_newton", "utc": "2026-11-29T15:12:23.776507+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "93fe52ac64f6a2bd6481ab36ec4d6c5937191cdf005bf9464b8ebf0b5eb850e4", "run_id": "redundant_n04__lp_newton", "utc": "2026-11-29T15:12:23.778757+00:00"}
+{"event": "start", "run_id": "redundant_n16__guarded_hybrid", "utc": "2026-11-29T15:12:23.779214+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "963a819cfa49bf56b396abc31d79754d429652386a9e3ab52ec3578030ebc890", "run_id": "redundant_n16__guarded_hybrid", "utc": "2026-11-29T15:12:23.784875+00:00"}
+{"event": "start", "run_id": "redundant_n16__pure_dual", "utc": "2026-11-29T15:12:23.785348+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "fc6f639d626daa2eaf1aa9a44d39aad43c0878f7d77cf032578db071cf8da978", "run_id": "redundant_n16__pure_dual", "utc": "2026-11-29T15:12:23.791366+00:00"}
+{"event": "start", "run_id": "redundant_n16__lp_newton", "utc": "2026-11-29T15:12:23.792040+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "a6589d7f1a517691584f8912b3dde06f9ea1f13ff473135d53ff5bd7fe50812e", "run_id": "redundant_n16__lp_newton", "utc": "2026-11-29T15:12:23.803544+00:00"}
+{"event": "start", "run_id": "redundant_n40__guarded_hybrid", "utc": "2026-11-29T15:12:23.804034+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "5ebb9e69ca886a3a843c780c6c31bc54c4150f214d36a72d0eae6dbb4745f1a6", "run_id": "redundant_n40__guarded_hybrid", "utc": "2026-11-29T15:12:23.845387+00:00"}
+{"event": "start", "run_id": "redundant_n40__pure_dual", "utc": "2026-11-29T15:12:23.846010+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "510fadab6cf85326aa62228a7191f8eb103b62fe8644c6315653e43a958403a0", "run_id": "redundant_n40__pure_dual", "utc": "2026-11-29T15:12:23.883195+00:00"}
+{"event": "start", "run_id": "redundant_n40__lp_newton", "utc": "2026-11-29T15:12:23.883813+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "bd10af3e0a155ff1b000b9dc1d1164ee4763caec466d05113b1a23441d947458", "run_id": "redundant_n40__lp_newton", "utc": "2026-11-29T15:12:23.933209+00:00"}
+{"event": "start", "run_id": "scale_n04_p10__guarded_hybrid", "utc": "2026-11-29T15:12:23.933672+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "6318458228c9534b0f0bf191834dbcb14675c4adafc8107271844c9cee15eda9", "run_id": "scale_n04_p10__guarded_hybrid", "utc": "2026-11-29T15:12:23.935160+00:00"}
+{"event": "start", "run_id": "scale_n04_p10__pure_dual", "utc": "2026-11-29T15:12:23.935543+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "fd517d3f342d35ba9d2658b3a0d3e8a88a49851c8a68e7680aa1ff587f42741f", "run_id": "scale_n04_p10__pure_dual", "utc": "2026-11-29T15:12:23.936954+00:00"}
+{"event": "start", "run_id": "scale_n04_p10__lp_newton", "utc": "2026-11-29T15:12:23.937346+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "751823ef4315d080c0272659db3e8907b55f4243af48c03bde7137496d997d2a", "run_id": "scale_n04_p10__lp_newton", "utc": "2026-11-29T15:12:23.939048+00:00"}
+{"event": "start", "run_id": "scale_n04_p20__guarded_hybrid", "utc": "2026-11-29T15:12:23.939437+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "11d1485c5873b4735ec6a78bcd69f4a6ace7cf1f5aa72a3da02165d27485e9fe", "run_id": "scale_n04_p20__guarded_hybrid", "utc": "2026-11-29T15:12:23.940683+00:00"}
+{"event": "start", "run_id": "scale_n04_p20__pure_dual", "utc": "2026-11-29T15:12:23.941054+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "695de68aefbccedff83b46f9d751e657b15409532fd713096f8d0d8221eb4d66", "run_id": "scale_n04_p20__pure_dual", "utc": "2026-11-29T15:12:23.942679+00:00"}
+{"event": "start", "run_id": "scale_n04_p20__lp_newton", "utc": "2026-11-29T15:12:23.943130+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "83d049985bf667826a1c217059dfcef04219ef39b9c0d9ca4c993b274c8dd141", "run_id": "scale_n04_p20__lp_newton", "utc": "2026-11-29T15:12:23.945290+00:00"}
+{"event": "start", "run_id": "scale_n04_p30__guarded_hybrid", "utc": "2026-11-29T15:12:23.946013+00:00"}
+{"event": "finish", "outcome": "repair_failed", "record_sha256": "1010ffba9140e586668dfb882db391bb24ae57fe0ec18641278bf7abf87365ae", "run_id": "scale_n04_p30__guarded_hybrid", "utc": "2026-11-29T15:12:23.948057+00:00"}
+{"event": "start", "run_id": "scale_n04_p30__pure_dual", "utc": "2026-11-29T15:12:23.948606+00:00"}
+{"event": "finish", "outcome": "repair_failed", "record_sha256": "b96a45c8f57f7eb7a98ae080dd7437eca042b0d289c29dd0867f78771c937ab5", "run_id": "scale_n04_p30__pure_dual", "utc": "2026-11-29T15:12:23.950191+00:00"}
+{"event": "start", "run_id": "scale_n04_p30__lp_newton", "utc": "2026-11-29T15:12:23.950593+00:00"}
+{"event": "finish", "outcome": "missing_candidate", "record_sha256": "788a4dd4b0c81e6c10275148eaf5aca69554d0bff63c8b46d6a880164cae8f1c", "run_id": "scale_n04_p30__lp_newton", "utc": "2026-11-29T15:12:23.951289+00:00"}
+{"event": "start", "run_id": "scale_n04_p40__guarded_hybrid", "utc": "2026-11-29T15:12:23.951613+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "d5f80dee0ad57ffdfcf2fb4af9c5639452937156532b89324d53eca5659f965d", "run_id": "scale_n04_p40__guarded_hybrid", "utc": "2026-11-29T15:12:23.953296+00:00"}
+{"event": "start", "run_id": "scale_n04_p40__pure_dual", "utc": "2026-11-29T15:12:23.953738+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "f0cf04e2800f12a96efa1900b2e21a13b2f917ab8b5a3d8133adf35e8073dc38", "run_id": "scale_n04_p40__pure_dual", "utc": "2026-11-29T15:12:23.955562+00:00"}
+{"event": "start", "run_id": "scale_n04_p40__lp_newton", "utc": "2026-11-29T15:12:23.955987+00:00"}
+{"event": "finish", "outcome": "feasible_gap_open", "record_sha256": "a7785a049ff171c6be7c52e8addd74c976233324a4cc3b55eb5cfd12ea73c16b", "run_id": "scale_n04_p40__lp_newton", "utc": "2026-11-29T15:12:23.957275+00:00"}
+{"event": "start", "run_id": "scale_n16_p10__guarded_hybrid", "utc": "2026-11-29T15:12:23.957599+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "e0a5810c3129f47a2cf7d42ff14de281c504447950f96c33e2a514e9b15d2b1d", "run_id": "scale_n16_p10__guarded_hybrid", "utc": "2026-11-29T15:12:23.963667+00:00"}
+{"event": "start", "run_id": "scale_n16_p10__pure_dual", "utc": "2026-11-29T15:12:23.964041+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "ed51c8e0a3f183e341c22db2bdb40154cd7bf38a5c83ee0e9c5b087193f47241", "run_id": "scale_n16_p10__pure_dual", "utc": "2026-11-29T15:12:23.967075+00:00"}
+{"event": "start", "run_id": "scale_n16_p10__lp_newton", "utc": "2026-11-29T15:12:23.967391+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "9662a349ee5af1631098db4142bab36b01699c6a1485878a7d58a2219a4f73ef", "run_id": "scale_n16_p10__lp_newton", "utc": "2026-11-29T15:12:23.974825+00:00"}
+{"event": "start", "run_id": "scale_n16_p20__guarded_hybrid", "utc": "2026-11-29T15:12:23.975194+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "f504fbf7593f5966affdab171b377287ae4f14516242e81ca5a426e406c31c67", "run_id": "scale_n16_p20__guarded_hybrid", "utc": "2026-11-29T15:12:23.980726+00:00"}
+{"event": "start", "run_id": "scale_n16_p20__pure_dual", "utc": "2026-11-29T15:12:23.981083+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "a2267de07736dc4c7575b667e346e7d43e372fd4ee7b09c3c16ef3eb212d7e03", "run_id": "scale_n16_p20__pure_dual", "utc": "2026-11-29T15:12:23.987362+00:00"}
+{"event": "start", "run_id": "scale_n16_p20__lp_newton", "utc": "2026-11-29T15:12:23.987774+00:00"}
+{"event": "finish", "outcome": "missing_candidate", "record_sha256": "7eda35735d93ee42792d8f85789d777d4a9a7c83c8971e900d64095d7f2dba01", "run_id": "scale_n16_p20__lp_newton", "utc": "2026-11-29T15:12:23.988745+00:00"}
+{"event": "start", "run_id": "scale_n16_p30__guarded_hybrid", "utc": "2026-11-29T15:12:23.989219+00:00"}
+{"event": "finish", "outcome": "repair_failed", "record_sha256": "15b95db3c3d3abd0b182de3fba958e788f20a48808f33e601bb3890200c7197f", "run_id": "scale_n16_p30__guarded_hybrid", "utc": "2026-11-29T15:12:23.992625+00:00"}
+{"event": "start", "run_id": "scale_n16_p30__pure_dual", "utc": "2026-11-29T15:12:23.992997+00:00"}
+{"event": "finish", "outcome": "repair_failed", "record_sha256": "c6c9cb193f7e865907a0a261617ebd28dc2acf6fda5a4fdfa3d5864b85eeb58b", "run_id": "scale_n16_p30__pure_dual", "utc": "2026-11-29T15:12:24.000482+00:00"}
+{"event": "start", "run_id": "scale_n16_p30__lp_newton", "utc": "2026-11-29T15:12:24.000992+00:00"}
+{"event": "finish", "outcome": "missing_candidate", "record_sha256": "f2ad903a9bc994753ffd4500d78477d4f1e1fe2eedcaa8df73d2137f3e3fc9ce", "run_id": "scale_n16_p30__lp_newton", "utc": "2026-11-29T15:12:24.001677+00:00"}
+{"event": "start", "run_id": "scale_n16_p40__guarded_hybrid", "utc": "2026-11-29T15:12:24.002078+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "cf49bff8a09c9b207b7800295492d338713624b1b438c7be1f2221b7a4ebcc1d", "run_id": "scale_n16_p40__guarded_hybrid", "utc": "2026-11-29T15:12:24.011371+00:00"}
+{"event": "start", "run_id": "scale_n16_p40__pure_dual", "utc": "2026-11-29T15:12:24.011803+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "63d4ddbc268a4031b1804bcfb6aa72790d0fe7caa3e80e9d356d203f66fbd431", "run_id": "scale_n16_p40__pure_dual", "utc": "2026-11-29T15:12:24.019917+00:00"}
+{"event": "start", "run_id": "scale_n16_p40__lp_newton", "utc": "2026-11-29T15:12:24.020509+00:00"}
+{"event": "finish", "outcome": "feasible_gap_open", "record_sha256": "c112d8238bed5991bad5e0415409f928a64c6afb633e9f21509a6553a49a2553", "run_id": "scale_n16_p40__lp_newton", "utc": "2026-11-29T15:12:24.024734+00:00"}
+{"event": "start", "run_id": "scale_n40_p10__guarded_hybrid", "utc": "2026-11-29T15:12:24.025641+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "381d279042e96b7b474b80bd1fb982d5ba90f714312914cd1912818fc42321ae", "run_id": "scale_n40_p10__guarded_hybrid", "utc": "2026-11-29T15:12:24.058423+00:00"}
+{"event": "start", "run_id": "scale_n40_p10__pure_dual", "utc": "2026-11-29T15:12:24.058801+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "3f953385bc7b9415d00147577755a36633de9a71e42cec627e789969ae798023", "run_id": "scale_n40_p10__pure_dual", "utc": "2026-11-29T15:12:24.085471+00:00"}
+{"event": "start", "run_id": "scale_n40_p10__lp_newton", "utc": "2026-11-29T15:12:24.086763+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "f8756bf8555b0e969db52d2c461ce6a955b1787afb8d18ebeec098671b961311", "run_id": "scale_n40_p10__lp_newton", "utc": "2026-11-29T15:12:24.128172+00:00"}
+{"event": "start", "run_id": "scale_n40_p20__guarded_hybrid", "utc": "2026-11-29T15:12:24.128665+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "002a026f7738af8583a3fe7529303b6bcc6f22729e47d150275ba217431acd33", "run_id": "scale_n40_p20__guarded_hybrid", "utc": "2026-11-29T15:12:24.161331+00:00"}
+{"event": "start", "run_id": "scale_n40_p20__pure_dual", "utc": "2026-11-29T15:12:24.161736+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "0d9a3ffa595e111f349591e0626be0382d938819d1d37eb58917c07fed982fb6", "run_id": "scale_n40_p20__pure_dual", "utc": "2026-11-29T15:12:24.191212+00:00"}
+{"event": "start", "run_id": "scale_n40_p20__lp_newton", "utc": "2026-11-29T15:12:24.191856+00:00"}
+{"event": "finish", "outcome": "missing_candidate", "record_sha256": "979de8ea4376221486f2ceba56fa49d22424c8c06f33de189ee117d68d2a8b9d", "run_id": "scale_n40_p20__lp_newton", "utc": "2026-11-29T15:12:24.192728+00:00"}
+{"event": "start", "run_id": "scale_n40_p30__guarded_hybrid", "utc": "2026-11-29T15:12:24.193121+00:00"}
+{"event": "finish", "outcome": "repair_failed", "record_sha256": "c6dd677f1c2077201817f8cc9f967ea2418afb805e13be420256aa1711c370ee", "run_id": "scale_n40_p30__guarded_hybrid", "utc": "2026-11-29T15:12:24.226747+00:00"}
+{"event": "start", "run_id": "scale_n40_p30__pure_dual", "utc": "2026-11-29T15:12:24.227273+00:00"}
+{"event": "finish", "outcome": "repair_failed", "record_sha256": "8751302d6641b603d1d04ca4e2839fe6cdd94f54174d545586f874866de9e6c8", "run_id": "scale_n40_p30__pure_dual", "utc": "2026-11-29T15:12:24.258299+00:00"}
+{"event": "start", "run_id": "scale_n40_p30__lp_newton", "utc": "2026-11-29T15:12:24.258717+00:00"}
+{"event": "finish", "outcome": "missing_candidate", "record_sha256": "c43974d40530a98ac47266644f183af96fbda064ffa584975908eddf60e7e851", "run_id": "scale_n40_p30__lp_newton", "utc": "2026-11-29T15:12:24.259399+00:00"}
+{"event": "start", "run_id": "scale_n40_p40__guarded_hybrid", "utc": "2026-11-29T15:12:24.259742+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "b4fcd2f0ba9ae49c2803a45f76d387b883916ed62f58fc1ffbd2b5f5b6ba526d", "run_id": "scale_n40_p40__guarded_hybrid", "utc": "2026-11-29T15:12:24.296824+00:00"}
+{"event": "start", "run_id": "scale_n40_p40__pure_dual", "utc": "2026-11-29T15:12:24.297571+00:00"}
+{"event": "finish", "outcome": "exact_optimum", "record_sha256": "f997ed5e449f3b97dbe2428c3f5d795c255ac4772c3bd22299b08d96bbd5a7b2", "run_id": "scale_n40_p40__pure_dual", "utc": "2026-11-29T15:12:24.337907+00:00"}
+{"event": "start", "run_id": "scale_n40_p40__lp_newton", "utc": "2026-11-29T15:12:24.338542+00:00"}
+{"event": "finish", "outcome": "feasible_gap_open", "record_sha256": "4613bcf8102840d59b5668abe994f5fd323cb7017577c179c552a58dee8c3832", "run_id": "scale_n40_p40__lp_newton", "utc": "2026-11-29T15:12:24.358289+00:00"}

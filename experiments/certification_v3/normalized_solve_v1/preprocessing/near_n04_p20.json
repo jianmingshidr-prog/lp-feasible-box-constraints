@@ -1,0 +1,85 @@
+{
+  "case_id": "near_n04_p20",
+  "conversion_error": null,
+  "finite_conversion": true,
+  "input_sha256": "031dd974a9fcefb1db4a75827650b1dcb25fe0c7f95b526a78dbd5d0cb460e5f",
+  "normalized_binary64_arrays": [
+    [
+      [
+        1.0,
+        0.0,
+        2.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        -1.0,
+        2.0
+      ]
+    ],
+    [
+      0.75,
+      0.75
+    ],
+    [
+      1.0,
+      2.0,
+      -1.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "preprocessing_cpu_s_diagnostic_only": 0.00014999999999998348,
+  "preprocessing_wall_s_diagnostic_only": 0.00015001371502876282,
+  "protocol_sha256": "8013df7eec8a7762f1460f926c607716b6aefda3fe158314d6f8f729e1fa404c",
+  "roundtrip_exact": true,
+  "rref": {
+    "C": [
+      [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ]
+    ],
+    "T": [
+      [
+        "1048577",
+        "-1048576"
+      ],
+      [
+        "-1048576",
+        "1048576"
+      ]
+    ],
+    "d": [
+      "3/4",
+      "3/4"
+    ],
+    "inconsistent": false,
+    "pivots": [
+      0,
+      1
+    ],
+    "rank": 2,
+    "variables": 4
+  }
+}

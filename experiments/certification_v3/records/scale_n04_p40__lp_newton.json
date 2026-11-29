@@ -1,0 +1,99 @@
+{
+  "case_id": "scale_n04_p40",
+  "certificate": {
+    "acceptance_gap": "31/160000000",
+    "dual_source": "returned_projection_ratio",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "41/16",
+    "lower": "15/16",
+    "pi": [
+      "0",
+      "0"
+    ],
+    "quality": "feasible_gap_open",
+    "upper": "7/2",
+    "x": [
+      "3/8",
+      "3/8",
+      "3/8",
+      "3/8"
+    ]
+  },
+  "changed_coordinates": 0,
+  "dual_candidates": [
+    {
+      "pi": [
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2"
+      ],
+      "source": "returned_projection_ratio",
+      "upper": "7/2"
+    },
+    {
+      "pi": [
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2"
+      ],
+      "source": "zero_multiplier",
+      "upper": "7/2"
+    }
+  ],
+  "dual_omissions": [
+    {
+      "reason": "inconsistent interior stationarity equations",
+      "source": "canonical_interior_stationarity"
+    }
+  ],
+  "elapsed_seconds_diagnostic_only": 0.00045999325811862946,
+  "input_file": "../conditioning_v2/inputs/scale_n04_p40.npz",
+  "input_sha256": "c9c24285b86bb96d9b9bcabffe84871ccbe619b677c5932931d2c2aa7288a99f",
+  "max_absolute_primal_change": "0",
+  "method": "lp_newton",
+  "original_exact_feasibility": {
+    "feasible": true,
+    "max_bound_violation": "0",
+    "max_equality_residual": "0"
+  },
+  "original_objective": "15/16",
+  "original_record_sha256": "049497490f026ec13b3578e96ed19468aeec215b117dd3ebcfbbe9085a6ff773",
+  "original_solver_status": "completed",
+  "outcome": "feasible_gap_open",
+  "primal_attempts": [
+    {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "unchanged"
+    }
+  ],
+  "primal_source": "unchanged",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "scale_n04_p40__lp_newton",
+  "sanitized_sha256": "4254ae276bc938a510d0431d11214732125aeabde8188b8c53a471128aa1867e",
+  "stationarity_recovery": {
+    "equation_rank": 2,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

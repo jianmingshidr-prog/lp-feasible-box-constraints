@@ -1,0 +1,198 @@
+{
+  "attempts": 135,
+  "exact_binary64_normalizations": 45,
+  "inputs": 45,
+  "known_optimum_used_in_certification": false,
+  "limitations": [
+    "Existing 45 representations of three LPs, not a held-out benchmark",
+    "Exact rational row reduction can be expensive or produce large coefficients",
+    "Fixed repairs can fail or change a candidate materially",
+    "Open-gap points are feasible certificates, not optimality successes",
+    "No guarantee that a generic candidate admits this fixed certificate recovery"
+  ],
+  "method_totals": {
+    "guarded_hybrid": {
+      "attempts": 45,
+      "bounded_gap": 0,
+      "certified_feasible_artifacts": 45,
+      "dual_sources_for_exact": {
+        "canonical_interior_stationarity": 45
+      },
+      "exact_certificates_from_original_noncompletion": 0,
+      "exact_total": 45,
+      "maximum_repair_change_all_feasible": {
+        "float": 7.771561172376096e-16,
+        "rational": "7/9007199254740992",
+        "repaired_artifacts": 30
+      },
+      "maximum_repair_change_exact_certificates": {
+        "float": 7.771561172376096e-16,
+        "rational": "7/9007199254740992",
+        "repaired_artifacts": 30
+      },
+      "missing_candidate": 0,
+      "open_gap": 0,
+      "original_solver_status": {
+        "completed": 45
+      },
+      "other_rejections": 0,
+      "postprocessing_cpu_s_diagnostic_only": {
+        "maximum": 0.03289300000000139,
+        "median": 0.00402099999999983,
+        "minimum": 0.0002959999999996299,
+        "observations": 45,
+        "total": 0.39242300000001396
+      },
+      "postprocessing_wall_s_diagnostic_only": {
+        "maximum": 0.03289234638214111,
+        "median": 0.004020537715405226,
+        "minimum": 0.0002957298420369625,
+        "observations": 45,
+        "total": 0.3924752725288272
+      },
+      "primal_sources_for_exact": {
+        "near_bound_affine_repair": 30,
+        "unchanged": 15
+      },
+      "repair_failed": 0,
+      "repaired_exact": 30,
+      "solver_wall_s_diagnostic_only": {
+        "maximum": 0.7281469237059355,
+        "median": 0.11856286693364382,
+        "minimum": 0.009395526256412268,
+        "observations": 45,
+        "total": 12.554960703011602
+      },
+      "unchanged_exact": 15
+    },
+    "lp_newton": {
+      "attempts": 45,
+      "bounded_gap": 0,
+      "certified_feasible_artifacts": 45,
+      "dual_sources_for_exact": {
+        "canonical_interior_stationarity": 45
+      },
+      "exact_certificates_from_original_noncompletion": 0,
+      "exact_total": 45,
+      "maximum_repair_change_all_feasible": {
+        "float": 9.875433804040767e-13,
+        "rational": "8895/9007199254740992",
+        "repaired_artifacts": 45
+      },
+      "maximum_repair_change_exact_certificates": {
+        "float": 9.875433804040767e-13,
+        "rational": "8895/9007199254740992",
+        "repaired_artifacts": 45
+      },
+      "missing_candidate": 0,
+      "open_gap": 0,
+      "original_solver_status": {
+        "completed": 45
+      },
+      "other_rejections": 0,
+      "postprocessing_cpu_s_diagnostic_only": {
+        "maximum": 0.038152000000000186,
+        "median": 0.004068000000000183,
+        "minimum": 0.0004879999999998219,
+        "observations": 45,
+        "total": 0.4014830000000036
+      },
+      "postprocessing_wall_s_diagnostic_only": {
+        "maximum": 0.03815170377492905,
+        "median": 0.004066403955221176,
+        "minimum": 0.00048766471445560455,
+        "observations": 45,
+        "total": 0.401722373906523
+      },
+      "primal_sources_for_exact": {
+        "near_bound_affine_repair": 45
+      },
+      "repair_failed": 0,
+      "repaired_exact": 45,
+      "solver_wall_s_diagnostic_only": {
+        "maximum": 0.023589182645082474,
+        "median": 0.005885002203285694,
+        "minimum": 0.0012898249551653862,
+        "observations": 45,
+        "total": 0.443891400936991
+      },
+      "unchanged_exact": 0
+    },
+    "pure_dual": {
+      "attempts": 45,
+      "bounded_gap": 0,
+      "certified_feasible_artifacts": 45,
+      "dual_sources_for_exact": {
+        "canonical_interior_stationarity": 45
+      },
+      "exact_certificates_from_original_noncompletion": 0,
+      "exact_total": 45,
+      "maximum_repair_change_all_feasible": {
+        "float": 6.994405055138486e-15,
+        "rational": "63/9007199254740992",
+        "repaired_artifacts": 30
+      },
+      "maximum_repair_change_exact_certificates": {
+        "float": 6.994405055138486e-15,
+        "rational": "63/9007199254740992",
+        "repaired_artifacts": 30
+      },
+      "missing_candidate": 0,
+      "open_gap": 0,
+      "original_solver_status": {
+        "completed": 45
+      },
+      "other_rejections": 0,
+      "postprocessing_cpu_s_diagnostic_only": {
+        "maximum": 0.03607300000000002,
+        "median": 0.0040480000000000516,
+        "minimum": 0.00029699999999976967,
+        "observations": 45,
+        "total": 0.39166099999999915
+      },
+      "postprocessing_wall_s_diagnostic_only": {
+        "maximum": 0.03607243811711669,
+        "median": 0.004046933725476265,
+        "minimum": 0.00029685115441679955,
+        "observations": 45,
+        "total": 0.391892755869776
+      },
+      "primal_sources_for_exact": {
+        "near_bound_affine_repair": 30,
+        "unchanged": 15
+      },
+      "repair_failed": 0,
+      "repaired_exact": 30,
+      "solver_wall_s_diagnostic_only": {
+        "maximum": 0.6021333006210625,
+        "median": 0.10062090074643493,
+        "minimum": 0.01168876513838768,
+        "observations": 45,
+        "total": 10.496323255822062
+      },
+      "unchanged_exact": 15
+    }
+  },
+  "outcomes_sha256": "f68dd00bb18d7bcf1f2e87866f2e1a7840527fd643bd5011d01c015372d413cb",
+  "preprocessing_cost_scope": "one measurement per input, shared by its three methods; not included in per-attempt postprocessing time",
+  "preprocessing_cpu_s_diagnostic_only": {
+    "maximum": 0.0156400000000001,
+    "median": 0.0008719999999999839,
+    "minimum": 0.00013699999999994272,
+    "observations": 45,
+    "total": 0.10348300000000032
+  },
+  "preprocessing_wall_s_diagnostic_only": {
+    "maximum": 0.01563934702426195,
+    "median": 0.000870916061103344,
+    "minimum": 0.00013738498091697693,
+    "observations": 45,
+    "total": 0.10350068937987089
+  },
+  "repairs_are_new_points_not_original_solver_successes": true,
+  "study": "generic_rref_fresh_solve_pipeline",
+  "summary_generator_sha256": "cd1d9ed8433dd0d454c7a5f3c13265ccd98bf0d1139f048fa34267bdad9340f5",
+  "timing_scope": "uncontrolled diagnostic costs, not a comparative performance experiment",
+  "validation_pass": true,
+  "validation_sha256": "91f89b568139abe13e86c96de039b9e0ca62664b19dccff30484d1b0b020c2ff"
+}

@@ -1,0 +1,210 @@
+{
+  "case_id": "near_n16_p34",
+  "certificate": {
+    "acceptance_gap": "347/320000000",
+    "dual_source": "canonical_interior_stationarity",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "315/32",
+    "pi": [
+      "-17179869183",
+      "17179869184",
+      "-292057776111/16",
+      "18253611008",
+      "-154618822647/8",
+      "19327352832",
+      "-326417514477/16",
+      "20401094656"
+    ],
+    "quality": "exact_optimum",
+    "upper": "315/32",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 8,
+  "dual_candidates": [
+    {
+      "pi": [
+        "-32763/16",
+        "32773/16",
+        "-32763/16",
+        "32773/16",
+        "-32763/16",
+        "32773/16",
+        "-32763/16",
+        "32773/16"
+      ],
+      "reduced_costs": [
+        "3/8",
+        "377957089275/274877906944",
+        "-446676566011/274877906944",
+        "-17179901957/137438953472",
+        "7/16",
+        "412316827643/274877906944",
+        "-463856435195/274877906944",
+        "-12884934661/137438953472",
+        "1/2",
+        "446676566011/274877906944",
+        "-481036304379/274877906944",
+        "-8589967365/137438953472",
+        "9/16",
+        "481036304379/274877906944",
+        "-498216173563/274877906944",
+        "-4295000069/137438953472"
+      ],
+      "source": "returned_projection_ratio",
+      "upper": "3264175112187/274877906944"
+    },
+    {
+      "pi": [
+        "-17179869183",
+        "17179869184",
+        "-292057776111/16",
+        "18253611008",
+        "-154618822647/8",
+        "19327352832",
+        "-326417514477/16",
+        "20401094656"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2",
+        "0",
+        "0",
+        "-17/16",
+        "-85/32",
+        "0",
+        "0",
+        "-9/8",
+        "-45/16",
+        "0",
+        "0",
+        "-19/16",
+        "-95/32"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "315/32"
+    },
+    {
+      "pi": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2",
+        "17/16",
+        "17/8",
+        "-17/16",
+        "17/32",
+        "9/8",
+        "9/4",
+        "-9/8",
+        "9/16",
+        "19/16",
+        "19/8",
+        "-19/16",
+        "19/32"
+      ],
+      "source": "zero_multiplier",
+      "upper": "245/16"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.007069434970617294,
+  "input_file": "../conditioning_v2/inputs/near_n16_p34.npz",
+  "input_sha256": "78537ce43a9a5be5282b1a74a74326b0c5e2b3ef446530452db64504d41a808a",
+  "max_absolute_primal_change": "4503599627501549/18014398509481984",
+  "method": "lp_newton",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "131091/18014398509481984"
+  },
+  "original_objective": "1576259869575086745/144115188075855872",
+  "original_record_sha256": "7a2f9862144920007350ef95b3fcd038376765864a0a5fed7732ff6204ad9a2c",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "131091/18014398509481984",
+      "source": "unchanged"
+    },
+    {
+      "fixed_bound_indices": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "inconsistent": true,
+      "source": "near_bound_affine_repair"
+    },
+    {
+      "feasible": true,
+      "fixed_bound_indices": [],
+      "inconsistent": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "equality_only_repair"
+    }
+  ],
+  "primal_source": "equality_only_repair",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "near_n16_p34__lp_newton",
+  "sanitized_sha256": "c7d53c8526f18f6930588f94ab88d99314093e26db3c7e9be031ef0b8ff9e1d4",
+  "stationarity_recovery": {
+    "equation_rank": 8,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ]
+  }
+}

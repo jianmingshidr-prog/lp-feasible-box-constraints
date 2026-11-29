@@ -1,0 +1,7 @@
+{
+  "case": "unique_optimum",
+  "exit_code": 0,
+  "method": "D",
+  "stderr": "",
+  "stdout": "{\"accepted_exact\": true, \"output\": \"cli_smoke_v2/results/unique_optimum__D.json\", \"result_kind\": \"exact_original_point\"}\n"
+}

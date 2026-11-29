@@ -1,0 +1,43 @@
+Persistent v3 saved-data results; all315 observations validated.
+Primary: one observation per method/input; conditional CPU medians are descriptive.
+H=affine, D=pure dual, I=intrinsic, N=LP-Newton, L=direct HiGHS.
+Each primary attempt:60s wall budget.
+
+Family (m,n): method successful/attempted; median CPU seconds among successes
+fhyz2009 (10,200): H 10/10; 0.166428 | D 10/10; 0.072633 | I 10/10; 0.138899 | N 10/10; 0.063217 | L 10/10; 0.007195
+fhyz2009 (50,350): H 10/10; 13.879068 | D 10/10; 7.055448 | I 10/10; 12.832696 | N 8/10; 3.929327 | L 10/10; 0.034440
+fhyz2009 (100,500): H 0/10; n/a | D 0/10; n/a | I 0/10; n/a | N 7/10; 52.744247 | L 10/10; 0.121859
+dense_feasible (10,40): H 5/5; 0.083429 | D 5/5; 0.038532 | I 5/5; 0.078378 | N 5/5; 0.036450 | L 5/5; 0.004631
+dense_feasible (20,80): H 5/5; 1.541394 | D 5/5; 0.396613 | I 5/5; 1.567229 | N 5/5; 0.112883 | L 5/5; 0.011776
+dense_feasible (30,120): H 5/5; 3.365631 | D 5/5; 1.376489 | I 5/5; 3.094049 | N 5/5; 0.338532 | L 5/5; 0.020085
+designed_degenerate (10,40): H 5/5; 0.076315 | D 5/5; 0.043833 | I 5/5; 0.080304 | N 5/5; 0.029150 | L 5/5; 0.004928
+designed_degenerate (20,80): H 5/5; 1.026878 | D 5/5; 0.243692 | I 5/5; 1.081555 | N 5/5; 0.132633 | L 5/5; 0.004889
+designed_degenerate (30,120): H 5/5; 3.569770 | D 5/5; 1.264852 | I 5/5; 3.860910 | N 5/5; 0.253924 | L 5/5; 0.005153
+
+Primary paired comparisons on common successes:
+H/D: n=50, median CPU ratio=2.272933768, median wall ratio=2.274560687, numerator faster on CPU=0/50
+I/D: n=50, median CPU ratio=2.029931853, median wall ratio=2.040528605, numerator faster on CPU=0/50
+I/H: n=50, median CPU ratio=0.923715795, median wall ratio=0.918734672, numerator faster on CPU=36/50
+
+Sensitivity:180s wall budget; fresh attempts, not continued states.
+case method status CPU wall relative-reference-gap
+fhyz2009 (50,350) H completed CPU=28.404035 wall=28.769842 gap=6.959012733578037e-16
+fhyz2009 (50,350) D completed CPU=10.273178 wall=10.384451 gap=3.4795063667890185e-16
+fhyz2009 (50,350) I completed CPU=23.449495 wall=23.661107 gap=3.4795063667890185e-16
+fhyz2009 (50,350) N completed CPU=8.237482 wall=8.327773 gap=1.265266818180958e-10
+fhyz2009 (50,350) L completed CPU=0.054343 wall=0.054703 gap=3.4795063667890185e-16
+fhyz2009 (100,500) H time_limit CPU=179.764392 wall=180.043815 gap=6.939294354224641e-06
+fhyz2009 (100,500) D time_limit CPU=178.456757 wall=180.024347 gap=5.797349044449844e-07
+fhyz2009 (100,500) I time_limit CPU=177.837365 wall=180.003133 gap=0.003434651076421039
+fhyz2009 (100,500) N completed CPU=79.832601 wall=81.202703 gap=1.603263233673244e-10
+fhyz2009 (100,500) L completed CPU=0.115798 wall=0.115899 gap=1.1243308830777372e-16
+designed_degenerate (30,120) H completed CPU=3.002000 wall=3.004551 gap=1.445379508033023e-16
+designed_degenerate (30,120) D completed CPU=0.978825 wall=0.979549 gap=1.445379508033023e-16
+designed_degenerate (30,120) I completed CPU=2.236873 wall=2.238310 gap=1.445379508033023e-16
+designed_degenerate (30,120) N completed CPU=0.137673 wall=0.137678 gap=4.480676474902371e-14
+designed_degenerate (30,120) L completed CPU=0.005094 wall=0.005108 gap=1.445379508033023e-16
+
+Validation: protocol/source/input hashes unchanged;315 run hashes bound.
+Maximum objective recomputation relative error2.84e-16; final positive support reconstruction error0.
+No optional fastpath measurements or correctness solves are included in this study.
+Comparisons to v1.1 assess a changed implementation (persistent basis, primal simplex and caching), not an isolated warm-start effect.

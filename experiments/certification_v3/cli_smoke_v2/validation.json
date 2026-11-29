@@ -1,0 +1,131 @@
+{
+  "algebra_only_inconsistency_checks": 1,
+  "checks": [
+    {
+      "accepted_exact": true,
+      "accepted_original_solver_point": true,
+      "case": "unique_optimum",
+      "certificate_gap": "0",
+      "exit_code": 0,
+      "method": "H",
+      "primal_source": "unchanged",
+      "raw_solver_status": "completed",
+      "result_kind": "exact_original_point",
+      "result_sha256": "52cf0f55af3c24fd651e68e1c9ece8f0758b94a926ca899ea5c761e5a26c81f6"
+    },
+    {
+      "accepted_exact": true,
+      "accepted_original_solver_point": true,
+      "case": "unique_optimum",
+      "certificate_gap": "0",
+      "exit_code": 0,
+      "method": "D",
+      "primal_source": "unchanged",
+      "raw_solver_status": "completed",
+      "result_kind": "exact_original_point",
+      "result_sha256": "1073557d1aefce9e50632c14c69ef39393f3bfe378609963bec1e82e14490db2"
+    },
+    {
+      "accepted_exact": false,
+      "accepted_original_solver_point": false,
+      "case": "unique_optimum",
+      "certificate_gap": "1",
+      "exit_code": 2,
+      "method": "N",
+      "primal_source": "unchanged",
+      "raw_solver_status": "completed",
+      "result_kind": "verified_feasible_point_with_nonzero_gap",
+      "result_sha256": "6910df94dd91fd6364e53ed135e9602b398d2f4db08295dc865782fe2ba70f6f"
+    },
+    {
+      "accepted_exact": false,
+      "accepted_original_solver_point": false,
+      "case": "bounds_infeasible",
+      "certificate_gap": null,
+      "exit_code": 2,
+      "method": "H",
+      "primal_source": null,
+      "raw_solver_status": "numerical_failure",
+      "result_kind": "uncertified_failure",
+      "result_sha256": "fbfcd02cb8fed0599570b3e424cdb47f043a35e1e459a7a3839676900a69d2af"
+    },
+    {
+      "accepted_exact": false,
+      "accepted_original_solver_point": false,
+      "case": "bounds_infeasible",
+      "certificate_gap": null,
+      "exit_code": 2,
+      "method": "D",
+      "primal_source": null,
+      "raw_solver_status": "numerical_failure",
+      "result_kind": "uncertified_failure",
+      "result_sha256": "2149569e6b2a6b7cd200721fc2d8f8d9deb5edc076e756bd58c1e9d96ee47f99"
+    },
+    {
+      "accepted_exact": false,
+      "accepted_original_solver_point": false,
+      "case": "bounds_infeasible",
+      "certificate_gap": null,
+      "exit_code": 2,
+      "method": "N",
+      "primal_source": null,
+      "raw_solver_status": "numerical_failure",
+      "result_kind": "uncertified_failure",
+      "result_sha256": "91fc738fcc6230a1a5415b3c7349f747b95df55327a1137a2682e35043883f64"
+    },
+    {
+      "accepted_exact": true,
+      "accepted_original_solver_point": true,
+      "case": "row_redundant",
+      "certificate_gap": "0",
+      "exit_code": 0,
+      "method": "H",
+      "primal_source": "unchanged",
+      "raw_solver_status": "completed",
+      "result_kind": "exact_original_point",
+      "result_sha256": "1ffd5afbc3a8538613d88a2ed7374a9186ff32aaff9a45783ebd47b35b009124"
+    },
+    {
+      "accepted_exact": true,
+      "accepted_original_solver_point": true,
+      "case": "row_redundant",
+      "certificate_gap": "0",
+      "exit_code": 0,
+      "method": "D",
+      "primal_source": "unchanged",
+      "raw_solver_status": "completed",
+      "result_kind": "exact_original_point",
+      "result_sha256": "fca37c1d3257b08fd43b77017d21bd1d6d8a9d128fa908425e11e9c70adadbf2"
+    },
+    {
+      "accepted_exact": false,
+      "accepted_original_solver_point": false,
+      "case": "row_redundant",
+      "certificate_gap": "1",
+      "exit_code": 2,
+      "method": "N",
+      "primal_source": "unchanged",
+      "raw_solver_status": "completed",
+      "result_kind": "verified_feasible_point_with_nonzero_gap",
+      "result_sha256": "213d66c949f228b9977843028dcff2f627c80916279f203876144c43330b3c1f"
+    },
+    {
+      "accepted_exact": false,
+      "accepted_original_solver_point": false,
+      "case": "equality_inconsistent",
+      "certificate_gap": null,
+      "exit_code": 0,
+      "method": "H",
+      "primal_source": null,
+      "raw_solver_status": null,
+      "result_kind": "certified_equality_infeasibility",
+      "result_sha256": "5765bbb2b88a450fd8b990d8974df1e981d96c3ca06ef349ade2391c4815eb98"
+    }
+  ],
+  "known_reference_used_only_in_postoutput_test_assertions": true,
+  "lp_solver_calls": 9,
+  "protocol_sha256": "0ad8cb53121b8eaa537b2e0cb078a18a002d034587588350ab7f6538fc1e45e3",
+  "scope": "Nine small generic CLI solves plus one exact equality-inconsistency witness check; not a benchmark",
+  "validation": "PASS",
+  "validation_meaning": "All returned artifacts independently verified and no false acceptance; open gaps and failures remain explicit"
+}

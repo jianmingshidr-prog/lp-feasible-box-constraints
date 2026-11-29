@@ -1,0 +1,201 @@
+{
+  "case_id": "near_n16_p00",
+  "certificate": {
+    "acceptance_gap": "347/320000000",
+    "dual_source": "canonical_interior_stationarity",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "315/32",
+    "pi": [
+      "0",
+      "1",
+      "0",
+      "17/16",
+      "0",
+      "9/8",
+      "0",
+      "19/16"
+    ],
+    "quality": "exact_optimum",
+    "upper": "315/32",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 8,
+  "dual_candidates": [
+    {
+      "pi": [
+        "-1/18",
+        "173/180",
+        "13/180",
+        "77/60",
+        "-11/180",
+        "13/12",
+        "13/180",
+        "77/60"
+      ],
+      "reduced_costs": [
+        "17/180",
+        "2/15",
+        "-17/18",
+        "-419/180",
+        "-211/720",
+        "-37/72",
+        "-817/720",
+        "-4883/1440",
+        "37/360",
+        "13/90",
+        "-383/360",
+        "-1891/720",
+        "-121/720",
+        "-19/72",
+        "-907/720",
+        "-4793/1440"
+      ],
+      "source": "returned_projection_ratio",
+      "upper": "1307/120"
+    },
+    {
+      "pi": [
+        "0",
+        "1",
+        "0",
+        "17/16",
+        "0",
+        "9/8",
+        "0",
+        "19/16"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2",
+        "0",
+        "0",
+        "-17/16",
+        "-85/32",
+        "0",
+        "0",
+        "-9/8",
+        "-45/16",
+        "0",
+        "0",
+        "-19/16",
+        "-95/32"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "315/32"
+    },
+    {
+      "pi": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2",
+        "17/16",
+        "17/8",
+        "-17/16",
+        "17/32",
+        "9/8",
+        "9/4",
+        "-9/8",
+        "9/16",
+        "19/16",
+        "19/8",
+        "-19/16",
+        "19/32"
+      ],
+      "source": "zero_multiplier",
+      "upper": "245/16"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.005232359282672405,
+  "input_file": "../conditioning_v2/inputs/near_n16_p00.npz",
+  "input_sha256": "42dbc996796441b0bf8bf23c9a322195e744a0ff2f3b0f58ec936daee8d1e81d",
+  "max_absolute_primal_change": "109/1125899906842624",
+  "method": "lp_newton",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "925/9007199254740992"
+  },
+  "original_objective": "709316941310882335/72057594037927936",
+  "original_record_sha256": "452f070c83f0beed42b1f7a397ce8dc108a0742d67ad62e11c8351d40b8ec699",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "925/9007199254740992",
+      "source": "unchanged"
+    },
+    {
+      "feasible": true,
+      "fixed_bound_indices": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ],
+      "inconsistent": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "near_bound_affine_repair"
+    }
+  ],
+  "primal_source": "near_bound_affine_repair",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "near_n16_p00__lp_newton",
+  "sanitized_sha256": "b2c2c6f70f389222d76392e5d1565c006c623af1b9d72f9e4749bea0566dc323",
+  "stationarity_recovery": {
+    "equation_rank": 8,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ]
+  }
+}

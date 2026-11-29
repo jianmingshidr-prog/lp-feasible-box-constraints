@@ -1,0 +1,99 @@
+{
+  "acceptance_scope": "accepted_exact concerns the independently verified rational point in postsolve.certificate.x; raw_solver.solver_status is unchanged. A reconstructed/retained-point certificate after a solver stop does not relabel that solver call as completed. Nonzero gaps are never exact successes.",
+  "accepted_exact": false,
+  "accepted_original_solver_point": false,
+  "certified_equality_infeasible": false,
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:22) [Clang 22.1.3 ]",
+    "scipy": "1.18.1",
+    "solver_blas_threads": 1
+  },
+  "frozen_solver_source_sha256": {
+    "benchmark.py": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+    "matched_v2/matched_driver.py": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287",
+    "supplementary_hybrid.py": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651"
+  },
+  "implementation_import_wall_s_diagnostic_only": 0.828368378803134,
+  "independent_original_input_verification": {
+    "checks": "exact original equalities, all finite bounds, primal objective, original-row dual box bound and gap",
+    "error": null,
+    "passed": false,
+    "uses_known_optimum": false
+  },
+  "input_name": "bounds_infeasible.npz",
+  "known_reference_or_supplied_transform_used": false,
+  "method": "pure_dual",
+  "normalization": {
+    "binary64_roundtrip_exact": true,
+    "inconsistent_equalities": false,
+    "independent_rows": 1,
+    "kind": "generic_exact_rref_of_A_b",
+    "original_rows": 1,
+    "pivot_columns": [
+      0
+    ]
+  },
+  "original_input_sha256": "8006f7829f275acff10342c1bcb2bad1f6d1eea060b6c36a69a32444ae07a2e3",
+  "postprocessing_cpu_s_diagnostic_only": 1.599999999990498e-05,
+  "postprocessing_wall_s_diagnostic_only": 1.5191733837127686e-05,
+  "postsolve": {
+    "certificate": null,
+    "method": "pure_dual",
+    "original_solver_status": "numerical_failure",
+    "outcome": "missing_candidate"
+  },
+  "preprocessing_cpu_s_diagnostic_only": 0.00026599999999998847,
+  "preprocessing_wall_s_diagnostic_only": 0.00031717075034976006,
+  "problem": "max c^T x, A x=b, l<=x<=u",
+  "raw_solver": {
+    "completed_projection_trace": [],
+    "error": "positive Phase I residual",
+    "hybrid_state": {
+      "algorithm3_iterations": 0,
+      "algorithm4_calls": 0,
+      "current_pool_size": null,
+      "dual_additions": 0,
+      "geometric_additions": 0,
+      "geometry_skipped_iterations": 0,
+      "guard_activations": {},
+      "initial_pool_size": null,
+      "last_solved_pool_size": null,
+      "master_solves_attempted": 0,
+      "master_solves_completed": 0,
+      "master_trace": [],
+      "max_iterate_bound_violation": 0.0,
+      "max_iterate_scaled_equality_residual": 0.0,
+      "rejected_master_trace": [],
+      "safeguard_trace": [],
+      "support_trace": [],
+      "zero_gain_additions": 0
+    },
+    "lp_calls_attempted": 1,
+    "method": "pure_dual",
+    "newton_counts": {},
+    "newton_history": [],
+    "reference_objective_used": false,
+    "solver_cpu_s_diagnostic_only": 0.007685999999999971,
+    "solver_status": "numerical_failure",
+    "solver_wall_s_diagnostic_only": 0.007693514693528414,
+    "terminal_x": null
+  },
+  "result_kind": "uncertified_failure",
+  "returned_dual_mapping": {
+    "available": false
+  },
+  "shape": {
+    "m": 1,
+    "n": 1
+  },
+  "solver_wall_limit_s": 10.0,
+  "source_sha256": {
+    "certifier.py": "76f1bd33dfcff0a3f4cdd0d54511571e2764815fadddc10447dd58009a68ae88",
+    "normalized_runner.py": "911fe7c55b6fe280cef4030e5f389dc65070bd2249d18a5d1bcda570da353943",
+    "solve_certified.py": "d046d7a7dd01c317a97ba9f819ede3ff54958fff0e4500fed48be593a432e9f8",
+    "validate.py": "71a471b51896cb029c3d2143799e5c72d080aa498ebc5b46e5de50afb3f152d9"
+  },
+  "verified_feasible": false,
+  "wall_limit_scope": "practical solver-call limit; no mathematical complexity claim"
+}

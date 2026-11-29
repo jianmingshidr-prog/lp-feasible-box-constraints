@@ -1,0 +1,85 @@
+{
+  "case_id": "scale_n04_p40",
+  "conversion_error": null,
+  "finite_conversion": true,
+  "input_sha256": "c9c24285b86bb96d9b9bcabffe84871ccbe619b677c5932931d2c2aa7288a99f",
+  "normalized_binary64_arrays": [
+    [
+      [
+        1.0,
+        0.0,
+        2.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        -1.0,
+        2.0
+      ]
+    ],
+    [
+      0.75,
+      0.75
+    ],
+    [
+      1.0,
+      2.0,
+      -1.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "preprocessing_cpu_s_diagnostic_only": 0.0001420000000000865,
+  "preprocessing_wall_s_diagnostic_only": 0.0001417221501469612,
+  "protocol_sha256": "8013df7eec8a7762f1460f926c607716b6aefda3fe158314d6f8f729e1fa404c",
+  "roundtrip_exact": true,
+  "rref": {
+    "C": [
+      [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ]
+    ],
+    "T": [
+      [
+        "1/1099511627776",
+        "-1099511627776"
+      ],
+      [
+        "0",
+        "1099511627776"
+      ]
+    ],
+    "d": [
+      "3/4",
+      "3/4"
+    ],
+    "inconsistent": false,
+    "pivots": [
+      0,
+      1
+    ],
+    "rank": 2,
+    "variables": 4
+  }
+}

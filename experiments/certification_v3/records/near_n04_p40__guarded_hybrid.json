@@ -1,0 +1,123 @@
+{
+  "case_id": "near_n04_p40",
+  "certificate": {
+    "acceptance_gap": "13/40000000",
+    "dual_source": "canonical_interior_stationarity",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "9/4",
+    "pi": [
+      "-1099511627775",
+      "1099511627776"
+    ],
+    "quality": "exact_optimum",
+    "upper": "9/4",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 2,
+  "dual_candidates": [
+    {
+      "pi": [
+        "1",
+        "0"
+      ],
+      "reduced_costs": [
+        "0",
+        "1",
+        "-2",
+        "-1/2"
+      ],
+      "source": "returned_master_dual",
+      "upper": "5/2"
+    },
+    {
+      "pi": [
+        "-1099511627775",
+        "1099511627776"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "9/4"
+    },
+    {
+      "pi": [
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2"
+      ],
+      "source": "zero_multiplier",
+      "upper": "7/2"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.000783262774348259,
+  "input_file": "../conditioning_v2/inputs/near_n04_p40.npz",
+  "input_sha256": "9cedfbc7f4de2593a342924d5c9445be4c2adfd8a7dd3ad072d503224e604d4f",
+  "max_absolute_primal_change": "1/4",
+  "method": "guarded_hybrid",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "1/4398046511104"
+  },
+  "original_objective": "5/2",
+  "original_record_sha256": "ce5b77a0e82e3e8e8a9d7c83f6a7a0090a8ca640b7889667dc4c70460689d81e",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "1/4398046511104",
+      "source": "unchanged"
+    },
+    {
+      "fixed_bound_indices": [
+        1,
+        2,
+        3
+      ],
+      "inconsistent": true,
+      "source": "near_bound_affine_repair"
+    },
+    {
+      "feasible": true,
+      "fixed_bound_indices": [],
+      "inconsistent": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "equality_only_repair"
+    }
+  ],
+  "primal_source": "equality_only_repair",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "near_n04_p40__guarded_hybrid",
+  "sanitized_sha256": "18fb2e50bac251e5f294bc0a34782ec7aa1c01997cf3f7f6ddee7aebd1cb043a",
+  "stationarity_recovery": {
+    "equation_rank": 2,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1
+    ]
+  }
+}

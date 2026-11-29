@@ -1,0 +1,72 @@
+{
+  "case_id": "scale_n40_p30",
+  "certificate": null,
+  "elapsed_seconds_diagnostic_only": 0.032069674693048,
+  "input_file": "../conditioning_v2/inputs/scale_n40_p30.npz",
+  "input_sha256": "5a6bf8dab861d2bc00da1cd14cd0b761d77c05269cd15dbb510a159efe9de341",
+  "method": "guarded_hybrid",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "3/4294967296"
+  },
+  "original_objective": "0",
+  "original_record_sha256": "2476679fc1c5b283e2118b4ba4e76e2b353db6b9b266153853b1fd2e4ca59c2c",
+  "original_solver_status": "numerical_failure",
+  "outcome": "repair_failed",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "3/4294967296",
+      "source": "unchanged"
+    },
+    {
+      "fixed_bound_indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        39
+      ],
+      "inconsistent": true,
+      "source": "near_bound_affine_repair"
+    },
+    {
+      "feasible": false,
+      "fixed_bound_indices": [],
+      "inconsistent": false,
+      "max_bound_violation": "3/4",
+      "max_equality_residual": "0",
+      "source": "equality_only_repair"
+    }
+  ],
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "scale_n40_p30__guarded_hybrid",
+  "sanitized_sha256": "1bda202b3651c17ee18ef031cc5c42f62c59d45743b1a3a2662e9a1d915e53dd"
+}

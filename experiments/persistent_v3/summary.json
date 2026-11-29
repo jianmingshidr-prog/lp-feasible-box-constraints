@@ -1,0 +1,57 @@
+{
+  "attempts_saved": 315,
+  "primary_attempts_saved": 300,
+  "primary_status_counts": {
+    "persistent_affine": {
+      "completed": 50,
+      "time_limit": 10
+    },
+    "persistent_dual": {
+      "completed": 50,
+      "time_limit": 10
+    },
+    "persistent_intrinsic": {
+      "completed": 50,
+      "time_limit": 10
+    },
+    "lp_newton": {
+      "completed": 55,
+      "time_limit": 4,
+      "numerical_failure": 1
+    },
+    "direct_highs": {
+      "completed": 60
+    }
+  },
+  "paired_cpu": [
+    {
+      "numerator": "persistent_affine",
+      "denominator": "persistent_dual",
+      "common_successes": 50,
+      "median_paired_cpu_ratio": 2.2729337681229005,
+      "numerator_faster": 0
+    },
+    {
+      "numerator": "persistent_intrinsic",
+      "denominator": "persistent_dual",
+      "common_successes": 50,
+      "median_paired_cpu_ratio": 2.0299318529448223,
+      "numerator_faster": 0
+    },
+    {
+      "numerator": "persistent_intrinsic",
+      "denominator": "persistent_affine",
+      "common_successes": 50,
+      "median_paired_cpu_ratio": 0.9237157951948931,
+      "numerator_faster": 36
+    }
+  ],
+  "complete": true,
+  "source_sha256": {
+    "persistent_v3/persistent.py": "5aaa0d545164679875ec2dfca6d10d2e95473feaff15835c9d5f00ebe3ddc0dd",
+    "persistent_v3/driver.py": "a31343b291505b038b917be553cc5dc3e2f7b1c753199fdbee44888b9f1c39e8",
+    "benchmark.py": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+    "supplementary_hybrid.py": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+    "matched_v2/matched_driver.py": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287"
+  }
+}

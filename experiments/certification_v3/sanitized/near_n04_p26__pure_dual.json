@@ -1,0 +1,16 @@
+{
+  "method": "pure_dual",
+  "original_record_sha256": "0c2ae22314c02296fdbaf543d74d1db12850f847d0c8b53cbb4984de06d5b338",
+  "projection_residual": null,
+  "returned_dual": [
+    -67108863.0,
+    67108864.0
+  ],
+  "solver_status": "completed",
+  "x": [
+    0.75,
+    0.75,
+    0.0,
+    0.0
+  ]
+}

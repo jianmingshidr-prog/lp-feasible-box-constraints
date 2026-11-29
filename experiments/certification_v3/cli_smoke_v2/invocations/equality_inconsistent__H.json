@@ -1,0 +1,7 @@
+{
+  "case": "equality_inconsistent",
+  "exit_code": 0,
+  "method": "H",
+  "stderr": "",
+  "stdout": "{\"accepted_exact\": false, \"output\": \"cli_smoke_v2/results/equality_inconsistent__H.json\", \"result_kind\": \"certified_equality_infeasibility\"}\n"
+}

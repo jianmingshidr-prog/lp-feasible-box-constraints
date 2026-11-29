@@ -1,0 +1,201 @@
+{
+  "case_id": "scale_n16_p20",
+  "certificate": {
+    "acceptance_gap": "347/320000000",
+    "dual_source": "returned_master_dual",
+    "exact_primal_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "gap": "0",
+    "lower": "315/32",
+    "pi": [
+      "1/1048576",
+      "1048576",
+      "17/16777216",
+      "1114112",
+      "9/8388608",
+      "1179648",
+      "19/16777216",
+      "1245184"
+    ],
+    "quality": "exact_optimum",
+    "upper": "315/32",
+    "x": [
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0",
+      "3/4",
+      "3/4",
+      "0",
+      "0"
+    ]
+  },
+  "changed_coordinates": 1,
+  "dual_candidates": [
+    {
+      "pi": [
+        "1/1048576",
+        "1048576",
+        "17/16777216",
+        "1114112",
+        "9/8388608",
+        "1179648",
+        "19/16777216",
+        "1245184"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2",
+        "0",
+        "0",
+        "-17/16",
+        "-85/32",
+        "0",
+        "0",
+        "-9/8",
+        "-45/16",
+        "0",
+        "0",
+        "-19/16",
+        "-95/32"
+      ],
+      "source": "returned_master_dual",
+      "upper": "315/32"
+    },
+    {
+      "pi": [
+        "1/1048576",
+        "1048576",
+        "17/16777216",
+        "1114112",
+        "9/8388608",
+        "1179648",
+        "19/16777216",
+        "1245184"
+      ],
+      "reduced_costs": [
+        "0",
+        "0",
+        "-1",
+        "-5/2",
+        "0",
+        "0",
+        "-17/16",
+        "-85/32",
+        "0",
+        "0",
+        "-9/8",
+        "-45/16",
+        "0",
+        "0",
+        "-19/16",
+        "-95/32"
+      ],
+      "source": "canonical_interior_stationarity",
+      "upper": "315/32"
+    },
+    {
+      "pi": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "reduced_costs": [
+        "1",
+        "2",
+        "-1",
+        "1/2",
+        "17/16",
+        "17/8",
+        "-17/16",
+        "17/32",
+        "9/8",
+        "9/4",
+        "-9/8",
+        "9/16",
+        "19/16",
+        "19/8",
+        "-19/16",
+        "19/32"
+      ],
+      "source": "zero_multiplier",
+      "upper": "245/16"
+    }
+  ],
+  "dual_omissions": [],
+  "elapsed_seconds_diagnostic_only": 0.004663839004933834,
+  "input_file": "../conditioning_v2/inputs/scale_n16_p20.npz",
+  "input_sha256": "ba243c978100488491f2e6901bfa2473b92818e91fc3eea1a004130a35c9c3a8",
+  "max_absolute_primal_change": "1/9007199254740992",
+  "method": "guarded_hybrid",
+  "original_exact_feasibility": {
+    "feasible": false,
+    "max_bound_violation": "0",
+    "max_equality_residual": "1/8589934592"
+  },
+  "original_objective": "709316941310853111/72057594037927936",
+  "original_record_sha256": "b9fbe3ea67f96db5f9ef279068babe75e650a90163d66b9c4631e2cc171cb43b",
+  "original_solver_status": "completed",
+  "outcome": "exact_optimum",
+  "primal_attempts": [
+    {
+      "feasible": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "1/8589934592",
+      "source": "unchanged"
+    },
+    {
+      "feasible": true,
+      "fixed_bound_indices": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ],
+      "inconsistent": false,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0",
+      "source": "near_bound_affine_repair"
+    }
+  ],
+  "primal_source": "near_bound_affine_repair",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "run_id": "scale_n16_p20__guarded_hybrid",
+  "sanitized_sha256": "24501b93931278d931a4e03674a0e3c6d8d9a6c5a0cad111435867a990b92f30",
+  "stationarity_recovery": {
+    "equation_rank": 8,
+    "free_multiplier_rule": "zero",
+    "interior_indices": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "attempts": 135,
+  "frozen_outcomes_sha256_before_truth_access": "f68dd00bb18d7bcf1f2e87866f2e1a7840527fd643bd5011d01c015372d413cb",
+  "no_known_optimum_used_for_preprocessing_solving_or_certification": true,
+  "pass": true,
+  "verified_artifacts": 135
+}

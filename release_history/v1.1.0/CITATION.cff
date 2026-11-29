@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and the specific data release used in your work."
+type: dataset
+title: "Numerical data and code for An LP-Feasible Method with Finite Termination for Linear Programming with Box Constraints"
+authors:
+  - family-names: Matsuno
+    given-names: Yuki
+  - family-names: Shi
+    given-names: Jianming
+abstract: "Saved inputs, timing records, diagnostic solution vectors and traces, numerical prototypes, and validation records accompanying the paper An LP-Feasible Method with Finite Termination for Linear Programming with Box Constraints."
+
+version: "1.1.0"
+url: "https://github.com/jianmingshidr-prog/lp-feasible-box-constraints/releases/tag/v1.1.0"

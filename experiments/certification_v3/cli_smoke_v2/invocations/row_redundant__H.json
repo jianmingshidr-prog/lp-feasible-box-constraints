@@ -1,0 +1,7 @@
+{
+  "case": "row_redundant",
+  "exit_code": 0,
+  "method": "H",
+  "stderr": "",
+  "stdout": "{\"accepted_exact\": true, \"output\": \"cli_smoke_v2/results/row_redundant__H.json\", \"result_kind\": \"exact_original_point\"}\n"
+}

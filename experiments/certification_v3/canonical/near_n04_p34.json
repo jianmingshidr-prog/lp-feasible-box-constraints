@@ -1,0 +1,43 @@
+{
+  "case_id": "near_n04_p34",
+  "elapsed_seconds_diagnostic_only": 8.244439959526062e-05,
+  "input_sha256": "9a58ffb2a42eda6ff4812d06da6d23a1b4831e9e5b10e888ae9de2df13492aec",
+  "protocol_sha256": "792bfed4d7ff452a04c63846562722d9da4dbbc59dcec931eedfbb91f5de9f36",
+  "rref": {
+    "C": [
+      [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ]
+    ],
+    "T": [
+      [
+        "17179869185",
+        "-17179869184"
+      ],
+      [
+        "-17179869184",
+        "17179869184"
+      ]
+    ],
+    "d": [
+      "3/4",
+      "3/4"
+    ],
+    "inconsistent": false,
+    "pivots": [
+      0,
+      1
+    ],
+    "rank": 2,
+    "variables": 4
+  }
+}

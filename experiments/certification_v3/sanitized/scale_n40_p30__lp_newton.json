@@ -1,0 +1,8 @@
+{
+  "method": "lp_newton",
+  "original_record_sha256": "73c952cac40f6b649920fa5593b294771300672a431ae03b3809f2bb9c57cc1e",
+  "projection_residual": null,
+  "returned_dual": null,
+  "solver_status": "numerical_failure",
+  "x": null
+}

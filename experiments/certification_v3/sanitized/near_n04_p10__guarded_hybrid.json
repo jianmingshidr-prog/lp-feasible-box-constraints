@@ -1,0 +1,16 @@
+{
+  "method": "guarded_hybrid",
+  "original_record_sha256": "29302ff395057d8429f352d721650d67b94fa00f4f565b67d0dc38c1a34dc5e2",
+  "projection_residual": null,
+  "returned_dual": [
+    -1023.0,
+    1024.0
+  ],
+  "solver_status": "completed",
+  "x": [
+    0.75,
+    0.75,
+    0.0,
+    0.0
+  ]
+}
