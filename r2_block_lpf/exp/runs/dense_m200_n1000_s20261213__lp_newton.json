@@ -1,0 +1,14 @@
+{
+ "run_id": "dense_m200_n1000_s20261213__lp_newton",
+ "instance": "dense_m200_n1000_s20261213",
+ "family": "dense",
+ "m": 200,
+ "n": 1000,
+ "seed": 20261213,
+ "method": "lp_newton",
+ "status": "skipped_after_timeouts",
+ "success": false,
+ "accurate": false,
+ "limit_s": 300.0,
+ "wall_s": null
+}

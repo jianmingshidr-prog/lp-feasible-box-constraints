@@ -1,0 +1,14 @@
+{
+ "run_id": "dense_m400_n2000_s20261214__blf_Kq",
+ "instance": "dense_m400_n2000_s20261214",
+ "family": "dense",
+ "m": 400,
+ "n": 2000,
+ "seed": 20261214,
+ "method": "blf_Kq",
+ "status": "skipped_after_timeouts",
+ "success": false,
+ "accurate": false,
+ "limit_s": 300.0,
+ "wall_s": null
+}

@@ -1,0 +1,77 @@
+{
+ "study": "Block LP-Feasible, Dec 10 2026 revision experiment -- SUPPLEMENT (amendment): family r1draft = instance construction from the user R1 MATLAB script; added after the main protocol was frozen, identical methods/limits/rules",
+ "created_unix": 1796910561.724703,
+ "families": [
+  "r1draft"
+ ],
+ "sizes_n": [
+  100,
+  250,
+  500,
+  1000,
+  2000
+ ],
+ "m_rule": "m = n/10 and m = n/5",
+ "seeds": [
+  20261210,
+  20261211,
+  20261212,
+  20261213,
+  20261214
+ ],
+ "stages": {
+  "1": [
+   100,
+   250
+  ],
+  "2": [
+   500
+  ],
+  "3": [
+   1000
+  ],
+  "4": [
+   2000
+  ]
+ },
+ "methods": {
+  "blf_K1/Kq/Kh": "Block LP-Feasible (geometric step + dual reuse + guards + full-pool dual safeguard), K = 1, round(m/4), round(m/2)",
+  "dual_K1/Kq/Kh": "dual-guided block baseline, same K and master",
+  "lp_newton": "existing LP-Newton implementation (code_dec1/matched_v2, unchanged)",
+  "highs": "scipy.optimize.linprog highs-ds, 1 thread"
+ },
+ "limit_s": 300.0,
+ "accuracy_tol": 1e-07,
+ "accuracy_definition": "success = normal completion and relative objective error vs untimed HiGHS reference, scaled equality residual, bound violation all <= 1e-7",
+ "timing": "wall and CPU from method entry, including Phase I, initialization and master setup; excludes data loading, accuracy checks, file output",
+ "threads": "every method single-threaded (BLAS and HiGHS threads = 1)",
+ "concurrency": "4 independent single-threaded worker processes on 8 physical cores; one fresh interpreter per attempt",
+ "order": "within each stage phase, attempts shuffled with random.Random(20261210)",
+ "skip_rules": [
+  "A: within a (family, m, n) group, a method that hits the time limit on both of the first two seeds is not run on the remaining three seeds (recorded as skipped_after_timeouts, counted as failures)",
+  "B: a method that fails to succeed on every seed of (family, n/m ratio) at size n (time limit or skipped) is not run at larger n for that family and ratio (recorded as skipped_larger_size)"
+ ],
+ "instance_checks": "full row rank, HiGHS feasibility, constraints bind (c'v(c) - opt > 1e-6(1+|c'v(c)|)) and optimum differs from the box maximiser v(c)",
+ "netlib": "not included: no netlib data available offline on this machine",
+ "hardware": {
+  "machdep.cpu.brand_string": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+  "hw.physicalcpu": "8",
+  "hw.logicalcpu": "16",
+  "hw.memsize": "68719476736"
+ },
+ "platform": "macOS-26.7-x86_64-i386-64bit",
+ "python": "3.12.2",
+ "numpy": "2.3.5",
+ "scipy": "1.18.1",
+ "highs": "1.12.0",
+ "source_sha256": {
+  "exp_supp/common.py": "9407a436418ed96c0dbd7a7ffb41b3df0a3e9ef077e7f3b4d97a76fe2c524984",
+  "exp_supp/generate.py": "ad217d6456d36706c50caed51ede603842212b7d2375a5f26aab96569440671e",
+  "exp_supp/job.py": "47e7f728d4c1da866388315125e5fd83a5010850659c5d504556f1e1a9e01f5f",
+  "exp_supp/driver.py": "5b2f9a34ed1ebbc18e56dbac7e1700bd6697b5a5b2ac799c2e2495d93fe45842",
+  "blocklpf/blocklpf.py": "b07d22cbf375bd0118a52aca0ceae5be03ae5de7391e3fe27575304e4d43af9a",
+  "code_dec1/benchmark.py": "e2730b517c7820d281161f108ccb0aac101f74ad0adf62fc6f18ec1f967b8ad2",
+  "code_dec1/supplementary_hybrid.py": "5fcc383b241b4574d264368f573f79fbed425c5587f5545443edb22e3f843651",
+  "code_dec1/matched_v2/matched_driver.py": "434cde6a0ee89dbc79250d19aa36d0ee81e596803fbde732619739dfe6507287"
+ }
+}

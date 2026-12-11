@@ -1,0 +1,20 @@
+{
+  "candidate_certification_attempts": 135,
+  "fresh_normalized_attempts": 135,
+  "new_scientific_files": 887,
+  "persistent_attempts": 315,
+  "preparation_script_sha256": "5ca597001e0028bfbda8594f82d5ca4b017104da47b86de58056ea8e7bd57016",
+  "prepared_utc": "2026-11-29T16:23:39.271996+00:00",
+  "previous_manifested_files_preserved": 655,
+  "previous_release": "v1.1.0",
+  "scope": "Scientific data/code only; manuscripts, responses, reviewer reports and private drafts excluded.",
+  "study_validation_sha256": {
+    "candidate_certification": "987486e92930819ef2f140f187585a45dd588b10323bcb62d84311f546353e29",
+    "fresh_normalized": "91f89b568139abe13e86c96de039b9e0ca62664b19dccff30484d1b0b020c2ff",
+    "persistent": "a0c19d131e18a915d813557fdc2d195d47144c47f755b269a6f379aec3abd47a"
+  },
+  "unchanged_original_scientific_files": 169,
+  "unchanged_previous_scientific_files": 649,
+  "validation_gates": "PASS",
+  "version": "1.2.0"
+}

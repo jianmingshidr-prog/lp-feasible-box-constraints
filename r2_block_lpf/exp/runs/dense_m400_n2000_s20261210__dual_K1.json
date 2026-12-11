@@ -1,0 +1,14 @@
+{
+ "run_id": "dense_m400_n2000_s20261210__dual_K1",
+ "instance": "dense_m400_n2000_s20261210",
+ "family": "dense",
+ "m": 400,
+ "n": 2000,
+ "seed": 20261210,
+ "method": "dual_K1",
+ "status": "skipped_larger_size",
+ "success": false,
+ "accurate": false,
+ "limit_s": 300.0,
+ "wall_s": null
+}

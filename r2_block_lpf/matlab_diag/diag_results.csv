@@ -1,0 +1,17 @@
+instance,status,loops,geo_steps,differs_material,differs_any,median_angle_deg,steps_corral_full,steps_master_support_full,differs_material_when_master_full
+fhyz_m10_n100_s20261210,converged,165,165,1,7,0,165,165,1
+dense_m10_n100_s20261210,converged,168,168,0,1,0,168,168,0
+degen_block_m10_n100_s20261210,converged,82,82,2,3,0,80,80,0
+fhyz_m25_n250_s20261210,converged,1761,1761,0,1,0,1761,1761,0
+r1draft_m5_n50_s20261210,converged,43,43,1,2,0,43,43,1
+r1draft_m5_n50_s20261211,converged,46,46,1,5,0,46,46,1
+r1draft_m5_n50_s20261212,converged,37,37,0,3,0,37,37,0
+r1draft_m10_n50_s20261210,converged,141,141,1,4,0,141,141,1
+r1draft_m10_n50_s20261211,converged,124,124,1,2,0,124,124,1
+r1draft_m10_n50_s20261212,converged,105,105,1,2,0,105,105,1
+r1draft_m10_n100_s20261210,converged,167,167,0,4,0,167,167,0
+r1draft_m10_n100_s20261211,converged,167,167,1,12,0,167,167,1
+r1draft_m10_n100_s20261212,converged,207,207,0,8,0,207,207,0
+r1draft_m20_n100_s20261210,converged,618,618,2,15,0,618,618,2
+r1draft_m20_n100_s20261211,converged,661,661,0,1,0,661,661,0
+r1draft_m20_n100_s20261212,converged,598,598,2,3,0,598,598,2

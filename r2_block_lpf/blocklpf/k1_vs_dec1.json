@@ -1,0 +1,326 @@
+[
+ {
+  "instance": "fhyz2009_m10_n200_s20261128",
+  "variant": "affine, no reuse",
+  "dec1": {
+   "status": "completed",
+   "outer": 139,
+   "geo_add": 138,
+   "safeguard": 0,
+   "dual_add": 0,
+   "pool": 149,
+   "objective": 217.4604488906029,
+   "certificate": "geometric"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 139,
+   "geo_add": 138,
+   "safeguard": 0,
+   "dual_add": 0,
+   "pool": 149,
+   "objective": 217.4604488906029,
+   "certificate": "geometric"
+  },
+  "dec1_outer_over_3_repeats": [
+   139,
+   139,
+   139
+  ],
+  "blockK1_outer_over_3_repeats": [
+   139,
+   139,
+   139
+  ],
+  "same_counts": true,
+  "objective_rel_diff": 0.0
+ },
+ {
+  "instance": "fhyz2009_m10_n200_s20261128",
+  "variant": "affine + dual reuse",
+  "dec1": {
+   "status": "completed",
+   "outer": 139,
+   "geo_add": 138,
+   "safeguard": 0,
+   "dual_add": 0,
+   "pool": 149,
+   "objective": 217.46044889060295,
+   "certificate": "geometric"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 139,
+   "geo_add": 138,
+   "safeguard": 0,
+   "dual_add": 0,
+   "pool": 149,
+   "objective": 217.460448890603,
+   "certificate": "geometric"
+  },
+  "dec1_outer_over_3_repeats": [
+   139,
+   139,
+   139
+  ],
+  "blockK1_outer_over_3_repeats": [
+   139,
+   139,
+   139
+  ],
+  "same_counts": true,
+  "objective_rel_diff": 2.602000460471136e-16
+ },
+ {
+  "instance": "fhyz2009_m10_n200_s20261128",
+  "variant": "dual-guided",
+  "dec1": {
+   "status": "completed",
+   "outer": 139,
+   "geo_add": 0,
+   "safeguard": 139,
+   "dual_add": 138,
+   "pool": 149,
+   "objective": 217.46044889060295,
+   "certificate": "dual"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 139,
+   "geo_add": 0,
+   "safeguard": 139,
+   "dual_add": 138,
+   "pool": 149,
+   "objective": 217.460448890603,
+   "certificate": "dual"
+  },
+  "dec1_outer_over_3_repeats": [
+   139,
+   139,
+   139
+  ],
+  "blockK1_outer_over_3_repeats": [
+   139,
+   139,
+   139
+  ],
+  "same_counts": true,
+  "objective_rel_diff": 2.602000460471136e-16
+ },
+ {
+  "instance": "dense_feasible_m20_n80_s20261128",
+  "variant": "affine, no reuse",
+  "dec1": {
+   "status": "completed",
+   "outer": 216,
+   "geo_add": 215,
+   "safeguard": 0,
+   "dual_add": 0,
+   "pool": 236,
+   "objective": 27.64814601730116,
+   "certificate": "geometric"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 216,
+   "geo_add": 215,
+   "safeguard": 0,
+   "dual_add": 0,
+   "pool": 236,
+   "objective": 27.64814601730116,
+   "certificate": "geometric"
+  },
+  "dec1_outer_over_3_repeats": [
+   216,
+   216,
+   216
+  ],
+  "blockK1_outer_over_3_repeats": [
+   216,
+   216,
+   216
+  ],
+  "same_counts": true,
+  "objective_rel_diff": 0.0
+ },
+ {
+  "instance": "dense_feasible_m20_n80_s20261128",
+  "variant": "affine + dual reuse",
+  "dec1": {
+   "status": "completed",
+   "outer": 205,
+   "geo_add": 204,
+   "safeguard": 0,
+   "dual_add": 0,
+   "pool": 225,
+   "objective": 27.64814601730116,
+   "certificate": "geometric"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 212,
+   "geo_add": 211,
+   "safeguard": 0,
+   "dual_add": 0,
+   "pool": 232,
+   "objective": 27.648146017301155,
+   "certificate": "geometric"
+  },
+  "dec1_outer_over_3_repeats": [
+   205,
+   205,
+   205
+  ],
+  "blockK1_outer_over_3_repeats": [
+   212,
+   196,
+   192
+  ],
+  "same_counts": false,
+  "objective_rel_diff": 1.2401199284082645e-16
+ },
+ {
+  "instance": "dense_feasible_m20_n80_s20261128",
+  "variant": "dual-guided",
+  "dec1": {
+   "status": "completed",
+   "outer": 197,
+   "geo_add": 0,
+   "safeguard": 197,
+   "dual_add": 196,
+   "pool": 217,
+   "objective": 27.648146017301144,
+   "certificate": "dual"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 201,
+   "geo_add": 0,
+   "safeguard": 201,
+   "dual_add": 200,
+   "pool": 221,
+   "objective": 27.648146017301166,
+   "certificate": "dual"
+  },
+  "dec1_outer_over_3_repeats": [
+   197,
+   189,
+   205
+  ],
+  "blockK1_outer_over_3_repeats": [
+   201,
+   208,
+   203
+  ],
+  "same_counts": false,
+  "objective_rel_diff": 7.440719570449586e-16
+ },
+ {
+  "instance": "designed_degenerate_m20_n80_s20261128",
+  "variant": "affine, no reuse",
+  "dec1": {
+   "status": "completed",
+   "outer": 198,
+   "geo_add": 197,
+   "safeguard": 48,
+   "dual_add": 217,
+   "pool": 416,
+   "objective": 65.95965684532408,
+   "certificate": "dual"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 198,
+   "geo_add": 197,
+   "safeguard": 48,
+   "dual_add": 186,
+   "pool": 385,
+   "objective": 65.95965684532408,
+   "certificate": "dual"
+  },
+  "dec1_outer_over_3_repeats": [
+   198,
+   201,
+   198
+  ],
+  "blockK1_outer_over_3_repeats": [
+   198,
+   198,
+   198
+  ],
+  "same_counts": false,
+  "objective_rel_diff": 0.0
+ },
+ {
+  "instance": "designed_degenerate_m20_n80_s20261128",
+  "variant": "affine + dual reuse",
+  "dec1": {
+   "status": "completed",
+   "outer": 198,
+   "geo_add": 197,
+   "safeguard": 48,
+   "dual_add": 174,
+   "pool": 373,
+   "objective": 65.95965684532408,
+   "certificate": "dual"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 201,
+   "geo_add": 200,
+   "safeguard": 51,
+   "dual_add": 169,
+   "pool": 371,
+   "objective": 65.95965684532408,
+   "certificate": "dual"
+  },
+  "dec1_outer_over_3_repeats": [
+   198,
+   198,
+   198
+  ],
+  "blockK1_outer_over_3_repeats": [
+   201,
+   198,
+   198
+  ],
+  "same_counts": false,
+  "objective_rel_diff": 0.0
+ },
+ {
+  "instance": "designed_degenerate_m20_n80_s20261128",
+  "variant": "dual-guided",
+  "dec1": {
+   "status": "completed",
+   "outer": 192,
+   "geo_add": 0,
+   "safeguard": 192,
+   "dual_add": 327,
+   "pool": 329,
+   "objective": 65.95965684532408,
+   "certificate": "dual"
+  },
+  "block_K1": {
+   "status": "completed",
+   "outer": 193,
+   "geo_add": 0,
+   "safeguard": 193,
+   "dual_add": 338,
+   "pool": 340,
+   "objective": 65.95965684532408,
+   "certificate": "dual"
+  },
+  "dec1_outer_over_3_repeats": [
+   192,
+   193,
+   192
+  ],
+  "blockK1_outer_over_3_repeats": [
+   193,
+   193,
+   193
+  ],
+  "same_counts": false,
+  "objective_rel_diff": 0.0
+ }
+]

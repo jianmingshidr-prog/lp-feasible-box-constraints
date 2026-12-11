@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and the specific data release used in your work."
+type: dataset
+title: "Numerical data and code for box-constrained linear programming: persistent masters, intrinsic pricing, and exact certification"
+authors:
+  - family-names: Matsuno
+    given-names: Yuki
+  - family-names: Shi
+    given-names: Jianming
+abstract: "Cumulative scientific data and code preserving v1.0.0/v1.1.0 observations and adding persistent-master comparisons, intrinsic pricing checks, reference-free exact postsolve certification, and generic row preprocessing diagnostics."
+
+version: "1.2.0"
+url: "https://github.com/jianmingshidr-prog/lp-feasible-box-constraints/releases/tag/v1.2.0"

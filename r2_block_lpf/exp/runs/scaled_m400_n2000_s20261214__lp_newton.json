@@ -1,0 +1,14 @@
+{
+ "run_id": "scaled_m400_n2000_s20261214__lp_newton",
+ "instance": "scaled_m400_n2000_s20261214",
+ "family": "scaled",
+ "m": 400,
+ "n": 2000,
+ "seed": 20261214,
+ "method": "lp_newton",
+ "status": "skipped_after_timeouts",
+ "success": false,
+ "accurate": false,
+ "limit_s": 300.0,
+ "wall_s": null
+}

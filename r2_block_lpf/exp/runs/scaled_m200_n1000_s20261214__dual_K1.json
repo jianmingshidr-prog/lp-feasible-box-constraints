@@ -1,0 +1,14 @@
+{
+ "run_id": "scaled_m200_n1000_s20261214__dual_K1",
+ "instance": "scaled_m200_n1000_s20261214",
+ "family": "scaled",
+ "m": 200,
+ "n": 1000,
+ "seed": 20261214,
+ "method": "dual_K1",
+ "status": "skipped_after_timeouts",
+ "success": false,
+ "accurate": false,
+ "limit_s": 300.0,
+ "wall_s": null
+}

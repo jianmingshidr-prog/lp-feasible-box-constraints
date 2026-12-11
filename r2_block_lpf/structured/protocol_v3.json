@@ -1,0 +1,39 @@
+{
+ "registered": "2026-12-11, before any timed structured run (only exploratory probes on seed 1 of fewrows m=10, n=1e4/1e5 were run)",
+ "study_A_pricing": {
+  "question": "Is a geometric pricing rule at least as fast as dual pricing (faster or tie)?",
+  "development_set": "seed 20261210 of the main families, n in {500,1000}, both m ratios, K in {m/2, 2m}; rules dual, geometric, hybrid, stall (blocklpf_v3/dev_sweep.jsonl). Disclosed as the tuning set.",
+  "chosen_rule": "stall: dual pricing every step (same columns as the dual baseline); after a non-improving step, if the master has no nondegenerate full basis, the geometric vertex of the affine minimum-norm direction is added as extra columns (blocks where it differs from the dual vertex and has positive reduced cost). Never fewer improving columns than dual pricing; geometry is computed only after stalls; finite termination as for dual pricing (extra columns only).",
+  "test_set": "seeds 20261211-20261214 (never used in development), families fhyz, dense, scaled, degen_block, n in {250,500,1000}, m in {n/10, n/5}, K in {m/2, 2m}; rules dual, stall, geometric (old rule).",
+  "timing": "idle machine, one run at a time, 1 thread, 300 s limit; paired by instance and K; tie = ratio within [0.9, 1.1]."
+ },
+ "study_B_structured": {
+  "question": "Are there structured box-constrained LP classes where the method ties or beats HiGHS?",
+  "rationale": "Per iteration the method needs one box oracle, O(mn) for dense A, and a re-solve of a master with m+K rows; when m is small and n huge the master is tiny and the work is a few passes over A, whereas simplex pricing and factorization and IPM normal equations also scale with n. Phase I is done by the same method from the box vertex v(c) (slacks form one extra block), so no external LP solve is used.",
+  "families": {
+   "fewrows": "A_ij ~ U(0,1) (dense), xbar ~ U(0,1), b = A xbar, c_j ~ U(-1,1), box [0,1]; m in {5,10,20}, n in {1e4,1e5,1e6}",
+   "knapsack": "resource allocation: a_ij ~ U(1,10), c_j = mean_i(a_ij) * U(0.5,1.5), b_i = 0.3 sum_j a_ij, box [0,1]; m in {1,3}, n in {1e4,1e5,1e6}"
+  },
+  "seeds": [
+   20261210,
+   20261211,
+   20261212,
+   20261213,
+   20261214
+  ],
+  "rng": "numpy default_rng([seed, n, m, family_index])",
+  "methods": {
+   "blf_dual": "Block LP-Feasible v3, K = 2m, dual pricing, Phase I by the same method",
+   "blf_stall": "same with the stall rule",
+   "highs_dual": "HiGHS 1.12 dual simplex (simplex_strategy 1), presolve on",
+   "highs_ipm": "HiGHS IPM with crossover, presolve on",
+   "highs_primal": "HiGHS primal simplex (strategy 4), presolve on; n = 1e4 only (it needed 270 s at n = 1e5 in a probe)",
+   "highs_dual_np": "HiGHS dual simplex, presolve off (added after a probe on seed 1 showed presolve taking ~1 s on a single dense row)",
+   "highs_ipm_np": "HiGHS IPM with crossover, presolve off"
+  },
+  "timing": "idle machine, one instance at a time, 1 thread, 300 s limit. HiGHS: solver run time with the model already passed (run_s) and total incl. building the sparse model (total_s); BLF: total wall time incl. Phase I, from dense numpy data.",
+  "accuracy": "reference = best objective over the successful HiGHS runs; success if relative objective error <= 1e-7, equality residual / (1+||b||_inf) <= 1e-7, bound violation <= 1e-7.",
+  "not_studied": "block-angular LPs with local constraints: their local rows are ordinary rows of A, so the box oracle cannot exploit them without block LP subproblems (outside the present method).",
+  "comparison": "HiGHS best = fastest successful HiGHS variant per instance (oracle choice, favours HiGHS)"
+ }
+}

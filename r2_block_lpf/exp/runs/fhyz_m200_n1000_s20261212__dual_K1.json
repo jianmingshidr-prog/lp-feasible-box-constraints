@@ -1,0 +1,14 @@
+{
+ "run_id": "fhyz_m200_n1000_s20261212__dual_K1",
+ "instance": "fhyz_m200_n1000_s20261212",
+ "family": "fhyz",
+ "m": 200,
+ "n": 1000,
+ "seed": 20261212,
+ "method": "dual_K1",
+ "status": "skipped_after_timeouts",
+ "success": false,
+ "accurate": false,
+ "limit_s": 300.0,
+ "wall_s": null
+}

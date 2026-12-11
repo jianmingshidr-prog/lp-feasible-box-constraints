@@ -1,0 +1,14 @@
+{
+ "run_id": "fhyz_m400_n2000_s20261212__blf_K1",
+ "instance": "fhyz_m400_n2000_s20261212",
+ "family": "fhyz",
+ "m": 400,
+ "n": 2000,
+ "seed": 20261212,
+ "method": "blf_K1",
+ "status": "skipped_larger_size",
+ "success": false,
+ "accurate": false,
+ "limit_s": 300.0,
+ "wall_s": null
+}

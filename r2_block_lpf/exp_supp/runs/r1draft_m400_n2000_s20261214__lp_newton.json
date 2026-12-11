@@ -1,0 +1,14 @@
+{
+ "run_id": "r1draft_m400_n2000_s20261214__lp_newton",
+ "instance": "r1draft_m400_n2000_s20261214",
+ "family": "r1draft",
+ "m": 400,
+ "n": 2000,
+ "seed": 20261214,
+ "method": "lp_newton",
+ "status": "skipped_after_timeouts",
+ "success": false,
+ "accurate": false,
+ "limit_s": 300.0,
+ "wall_s": null
+}
