@@ -87,7 +87,7 @@ summary_table(main, 'tab_summary.tex',
 summary_table(supp, 'tab_summary_r1draft.tex',
               r'As Table~\ref{tab:summary} for the R1-draft family (5 instances per row).', 'tab:summary-r1')
 
-# ---------------------------------------------------------------- per-instance table (per-instance columns)
+# ---------------------------------------------------------------- per-instance table (editor's columns)
 def inst_rows(recs, seeds):
     g = by(recs, lambda r: (r['instance'], r['method']))
     insts = sorted({(FAMS.index(r['family']), r['n'], r['m'], r['seed'], r['instance']) for r in recs if r['seed'] in seeds})
@@ -127,7 +127,7 @@ def inst_table(rows, fname, long=False, caption='', label=''):
              r'\caption{' + caption + '}\\label{' + label + r'}\\', r'\toprule', HDR, r'\midrule\endfirsthead',
              r'\toprule', HDR, r'\midrule\endhead']
     else:
-        L = [r'\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{2.5pt}',
+        L = [r'\begin{table}[p]\centering\scriptsize\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{0.86}',
              r'\caption{' + caption + '}\\label{' + label + '}',
              r'\begin{tabular}{@{}lrrr r rrrr r rr@{}}', r'\toprule', HDR, r'\midrule']
     for r in rows:

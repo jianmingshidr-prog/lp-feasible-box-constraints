@@ -1,0 +1,27 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Structured families, 5 instances per row: median wall seconds of LP-Feasible with blocks ($K=2m$), of the fastest correct HiGHS setting per instance (dual or primal simplex, or interior point with crossover, each with and without presolve), and of the exact ratio rule for $m=1$. W/T/L: LP-Feasible faster than / within 10\% of / slower than that HiGHS time. Full results in Supplement Table~S15.}\label{tab:structuredmain}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Family & $m$ & $n$ & LP-Feasible & best HiGHS & ratio rule & W/T/L\\
+\midrule
+resource allocation & 1 & $10^4$ & 0.0125 & 0.0256 & 0.000311 & 5/0/0\\
+resource allocation & 1 & $10^5$ & 0.0685 & 0.493 & 0.00325 & 5/0/0\\
+resource allocation & 1 & $10^6$ & 0.725 & 5.51 & 0.0533 & 5/0/0\\
+resource allocation & 2 & $10^4$ & 0.0257 & 0.0255 & -- & 2/2/1\\
+resource allocation & 2 & $10^5$ & 0.108 & 0.309 & -- & 5/0/0\\
+resource allocation & 2 & $10^6$ & 1.42 & 5.08 & -- & 5/0/0\\
+resource allocation & 3 & $10^4$ & 0.0297 & 0.0302 & -- & 0/5/0\\
+resource allocation & 3 & $10^5$ & 0.184 & 0.531 & -- & 5/0/0\\
+resource allocation & 3 & $10^6$ & 2.01 & 7.07 & -- & 5/0/0\\
+few rows & 5 & $10^4$ & 0.0496 & 0.0135 & -- & 0/0/5\\
+few rows & 5 & $10^5$ & 0.31 & 0.143 & -- & 0/0/5\\
+few rows & 5 & $10^6$ & 4.24 & 1.54 & -- & 0/0/5\\
+few rows & 10 & $10^4$ & 0.086 & 0.0218 & -- & 0/0/5\\
+few rows & 10 & $10^5$ & 0.607 & 0.315 & -- & 0/0/5\\
+few rows & 10 & $10^6$ & 8.34 & 3.65 & -- & 0/0/5\\
+few rows & 20 & $10^4$ & 0.178 & 0.051 & -- & 0/0/5\\
+few rows & 20 & $10^5$ & 1.13 & 0.83 & -- & 0/0/5\\
+few rows & 20 & $10^6$ & 17.2 & 9 & -- & 0/0/5\\
+\bottomrule
+\end{tabular}
+\end{table}

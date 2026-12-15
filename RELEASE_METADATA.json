@@ -1,14 +1,15 @@
 {
-  "version": "2.0.0",
-  "previous_release": "v1.2.0",
-  "prepared_utc": "2026-12-11T14:34:24.949042+00:00",
+  "version": "2.1.0",
+  "previous_release": "v2.0.0",
+  "prepared_utc": "2026-12-15T02:51:27.052169+00:00",
   "scope": "Scientific data/code only; manuscripts, responses, reviewer reports and private drafts excluded.",
-  "new_folder": "r2_block_lpf/",
-  "new_files": 5008,
-  "previous_files_preserved": "all v1.2.0 files unchanged at their paths",
+  "updated_folder": "r2_block_lpf/",
+  "files_in_folder": 5025,
+  "previous_files_preserved": "all v1.2.0 files unchanged at their paths; v2.0.0 root files in release_history/v2.0.0/",
   "asset": {
     "name": "r2_instances_v2.0.0.zip",
+    "release": "v2.0.0",
     "sha256": "9ef94a12e47400ce618668651b43aa05d6a9e056cee960ae43f3763a8e729d49"
   },
-  "provisional": "structured-study BLF timings (to be replaced in v2.1.0)"
+  "final": "structured-study timings with the fixed Phase I; three load-affected runs repeated"
 }

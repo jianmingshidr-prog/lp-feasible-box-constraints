@@ -1,0 +1,27 @@
+\begin{table}[ht]\centering\tiny\setlength{\tabcolsep}{1.6pt}
+\caption{Structured families (5 seeds each): median wall seconds of correct runs (one thread). BLF: Block LP-Feasible ($K=2m$, Phase I by the method itself), stall rule and dual pricing; HiGHS 1.12 dual simplex and IPM (with crossover), with presolve on and off (np); solver time with the model already passed. Greedy: exact ratio rule for $m=1$. W/T/L: BLF (stall) faster than / within 10\% of / slower than the fastest correct HiGHS variant on the same instance (a run that was not correct counts as a loss); counts in parentheses are correct runs when fewer than 5.}\label{tab:structured}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Fam. & $m$ & $n$ & BLF & Dual & HiGHS ds & ds np & IPM & IPM np & Greedy & W/T/L\\
+\midrule
+res.\ alloc. & 1 & $10^4$ & 0.0125 & 0.0133 & 1.23 & 0.0664 & 1.18 & 0.0256 & 0.000311 & 5/0/0\\
+res.\ alloc. & 1 & $10^5$ & 0.0685 & 0.0661 & 263 & 8.06 & 273 & 0.493 & 0.00325 & 5/0/0\\
+res.\ alloc. & 1 & $10^6$ & 0.725 & 0.839 & -- & -- & -- & 5.51 & 0.0533 & 5/0/0\\
+res.\ alloc. & 2 & $10^4$ & 0.0257 & 0.0253 & 0.0934 & 0.0745 & 0.0466 & 0.0255 &  & 2/2/1\\
+res.\ alloc. & 2 & $10^5$ & 0.108 & 0.107 & 7.96 & 7.6 & 0.509 & 0.309 &  & 5/0/0\\
+res.\ alloc. & 2 & $10^6$ & 1.42 & 1.4 & -- & -- & 9.07 & 5.08 &  & 5/0/0\\
+res.\ alloc. & 3 & $10^4$ & 0.0297 & 0.0305 & 0.107 & 0.0847 & 0.0525 & 0.0302 &  & 0/5/0\\
+res.\ alloc. & 3 & $10^5$ & 0.184 & 0.17 & 11.4 & 11.5 & 0.85 & 0.531 &  & 5/0/0\\
+res.\ alloc. & 3 & $10^6$ & 2.01 & 2.28 & -- & -- & 9.96 & 7.07 &  & 5/0/0\\
+few rows & 5 & $10^4$ & 0.0496 & 0.0532 & 0.0505 & 0.0135 & 0.0884 & 0.0494 &  & 0/0/5\\
+few rows & 5 & $10^5$ & 0.31 & 0.323 & 0.657 & 0.143 & 1.18 & 0.745 &  & 0/0/5\\
+few rows & 5 & $10^6$ & 4.24 & 4.33 & 6.25 & 1.54 & 15.8 & 11.2 &  & 0/0/5\\
+few rows & 10 & $10^4$ & 0.086 & 0.0862 & 0.0839 & 0.0218 & 0.143 & 0.0782 &  & 0/0/5\\
+few rows & 10 & $10^5$ & 0.607 & 0.621 & 1.13 & 0.315 & 1.92 & 1.16 &  & 0/0/5\\
+few rows & 10 & $10^6$ & 8.34 & 8.28 & 11.1 & 3.65 & 20.4 & 12.8 &  & 0/0/5\\
+few rows & 20 & $10^4$ & 0.178 & 0.186 & 0.167 & 0.051 & 0.288 & 0.155 &  & 0/0/5\\
+few rows & 20 & $10^5$ & 1.13 & 1.17 & 2.26 & 0.83 & 4.09 & 2.42 &  & 0/0/5\\
+few rows & 20 & $10^6$ & 17.2 & 17.1 & 25.6 & 9 & 42.5 & 26 &  & 0/0/5\\
+\bottomrule
+\end{tabular}
+\end{table}

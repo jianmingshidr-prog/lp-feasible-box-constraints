@@ -1,0 +1,15 @@
+{"instance": "knapsack_m1_n10000_s20261210", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.0003427579067647457, "obj": 22400.57049789861, "eq_residual": 2.197619748702458e-15}
+{"instance": "knapsack_m1_n10000_s20261211", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.00031054718419909477, "obj": 22174.660428693103, "eq_residual": 2.6588988254191412e-15}
+{"instance": "knapsack_m1_n10000_s20261212", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.00029688095673918724, "obj": 22380.752662266896, "eq_residual": 4.3919984322249985e-16}
+{"instance": "knapsack_m1_n10000_s20261213", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.0003016572445631027, "obj": 22464.842774361314, "eq_residual": 1.0914573762604292e-15}
+{"instance": "knapsack_m1_n10000_s20261214", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.0003132671117782593, "obj": 22538.042306098403, "eq_residual": 2.181233200688462e-16}
+{"instance": "knapsack_m1_n100000_s20261210", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.004953830968588591, "obj": 223033.8219435867, "eq_residual": 2.8216606891211104e-15}
+{"instance": "knapsack_m1_n100000_s20261211", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.003274473361670971, "obj": 222719.19167160607, "eq_residual": 1.2344299163975308e-15}
+{"instance": "knapsack_m1_n100000_s20261212", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.0030119200237095356, "obj": 222864.90745681338, "eq_residual": 5.288532225344426e-15}
+{"instance": "knapsack_m1_n100000_s20261213", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.0028985817916691303, "obj": 222456.7879759899, "eq_residual": 9.35830873486325e-15}
+{"instance": "knapsack_m1_n100000_s20261214", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.003251735121011734, "obj": 223134.87913766407, "eq_residual": 2.2886861208639408e-15}
+{"instance": "knapsack_m1_n1000000_s20261210", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.05944095877930522, "obj": 2226705.847610899, "eq_residual": 1.553259772486971e-14}
+{"instance": "knapsack_m1_n1000000_s20261211", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.05645328015089035, "obj": 2229033.6292060916, "eq_residual": 1.3113852162576225e-14}
+{"instance": "knapsack_m1_n1000000_s20261212", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.05313143879175186, "obj": 2227401.5167697654, "eq_residual": 1.933565078033389e-14}
+{"instance": "knapsack_m1_n1000000_s20261213", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.05015631718561053, "obj": 2226703.206740961, "eq_residual": 3.5275788083120327e-15}
+{"instance": "knapsack_m1_n1000000_s20261214", "method": "greedy", "wall_s_first": null, "wall_s_min3": 0.05330468015745282, "obj": 2226748.920508581, "eq_residual": 1.0585417244018015e-14}

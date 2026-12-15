@@ -8,6 +8,6 @@ authors:
   - family-names: Shi
     given-names: Jianming
 abstract: "Code and data for the second revision of 'An LP-Feasible Method with Finite Termination for Linear Programming with Box Constraints': Block LP-Feasible implementation, protocols, per-run records, solution vectors, structured-problem study and table scripts. Cumulative; v1.x content is preserved."
-version: "2.0.0"
-date-released: "2026-12-11"
-url: "https://github.com/jianmingshidr-prog/lp-feasible-box-constraints/releases/tag/v2.0.0"
+version: "2.1.0"
+date-released: "2026-12-15"
+url: "https://github.com/jianmingshidr-prog/lp-feasible-box-constraints/releases/tag/v2.1.0"

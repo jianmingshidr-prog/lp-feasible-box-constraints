@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "previous_release": "v1.2.0",
+  "prepared_utc": "2026-12-11T14:34:24.949042+00:00",
+  "scope": "Scientific data/code only; manuscripts, responses, reviewer reports and private drafts excluded.",
+  "new_folder": "r2_block_lpf/",
+  "new_files": 5008,
+  "previous_files_preserved": "all v1.2.0 files unchanged at their paths",
+  "asset": {
+    "name": "r2_instances_v2.0.0.zip",
+    "sha256": "9ef94a12e47400ce618668651b43aa05d6a9e056cee960ae43f3763a8e729d49"
+  },
+  "provisional": "structured-study BLF timings (to be replaced in v2.1.0)"
+}
