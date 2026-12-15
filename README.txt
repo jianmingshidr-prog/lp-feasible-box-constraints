@@ -21,7 +21,8 @@ to its data files, code, instance generators and seeds.
   experiments/, research_v3/  the studies of Online Resource 1, S6.1-S6.7
 
 The release asset lpf-box-data-v2.1.2.zip contains the whole tree together
-with the 250-LP instance files (r2_block_lpf/instances/). No numerical result
+with the 250-LP instance files in r2_block_lpf/exp/instances/ and
+r2_block_lpf/exp_supp/instances/, where the scripts read them. No numerical result
 differs from v2.1.1. The test family called "Positive" in the paper is stored
 under the name r1draft (r2_block_lpf/exp_supp/, exp_supp_v2/).
 

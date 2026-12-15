@@ -126,7 +126,7 @@ for i in json.load(open(ROOT / 'experiments' / 'instance_manifest.json')):
 for d, gen in [('exp', 'r2_block_lpf/exp/generate.py'), ('exp_supp', 'r2_block_lpf/exp_supp/generate.py')]:
     for i in json.load(open(ROOT / 'r2_block_lpf' / d / 'instance_manifest.json')):
         irows.append(dict(study='250lp', instance_id=i['id'], family=i['family'], family_label=FAMILY_LABEL[i['family']], n=i['n'], m=i['m'],
-                          seed=i['seed'], file=f"r2_block_lpf/instances/{d}/{i['file']}", sha256=i['sha256'], generator=gen))
+                          seed=i['seed'], file=f"r2_block_lpf/{d}/instances/{i['file']}", sha256=i['sha256'], generator=gen))
 for i, b in sorted(inst.items()):
     irows.append(dict(study='structured', instance_id=i, family=b['family'], family_label=FAMILY_LABEL[b['family']], n=b['n'], m=b['m'],
                       seed=b['seed'], file='(regenerated from the seed)', sha256=b.get('data_sha256', ''),

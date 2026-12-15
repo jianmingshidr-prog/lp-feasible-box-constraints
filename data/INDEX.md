@@ -1,6 +1,6 @@
 # Index: where each table and figure comes from
 
-This release (v2.1.2) is the single data set for the article *An LP-Feasible Method with Finite Termination for Linear Programming with Box Constraints* (Y. Matsuno and J. Shi) and its Online Resource 1. It holds the code, instance generators with seeds, instances, per-run records and solution vectors of every numerical study. The archive `lpf-box-data-v2.1.2.zip` attached to the release contains this whole tree, plus the 250-LP instance files (`r2_block_lpf/instances/`).
+This release (v2.1.2) is the single data set for the article *An LP-Feasible Method with Finite Termination for Linear Programming with Box Constraints* (Y. Matsuno and J. Shi) and its Online Resource 1. It holds the code, instance generators with seeds, instances, per-run records and solution vectors of every numerical study. The archive `lpf-box-data-v2.1.2.zip` attached to the release contains this whole tree, plus the 250-LP instance files (`r2_block_lpf/exp/instances/`, `r2_block_lpf/exp_supp/instances/`), placed where the scripts read them.
 
 ## Start here: the integrated run tables (`data/`)
 
@@ -57,7 +57,7 @@ Numbers are copied from the original records without change. `python data/build_
 ## Instances, generators and seeds
 
 * 60 LPs: `experiments/instances/*.npz` (in the repository), listed with seeds in `experiments/instance_manifest.json`; generator `experiments/benchmark.py` (`generate(family, m, n, seed)`).
-* 250 LPs: files in `r2_block_lpf/instances/exp/` and `r2_block_lpf/instances/exp_supp/` of the archive (checksums `r2_block_lpf/instances/SHA256_exp.txt` and `SHA256_exp_supp.txt`); seeds in `r2_block_lpf/exp*/instance_manifest.json`; generators `r2_block_lpf/exp/generate.py` and `r2_block_lpf/exp_supp/generate.py`.
+* 250 LPs: files in `r2_block_lpf/exp/instances/` and `r2_block_lpf/exp_supp/instances/` of the archive (checksums `SHA256_instances.txt` in the same two folders); seeds in `r2_block_lpf/exp*/instance_manifest.json`; generators `r2_block_lpf/exp/generate.py` and `r2_block_lpf/exp_supp/generate.py`.
 * Structured LPs (n up to 10^6): regenerated from the seed by `r2_block_lpf/structured/run_struct_gen.py`; `instances.csv` gives the SHA-256 of the generated data.
 * Instances of the studies in `studies/` are inside their archives together with their records.
 
