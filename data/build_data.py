@@ -3,9 +3,9 @@
 
 Run from the repository root:  python data/build_data.py
 Reads only (never changes) the original records:
-  studies/matched/all_run_summary.csv               60-LP study (Table 1)
-  r2_block_lpf/exp*/runs/*.json                      250-LP study (Table 2, Fig. 2, Tables S8-S10)
-  r2_block_lpf/structured/*.jsonl                    structured study (Fig. 3, Tables S9, S11)
+  studies/matched/all_run_summary.csv               Section 4.1 (Table 1)
+  r2_block_lpf/exp*/runs/*.json                      Section 4.2 (Table 2, Fig. 2, Tables S8-S10)
+  r2_block_lpf/structured/*.jsonl                    Section 4.3 (Fig. 3, Tables S9, S11)
 Writes data/runs_60lp.csv, data/runs_250lp.csv, data/runs_structured.csv and data/instances.csv.
 Numbers are copied unchanged (full float precision); nothing is recomputed.
 """
@@ -46,7 +46,7 @@ def write(name, rows):
     print(name, len(rows))
 
 
-# ---------------------------------------------------------------- 60-LP study
+# ---------------------------------------------------------------- Section 4.1
 rows = []
 src = 'studies/matched/all_run_summary.csv'
 for r in csv.DictReader(open(ROOT / src)):
@@ -60,7 +60,7 @@ for r in csv.DictReader(open(ROOT / src)):
                      source_record=f"{src}#{r['run_id']}"))
 write('runs_60lp.csv', sorted(rows, key=lambda r: (r['instance_id'], r['method'])))
 
-# ---------------------------------------------------------------- 250-LP study
+# ---------------------------------------------------------------- Section 4.2
 rows = []
 for d in ['exp', 'exp_v2', 'exp_supp', 'exp_supp_v2']:
     for p in sorted(glob.glob(str(ROOT / 'r2_block_lpf' / d / 'runs' / '*.json'))):
@@ -75,7 +75,7 @@ for d in ['exp', 'exp_v2', 'exp_supp', 'exp_supp_v2']:
                          pool_size=r.get('pool_size', ''), source_record=os.path.relpath(p, ROOT)))
 write('runs_250lp.csv', sorted(rows, key=lambda r: (r['instance_id'], r['method'])))
 
-# ---------------------------------------------------------------- structured study
+# ---------------------------------------------------------------- Section 4.3
 # Same record selection as r2_block_lpf/tables_final/make_struct_table.py (the script behind Fig. 3 and Table S11).
 S = ROOT / 'r2_block_lpf' / 'structured'
 def load(f):

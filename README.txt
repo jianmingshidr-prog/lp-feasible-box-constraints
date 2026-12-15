@@ -1,33 +1,33 @@
-NUMERICAL DATA AND CODE -- RELEASE v2.1.2
+NUMERICAL DATA AND CODE -- RELEASE v2.1.3
 
 Numerical data and code for
 "An LP-Feasible Method with Finite Termination for Linear Programming
 with Box Constraints"
 Yuki Matsuno and Jianming Shi
 
-Release v2.1.2 is the single integrated data set for the paper and its
+Release v2.1.3 is the single integrated data set for the paper and its
 Online Resource 1. START WITH data/INDEX.md: it maps every table and figure
 to its data files, code, instance generators and seeds.
 
-  data/       integrated run tables of all three numerical studies in one
+  data/       integrated run tables of the experiments of Sections 4.1-4.3 in one
               common CSV schema (runs_60lp.csv, runs_250lp.csv,
               runs_structured.csv), the instance list (instances.csv), the
               scripts that build them from the original records
               (build_data.py) and that recompute the published numbers
               (verify_data.py), and SHA256SUMS
-  studies/    the 60-LP dual-reuse study (Table 1) with all run records, and
-              the studies of Online Resource 1, Sections S6.8-S6.11 and S8
-  r2_block_lpf/  the 250-LP and structured studies (Table 2, Figs. 2-3)
-  experiments/, research_v3/  the studies of Online Resource 1, S6.1-S6.7
+  studies/    the experiment of Section 4.1 (Table 1) with all run records, and
+              the experiments of Online Resource 1, Sections S6.8-S6.11 and S8
+  r2_block_lpf/  the experiments of Sections 4.2-4.3 (Table 2, Figs. 2-3)
+  experiments/, research_v3/  the experiments of Online Resource 1, S6.1-S6.7
 
-The release asset lpf-box-data-v2.1.2.zip contains the whole tree together
+The release asset lpf-box-data-v2.1.3.zip contains the whole tree together
 with the 250-LP instance files in r2_block_lpf/exp/instances/ and
 r2_block_lpf/exp_supp/instances/, where the scripts read them. No numerical result
-differs from v2.1.1. The test family called "Positive" in the paper is stored
+differs from v2.1.1; v2.1.3 changes only the wording of the documentation. The test family called "Positive" in the paper is stored
 under the name r1draft (r2_block_lpf/exp_supp/, exp_supp_v2/).
 
 Release v2.1.0 updated the folder r2_block_lpf/ (5025 files) with the
-final results of the structured-problem study: Block LP-Feasible runs with the
+final results of the structured-problem experiment (Section 4.3): Block LP-Feasible runs with the
 fixed Phase I (structured/studyB_blf_v3fix.jsonl), the run-start log
 (structured/progress.log), the three runs that overlapped a load spike and were
 repeated on an idle machine (structured/flagged_records.json, m2_rerun.jsonl;
@@ -35,7 +35,7 @@ the replaced records are kept in studyB_m2.jsonl.orig), and the exact script
 that generates Table S11 of Online Resource 1 and the data of Fig. 3 of the paper
 (r2_block_lpf/tables_final/). Start with r2_block_lpf/README.md.
 
-The instances of the 250-LP study are unchanged; they are also in the asset
+The instances of the 250-LP experiment (Section 4.2) are unchanged; they are also in the asset
 r2_instances_v2.0.0.zip of release v2.0.0 (unzip inside r2_block_lpf/).
 The structured instances are regenerated from their seeds.
 

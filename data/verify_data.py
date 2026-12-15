@@ -34,7 +34,7 @@ for c, w in want.items():
 pa = [(float(v[ref]['cpu_s']), float(v['persistent_affine']['cpu_s'])) for v in g.values() if ok(v.get(ref)) and ok(v.get('persistent_affine'))]
 check('Sec. 4.1: median CPU saving of dual reuse (%)', f"{100 * (1 - st.median(a / b for a, b in pa)):.1f}", '31.8')
 
-# ---- Table 2 (250-LP study, four main families): solved/attempted and median wall time of solved runs
+# ---- Table 2 (Section 4.2, four main families): solved/attempted and median wall time of solved runs
 R = rows('runs_250lp.csv')
 main = [r for r in R if r['family'] != 'r1draft']; pos = [r for r in R if r['family'] == 'r1draft']
 T2 = {(100, 10): ['20/20 0.018', '20/20 0.016', '20/20 0.030', '20/20 0.083', '16/20 0.040', '20/20 0.006'],
@@ -88,7 +88,7 @@ within = lambda p, tau: sum(ok(v.get(p)) and float(v[p]['wall_s']) <= tau * best
 check('Fig. 2: BLF within 1.5x of fastest', within('blf2', 1.5), 197)
 check('Fig. 2: LP-Newton within 10x of fastest', within('lp_newton', 10), 52)
 
-# ---- Fig. 3 / Table S11 (structured study): W/T/L and median speed-up vs the fastest correct HiGHS setting
+# ---- Fig. 3 / Table S11 (Section 4.3): W/T/L and median speed-up vs the fastest correct HiGHS setting
 S = rows('runs_structured.csv')
 H = ['highs_dual', 'highs_dual_np', 'highs_ipm', 'highs_ipm_np', 'highs_primal']
 cfg = defaultdict(list)

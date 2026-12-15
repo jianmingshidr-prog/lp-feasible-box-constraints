@@ -8,6 +8,6 @@ authors:
   - family-names: Shi
     given-names: Jianming
 abstract: "Single integrated data set for 'An LP-Feasible Method with Finite Termination for Linear Programming with Box Constraints' and its Online Resource 1: code, instance generators and seeds, instances, per-run records in one common CSV schema, solution vectors, and scripts that reproduce every table and figure. See data/INDEX.md."
-version: "2.1.2"
+version: "2.1.3"
 date-released: "2026-12-15"
-url: "https://github.com/jianmingshidr-prog/lp-feasible-box-constraints/releases/tag/v2.1.2"
+url: "https://github.com/jianmingshidr-prog/lp-feasible-box-constraints/releases/tag/v2.1.3"

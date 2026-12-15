@@ -1,0 +1,16 @@
+{
+  "version": "2.1.2",
+  "previous_release": "v2.1.1",
+  "prepared_utc": "2026-12-15T10:10:27.512377+00:00",
+  "scope": "Single integrated data set for the paper and Online Resource 1: code, instance generators and seeds, instances, per-run records and solution vectors of all numerical studies; manuscripts and correspondence excluded.",
+  "previous_files_preserved": "all earlier files unchanged; v2.1.1 root files in release_history/v2.1.1/",
+  "asset": {
+    "name": "lpf-box-data-v2.1.2.zip",
+    "content": "the whole repository tree plus the 250-LP instance files in r2_block_lpf/exp/instances/ and r2_block_lpf/exp_supp/instances/ (unchanged from r2_instances_v2.0.0.zip)"
+  },
+  "change": "Adds the integrated data set (data/, studies/); neutral documentation wording; family 'Positive' stored as r1draft. No numerical result differs from v2.1.1.",
+  "added": {
+    "data/": "integrated run tables (common CSV schema), instance list, build_data.py, verify_data.py, INDEX.md, SHA256SUMS",
+    "studies/": "60-LP dual-reuse study (Table 1) and the studies of Online Resource 1, Sections S6.8-S6.11 and S8, with original bytes"
+  }
+}

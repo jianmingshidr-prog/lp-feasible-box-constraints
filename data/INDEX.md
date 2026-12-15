@@ -1,21 +1,21 @@
 # Index: where each table and figure comes from
 
-This release (v2.1.2) is the single data set for the article *An LP-Feasible Method with Finite Termination for Linear Programming with Box Constraints* (Y. Matsuno and J. Shi) and its Online Resource 1. It holds the code, instance generators with seeds, instances, per-run records and solution vectors of every numerical study. The archive `lpf-box-data-v2.1.2.zip` attached to the release contains this whole tree, plus the 250-LP instance files (`r2_block_lpf/exp/instances/`, `r2_block_lpf/exp_supp/instances/`), placed where the scripts read them.
+This release (v2.1.3) is the single data set for the article *An LP-Feasible Method with Finite Termination for Linear Programming with Box Constraints* (Y. Matsuno and J. Shi) and its Online Resource 1. It holds the code, instance generators with seeds, instances, per-run records and solution vectors of every numerical experiment (Section 4 and Online Resource 1). The archive `lpf-box-data-v2.1.3.zip` attached to the release contains this whole tree, plus the 250-LP instance files (`r2_block_lpf/exp/instances/`, `r2_block_lpf/exp_supp/instances/`), placed where the scripts read them.
 
 ## Start here: the integrated run tables (`data/`)
 
 | File | Rows | Content |
 |---|---:|---|
-| `runs_60lp.csv` | 300 | 60 LPs × 5 methods (Table 1, Section 4.1) |
-| `runs_250lp.csv` | 2500 | 250 LPs × 10 methods and block sizes (Table 2, Fig. 2, Section 4.2; Tables S8–S10) |
-| `runs_structured.csv` | 585 | 135 structured LPs, BLF and five HiGHS settings, plus the exact ratio rule for m = 1 (Fig. 3, Section 4.3; Table S11) |
-| `instances.csv` | 400 | every instance: study, family, n, m, seed, file, SHA-256 and generator script |
+| `runs_60lp.csv` | 300 | Section 4.1: 60 LPs × 5 methods (Table 1) |
+| `runs_250lp.csv` | 2500 | Section 4.2: 250 LPs × 10 methods and block sizes (Table 2, Fig. 2; Tables S8–S10) |
+| `runs_structured.csv` | 585 | Section 4.3: 135 structured LPs, BLF and five HiGHS settings, plus the exact ratio rule for m = 1 (Fig. 3; Table S11) |
+| `instances.csv` | 400 | every instance: experiment, family, n, m, seed, file, SHA-256 and generator script |
 
 All run tables share one schema:
 
 | Column | Meaning |
 |---|---|
-| `study` | `60lp`, `250lp` or `structured` |
+| `study` | experiment of Section 4: `60lp` (Section 4.1), `250lp` (Section 4.2) or `structured` (Section 4.3) |
 | `instance_id`, `family`, `family_label`, `n`, `m`, `seed` | instance; `family_label` is the name used in the paper (the family stored as `r1draft` is called *Positive*) |
 | `method`, `method_label`, `K` | solver as stored in the original records and as named in the paper; `K` = number of blocks |
 | `status` | status in the original record (`completed`, `time_limit`, `numerical_failure`, `accuracy_failure`, `skipped_after_timeouts`, `skipped_larger_size`, …) |
@@ -59,7 +59,7 @@ Numbers are copied from the original records without change. `python data/build_
 * 60 LPs: `experiments/instances/*.npz` (in the repository), listed with seeds in `experiments/instance_manifest.json`; generator `experiments/benchmark.py` (`generate(family, m, n, seed)`).
 * 250 LPs: files in `r2_block_lpf/exp/instances/` and `r2_block_lpf/exp_supp/instances/` of the archive (checksums `SHA256_instances.txt` in the same two folders); seeds in `r2_block_lpf/exp*/instance_manifest.json`; generators `r2_block_lpf/exp/generate.py` and `r2_block_lpf/exp_supp/generate.py`.
 * Structured LPs (n up to 10^6): regenerated from the seed by `r2_block_lpf/structured/run_struct_gen.py`; `instances.csv` gives the SHA-256 of the generated data.
-* Instances of the studies in `studies/` are inside their archives together with their records.
+* Instances of the experiments in `studies/` are inside their archives together with their records.
 
 ## Checksums
 
