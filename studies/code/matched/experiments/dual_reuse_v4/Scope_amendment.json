@@ -1,0 +1,18 @@
+{
+  "amended_utc": "2026-11-30T11:30:03.847761+00:00",
+  "reason": "The authors reduced the number of runs to retain the complete primary comparison and omit optional repeats and longer-budget attempts.",
+  "original_protocol_sha256": "424538fdf1c39b202151487f80abe626868dba1b2d49c929e119478149af1d69",
+  "original_planned_attempts": 405,
+  "retained_stage": "primary",
+  "retained_attempts": 300,
+  "omitted_stages": {
+    "repeat": 90,
+    "sensitivity": 15
+  },
+  "solver_sources_or_settings_changed": false,
+  "recorded_attempts_before_switch": 278,
+  "interrupted_unsaved_attempt": "primary_t1__fhyz2009_m100_n500_s20261129__lp_newton",
+  "resume_policy": "Resume missing primary attempts only; preserve every completed observation. An interrupted unsaved attempt is disclosed here and its start remains in attempts.jsonl.",
+  "original_amendment_sha256": "11b98ee3d8180a95ee1ef96f5983710a44d2dd6931a1a042d2c0bdee542ee04b",
+  "editorial_note": "The reason is paraphrased for readers. All scheduling and restart fields are unchanged."
+}

@@ -1,0 +1,32 @@
+{
+  "source_sha256": "b1c87056d70a286aef2303d01f0c15b6453fdc8b2c3c09baef9fd471f0746b0c",
+  "release_sha256": "6e1d01a33d3ae94cccfafabdb80fb91a71d489976ea934c149fbdc20f3072763",
+  "transformations": [
+    "Omit the submission identifier from the archive README.",
+    "Abbreviate interpreter paths in the three session metadata records.",
+    "Rebuild the internal FILE_MANIFEST.sha256, then compress all members."
+  ],
+  "edited_members_excluding_manifest": [
+    {
+      "member": "README.txt",
+      "source_sha256": "5116ad7ab89fa59d469e91552c81b116a9501fffbe95b888ed509cd801436821",
+      "release_sha256": "ceaee6990f502b2ce81e15adc9b56bc744bbd5f01b189ea431c9616d3e94aab7"
+    },
+    {
+      "member": "experiments/dual_reuse_v4/sessions/20261130T103939313173Z.json",
+      "source_sha256": "f26874094012181a6e2778286070cae3c3b1306631c4791b5a0ea07b16fee806",
+      "release_sha256": "902cd65bb4bdafd566991c78dd994c8d5dfdaaa06bf738d767d89f4b5bdcaf9a"
+    },
+    {
+      "member": "experiments/dual_reuse_v4/sessions/20261130T104122362666Z.json",
+      "source_sha256": "6fa0f59af9b4ed38e951d2dd5dea7d52249dbcc5e9c9c4258a34fc96fe53ec4b",
+      "release_sha256": "97ca2955667f165f45e14de07bab66936871777793c1b8c8084573f97b36cc8c"
+    },
+    {
+      "member": "experiments/dual_reuse_v4/sessions/20261130T113005082486Z.json",
+      "source_sha256": "963646d0490c35cacd900e43b7d47d661ec6583d25642ece856b4c4191686629",
+      "release_sha256": "e9e72b62b1fa8b6c496c9222d90f9c2922a8325096b27ada35063c004884d673"
+    }
+  ],
+  "checks": "All 300 run records, 60 input arrays, solver and verification code, protocols and tabular results are byte-identical to the checked source archive."
+}

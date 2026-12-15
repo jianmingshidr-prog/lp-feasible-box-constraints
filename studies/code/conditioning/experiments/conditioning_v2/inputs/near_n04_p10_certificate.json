@@ -1,0 +1,77 @@
+{
+  "type": "exact_rational_primal_and_box_dual_certificate_for_actual_binary64_input",
+  "optimal_x_rational": [
+    "3/4",
+    "3/4",
+    "0",
+    "0"
+  ],
+  "optimal_x": [
+    0.75,
+    0.75,
+    0.0,
+    0.0
+  ],
+  "interior_witness_rational": [
+    "5/8",
+    "5/8",
+    "1/8",
+    "1/8"
+  ],
+  "dual_pi_rational": [
+    "-1023",
+    "1024"
+  ],
+  "dual_box_residual_rational": [
+    "0",
+    "0",
+    "-1",
+    "-5/2"
+  ],
+  "optimal_value_rational": "9/4",
+  "optimal_value": 2.25,
+  "canonical_A_rational": [
+    [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "1",
+      "-1",
+      "2"
+    ]
+  ],
+  "canonical_b_rational": [
+    "3/2",
+    "3/4"
+  ],
+  "forward_row_transform_rational": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "1",
+      "1/1024"
+    ]
+  ],
+  "canonical_row_recovery_rational": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "-1024",
+      "1024"
+    ]
+  ],
+  "exact_rank": 2,
+  "strictly_interior_witness_verified": true,
+  "actual_binary64_equals_intended_dyadic_input": true,
+  "primal_feasibility_exact": true,
+  "dual_upper_bound_equals_primal_objective_exact": true,
+  "proof": "Every x in [0,1]^n satisfying A x=b has c^T x <= pi^T b + sum_j max(0,c_j-(A^T pi)_j). Exact rational arithmetic verifies equality at x*. The strict interior witness and both row-transform identities are also verified against the stored binary64 input. No LP solver supplies this certificate."
+}

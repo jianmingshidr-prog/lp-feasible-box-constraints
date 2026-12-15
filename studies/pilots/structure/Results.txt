@@ -1,0 +1,127 @@
+LP-Feasible  |  Exploratory structure and feasibility study
+14 December 2026  |  12 new LPs, 60 measured attempts
+
+The two favorable comparisons occurred under different conditions. With
+standard initialization, LP-Feasible finished ahead of LP-Newton on all three
+shuffled quota LPs. With the same supplied midpoint, LP-Feasible finished
+ahead of the dual-guided method on all three balanced quota LPs. Direct
+HiGHS returned first on every LP. All 60 attempts returned normally and
+passed the independent final checks.
+
+1. Final CPU time
+
+The entries are medians in milliseconds across three instances per row.
+Each comparison uses one timed observation per input and method. The last
+two rows supply the midpoint to both persistent methods on the same LPs.
+
+Family and initialization       LP-Feasible    Dual-guided    LP-Newton    HiGHS
+Wide dense, standard                  60.41          36.02        26.94     7.28
+Medium dense, standard             6,807.29       4,802.99     2,400.49    24.72
+Balanced quotas, standard            867.51         342.32       163.32     9.10
+Shuffled quotas, standard            448.83         187.84       549.00     9.03
+Balanced quotas, midpoint            123.88         243.51            -        -
+Shuffled quotas, midpoint            382.94         202.92            -        -
+
+Paired comparisons divide the two times on each input before taking the
+median. This differs from dividing the two column medians above.
+
+* Shuffled quotas, standard initialization. LP-Feasible used 40.8% less
+  CPU time than LP-Newton by the paired median. It lost all three comparisons
+  with the dual-guided method. The individual LP-Feasible / LP-Newton times
+  in milliseconds were 448.83 / 481.54, 460.56 / 812.94 and 325.16 / 549.00.
+  The smallest difference was about 7%. Repeated timings are needed to
+  assess whether it persists.
+* Balanced quotas, midpoint. LP-Feasible used 51.6% less CPU time than the
+  dual-guided method by the paired median. It lost all three comparisons
+  when both used Phase I, and also lost all three with the midpoint after
+  shuffling. The choice of start and the assignment of profits both matter.
+* Dense inputs. With standard initialization LP-Feasible lost all six final
+  comparisons with LP-Newton and all six with the dual-guided baseline.
+
+On the shuffled cases LP-Newton took 652 to 731 major Wolfe cycles, compared
+with 215 to 260 on the paired balanced cases. Projection work accounts for
+over 99% of its measured wall time on these six LPs. The comparison also
+changes which quota solutions are optimal. These observations alone cannot
+isolate a causal effect of the Wolfe iteration count.
+
+2. First feasible approximate solutions
+
+For the two positive comparisons, each cell is the median CPU time in ms.
+Each target uses the first observed point that passes the feasibility tests
+and has absolute objective error divided by the absolute optimum at most the
+stated percentage. The last column includes the solver's stopping work.
+
+Problem and method                       1%       0.1%      0.01%     Final
+Shuffled, standard LP-Feasible         85.88     129.79     203.83    448.83
+Shuffled, standard LP-Newton          548.93     548.93     548.93    549.00
+Balanced, midpoint LP-Feasible          2.205      2.205      2.205    123.88
+Balanced, midpoint dual-guided         51.92     145.62     145.62    243.51
+
+LP-Feasible reached each of these targets first in all three pairs in each
+comparison. Times are retrospective. The solver did not have access to a
+known optimum for making decisions. In the direct HiGHS interface only the
+final solution was observable, so we compare it only at final return.
+
+3. Why the balanced case works
+
+There are 12 disjoint groups of 80 variables in [0,1]. Each group must sum
+to 40. The supplied midpoint is the average of the zero and all-ones box
+vertices. Its two-column restricted master has both weights equal to 1/2.
+Write pi for the equality multiplier and alpha for the convexity multiplier.
+The active equation for zero gives alpha = 0. The all-ones equation gives
+
+                80 sum_i pi_i = sum_j c_j.
+
+The minimum-norm solution therefore sets every pi_i equal to the overall
+mean profit. The affine rule selects the variables above that mean. In
+each balanced group, 40 profits are in [0.25, 0.75] and 40 in [1.25, 1.75].
+The overall mean lies strictly between the two bands for these inputs.
+This first candidate fills every quota and selects the 40 best items in
+each group. With the midpoint the master dual reuse counter was zero in
+all three balanced runs. The explicit affine step produced this result.
+
+More generally, let v maximize (c - A^T pi)^T x over the box. For every
+feasible x,
+
+         c^T x <= pi^T b + (c - A^T pi)^T v.
+
+If A v = b, the right side is c^T v. Thus v is already optimal. This
+argument applies to any multiplier and its box maximizer. Here the affine
+rule identifies a suitable multiplier immediately. The balanced example
+also admits a direct sorting solution, so the mechanism alone does not
+establish a general computational advantage.
+
+The post-run exact check evaluated the binary64 profits as rational numbers.
+All three first candidates matched the second accepted master point exactly
+and attained the box dual bound. They appeared at 2.145, 2.205 and 2.330 ms.
+The present code performed 210, 220 and 216 additional master solves,
+respectively, before returning. An early optimality test is therefore worth
+testing prospectively. Its checking cost is absent from these milestone times.
+On all three shuffled controls the analogous first candidate violated at
+least one quota. The maximum absolute quota errors were 4, 12 and 7.
+
+4. Scope and verification
+
+We used three seeds per family. The shuffled and balanced LPs are matched
+pairs with identical constraints and the same multiset of profits. Each
+shuffled case permutes the profits across all variables. The two dense groups
+use the FHYZ generator with 5 x 500 and 50 x 350 matrices and fresh seeds.
+This is an exploratory comparison on a single Mac with no timing repeats.
+The supplied-start trials differ in initialization from LP-Newton and direct
+HiGHS. They are paired against the dual-guided method with the same start.
+
+The plan and source hashes were saved before measurement. Standard methods
+ran serially in rotating order, using one solver and BLAS thread and a 60 s
+wall limit. Timings include initialization, setup and recording points.
+Feasibility requires both maximum bound violation and the infinity-norm
+equality residual scaled by 1 + ||b||_inf to be at most 1e-7. Final success
+also requires normal return and absolute objective error divided by
+1 + |optimum| at most 1e-7. All 17,624 observed vectors were rechecked.
+The dense reference used an untimed interior-point solve with primal and
+box-dual checks. Group references used order statistics. The exact check in
+Section 3 is an additional analysis of saved data after timing.
+
+The next scientific test would compare a checked early exit against the
+current algorithm on fresh balanced, shuffled and partly imbalanced groups,
+including repeated timings and the same early-exit opportunity for the
+dual-guided baseline. All results here concern the implementation as tested.

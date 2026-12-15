@@ -1,0 +1,19 @@
+{
+  "verified": true,
+  "observation_count": 72,
+  "inputs": 8,
+  "exact_sorted_vertex_count": 72,
+  "exact_formula_dual_proofs": 21,
+  "checked_order_positions": true,
+  "groups_wins_cpu": 8,
+  "matrix_wins_cpu": 4,
+  "groups_wins_wall": 8,
+  "matrix_wins_wall": 4,
+  "sha256": {
+    "observations.json": "ee752c256e144f931d39aa418a290c4e5782cc382fc563e2fb541769a09b6083",
+    "protocol.json": "266a9bc07b2af2ab7ad2e12bd7d621d2982310711f7e7e48a88bbe73c3274b37",
+    "trials.csv": "75a1576141adb5bf68dd3a08a42c7e21a7091fd43a1876a4bf4feb30cbdb362a",
+    "per_input.csv": "3dc500aab57116e09cfa941cba1f92c764c7f63ef27ec219fcd91e0ab99fcfd3",
+    "verify.py": "92d662ef935bc74bdf3732fc0fad841f77b69499aa9a73aeabf3c6b4374e2604"
+  }
+}

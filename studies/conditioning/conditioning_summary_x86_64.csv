@@ -1,0 +1,11 @@
+method,group,n,normal,ordinary,independent,failed_check,false_success,stops,limits,attempts,hits,fallbacks,numerical_rejections,dual_reuse_fallback_reasons,guard_activations,max_normal_global,max_normal_row,max_normal_canonical,max_normal_bound,max_normal_objective
+reuse,canonical,3,3,3,3,0,0,0,0,143,137,6,0,{'ineligible_basis': 6},{},2.220446049250313e-16,1.1686558153949016e-16,3.1720657846433045e-16,0.0,7.870745361895922e-17
+reuse,near,27,26,11,11,15,0,1,0,721,278,443,139,"{'ineligible_basis': 304, 'invalid_reused_orientation': 136, 'master_dual_consistency': 3}",{'invalid_affine_orientation': 148},9.313232404890845e-11,4.233287457951333e-11,0.14285714285714285,0.0,0.10738606600314306
+reuse,scale,12,6,6,6,0,0,6,0,290,190,100,90,"{'ineligible_basis': 10, 'near_zero_reused_direction': 70, 'invalid_reused_orientation': 20}",{'compressed_point_not_preserved': 92},2.2204446375296318e-15,6.055761952500853e-16,1.3322676295501878e-15,0.0,3.7616147319410753e-16
+reuse,redundant,3,3,3,3,0,0,0,0,135,0,135,0,{'ineligible_basis': 135},{},2.7755575615628914e-16,1.0092936587501423e-16,2.220446049250313e-16,0.0,3.8616453030440226e-17
+reuse,all,45,38,23,23,15,0,7,0,1289,605,684,229,"{'ineligible_basis': 455, 'near_zero_reused_direction': 70, 'invalid_reused_orientation': 156, 'master_dual_consistency': 3}","{'compressed_point_not_preserved': 92, 'invalid_affine_orientation': 148}",9.313232404890845e-11,4.233287457951333e-11,0.14285714285714285,0.0,0.10738606600314306
+affine,canonical,3,3,3,3,0,0,0,0,,,,,{},{},2.220446049250313e-16,1.1686558153949016e-16,3.1720657846433045e-16,0.0,7.870745361895922e-17
+affine,near,27,26,11,11,15,0,1,0,,,,,{},{'invalid_affine_orientation': 154},9.313232404890845e-11,4.233287457951333e-11,0.14285714285714285,0.0,0.10738606600314306
+affine,scale,12,6,6,6,0,0,6,0,,,,,{},{'compressed_point_not_preserved': 149},2.2204446375296318e-15,6.055761952500853e-16,1.3322676295501878e-15,0.0,3.7616147319410753e-16
+affine,redundant,3,3,3,3,0,0,0,0,,,,,{},{},2.7755575615628914e-16,1.0092936587501423e-16,2.220446049250313e-16,0.0,3.8616453030440226e-17
+affine,all,45,38,23,23,15,0,7,0,,,,,{},"{'compressed_point_not_preserved': 149, 'invalid_affine_orientation': 154}",9.313232404890845e-11,4.233287457951333e-11,0.14285714285714285,0.0,0.10738606600314306

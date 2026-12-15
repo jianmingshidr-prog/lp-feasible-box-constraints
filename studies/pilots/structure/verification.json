@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "run_count": 60,
+  "lp_count": 12,
+  "checked_points": 17624,
+  "statuses": {
+    "completed": 60
+  },
+  "protocol_sha256": "f9407a1a26bb2a2743019523a01deae9be49028841a408d5c0d19eabf7f9531c",
+  "outputs": {
+    "per_run.csv": "2049f10d70c6fd3a1028948147e83c2cc428b645d64f28cb21157ecd57586deb",
+    "milestones.csv": "64d6603c4760722b9ca95f8e84347661d8872b8298c28a4939be0c81f67b5c9e",
+    "paired.csv": "0578c5c345e20622f0b084dbe6889a3de2bf5b7e536f8417998de35dc752ed7f",
+    "quota_check.csv": "957dce6eea43d2573d19de1fc358efa6bf31295c43d8d704f5bc09e1ea342a2c"
+  }
+}

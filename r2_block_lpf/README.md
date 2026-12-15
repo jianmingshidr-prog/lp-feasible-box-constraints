@@ -1,7 +1,7 @@
-# Block LP-Feasible: code and data for the second revision (v2.1.1)
+# Block LP-Feasible: numerical data and code (v2.1.2)
 
-Code and data for the second revision of "An LP-Feasible Method with Finite Termination for
-Linear Programming with Box Constraints". Earlier releases (v1.x) hold the code of the first revision.
+Numerical data and code for "An LP-Feasible Method with Finite Termination for
+Linear Programming with Box Constraints". Earlier releases (v1.x) hold the code of an earlier prototype and its studies.
 The instances of the 250-LP study are in the release asset `r2_instances_v2.0.0.zip` of release v2.0.0 (unchanged; see `SHA256SUMS_instances.txt` there).
 The structured instances are regenerated from their seeds.
 
@@ -13,15 +13,15 @@ matplotlib 3.11.2; HiGHS 1.12 is the copy bundled with SciPy). MATLAB (R2025b us
 | Folder | Content | Paper |
 |---|---|---|
 | `blocklpf_v2/` | final method (Block LP-Feasible, K = 2m, Algorithms 1-2) | Sections 3.1, 4.2-4.3 |
-| `blocklpf/` | first block version; `blocklpf_v3/` adds the stall pricing rule and a self Phase I | Supplement S10.3, Sec. 4.3 |
-| `exp/`, `exp_v2/` | main study (4 families, 200 instances): protocol, per-run JSONL records, solution vectors, result tables | Table 2, Fig. 2, Supplement Table S10 |
-| `exp_supp/`, `exp_supp_v2/` | R1-draft family (50 instances) | Supplement Table S8 |
+| `blocklpf/` | a simpler block variant (BLF$_1$, K = m/2); `blocklpf_v3/` adds the stall pricing rule and a self Phase I | Online Resource 1, Sec. S10.3; paper Sec. 4.3 |
+| `exp/`, `exp_v2/` | main study (4 families, 200 instances): protocol, per-run JSONL records, solution vectors, result tables | Table 2, Fig. 2; Online Resource 1, Table S10 |
+| `exp_supp/`, `exp_supp_v2/` | Positive family (50 instances; stored as `r1draft`) | Online Resource 1, Table S8 |
 | `code_dec1/` | LP-Newton and HiGHS benchmark drivers used by the studies | Sec. 4.2 |
-| `structured/` | registered structured study: few-rows and continuous resource-allocation families up to n = 1e6, HiGHS settings, paired pricing test (`studyA_test.jsonl`) | Sec. 4.3, Fig. 3, Supplement Tables S9, S11 |
-| `matlab_fixed/` | corrected copy of the first-revision MATLAB scripts and the 16-instance cross-check | Sec. 4.4, Supplement S12 |
-| `matlab_diag/` | logging copy that compares the R1 geometric vertex with dual pricing | Sec. 4.4, Supplement S12 |
+| `structured/` | registered structured study: few-rows and continuous resource-allocation families up to n = 1e6, HiGHS settings, paired pricing test (`studyA_test.jsonl`) | Sec. 4.3, Fig. 3; Online Resource 1, Tables S9, S11 |
+| `matlab_fixed/` | corrected copy of the earlier MATLAB prototype (v1.x) and its 16-instance cross-check | not used in the paper |
+| `matlab_diag/` | logging copy that compares the prototype's geometric vertex with dual pricing | not used in the paper |
 | `tables/make_tables.py` | regenerates the tables of the 250-LP study from the run records | |
-| `tables_final/` | `make_struct_table.py` (exact script that produces Supplement Table S11 and `structured_summary.json`, the data of Fig. 3 of the paper) and the generated tables | |
+| `tables_final/` | `make_struct_table.py` (exact script that produces Table S11 of Online Resource 1 and `structured_summary.json`, the data of Fig. 3 of the paper) and the generated tables | |
 | `BLOCK_THEORY.md` | notes on the theory and design decisions | |
 
 ## Reproduction
@@ -35,7 +35,7 @@ matplotlib 3.11.2; HiGHS 1.12 is the copy bundled with SciPy). MATLAB (R2025b us
    `make_struct_table.py` and `make_pricing_table.py` build the tables.
 
 ## Notes
-- Numbering follows the final submitted revision: Fig. 3 (structured problems), Supplement Tables S8 (R1-draft family), S9 (pricing test), S10 (per-instance results) and S11 (structured problems). Release v2.1.1 changes only this README and the root metadata; all code and data are identical to v2.1.0.
+- Numbering follows the paper and its Online Resource 1: Fig. 3 (structured problems), Tables S8 (Positive family, stored as `r1draft`), S9 (pricing test), S10 (per-instance results) and S11 (structured problems). Release v2.1.2 adds the integrated data set of all studies (`../data/`, start with `../data/INDEX.md`); all computations and data in this folder are identical to v2.1.0.
 - Timing was single-threaded, one run at a time where stated in the protocols. `structured/machine_load_log.txt`
   records the 1-minute load average during the structured study.
 - Structured study, final records: BLF runs with the fixed Phase I are in `structured/studyB_blf_v3fix.jsonl`, HiGHS runs in
@@ -44,7 +44,7 @@ matplotlib 3.11.2; HiGHS 1.12 is the copy bundled with SciPy). MATLAB (R2025b us
   (`m2_rerun.jsonl`; the replaced records are kept in `studyB_m2.jsonl.orig`). The HiGHS time split (`studyB_highs_detail.jsonl`)
   was partly run before the progress log existed and is used only qualitatively.
 - The v2.0.0 structured BLF timings predate the Phase I fix and are superseded.
-- The timing table of the first revision is withdrawn (see `matlab_fixed/`).
+- The timings of the earlier MATLAB prototype should not be used (see `matlab_fixed/`).
 
 ## License and citation
 See `LICENSE` and `CITATION.cff` at the repository root.

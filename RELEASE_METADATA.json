@@ -1,16 +1,16 @@
 {
-  "version": "2.1.1",
-  "previous_release": "v2.1.0",
-  "prepared_utc": "2026-12-15T04:09:53.501118+00:00",
-  "scope": "Scientific data/code only; manuscripts, responses, reviewer reports and private drafts excluded.",
-  "updated_folder": "r2_block_lpf/",
-  "files_in_folder": 5025,
-  "previous_files_preserved": "all earlier files unchanged; v2.1.0 root files in release_history/v2.1.0/",
+  "version": "2.1.2",
+  "previous_release": "v2.1.1",
+  "prepared_utc": "2026-12-15T10:10:27.512377+00:00",
+  "scope": "Single integrated data set for the paper and Online Resource 1: code, instance generators and seeds, instances, per-run records and solution vectors of all numerical studies; manuscripts and correspondence excluded.",
+  "previous_files_preserved": "all earlier files unchanged; v2.1.1 root files in release_history/v2.1.1/",
   "asset": {
-    "name": "r2_instances_v2.0.0.zip",
-    "release": "v2.0.0",
-    "sha256": "9ef94a12e47400ce618668651b43aa05d6a9e056cee960ae43f3763a8e729d49"
+    "name": "lpf-box-data-v2.1.2.zip",
+    "content": "the whole repository tree plus r2_block_lpf/instances/ (the 250-LP instance files, unchanged from r2_instances_v2.0.0.zip)"
   },
-  "final": "structured-study timings with the fixed Phase I; three load-affected runs repeated",
-  "change": "README-only: table/figure numbers aligned with the final submitted revision; code and data identical to v2.1.0"
+  "change": "Adds the integrated data set (data/, studies/); neutral documentation wording; family 'Positive' stored as r1draft. No numerical result differs from v2.1.1.",
+  "added": {
+    "data/": "integrated run tables (common CSV schema), instance list, build_data.py, verify_data.py, INDEX.md, SHA256SUMS",
+    "studies/": "60-LP dual-reuse study (Table 1) and the studies of Online Resource 1, Sections S6.8-S6.11 and S8, with original bytes"
+  }
 }

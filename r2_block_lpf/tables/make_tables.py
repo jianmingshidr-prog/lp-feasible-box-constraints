@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 SETS = {'main': ['exp', 'exp_v2'], 'r1draft': ['exp_supp', 'exp_supp_v2']}
-FAM_LABEL = {'fhyz': 'FHYZ', 'dense': 'dense', 'scaled': 'scaled', 'degen_block': 'degenerate', 'r1draft': 'R1-draft'}
+FAM_LABEL = {'fhyz': 'FHYZ', 'dense': 'dense', 'scaled': 'scaled', 'degen_block': 'degenerate', 'r1draft': 'Positive'}
 FAMS = ['fhyz', 'dense', 'scaled', 'degen_block', 'r1draft']
 
 
@@ -82,12 +82,12 @@ supp = [r for r in ALL if r['family'] == 'r1draft']
 summary_table(main, 'tab_summary.tex',
               r'Solved/attempted runs and median wall time (s) of the solved runs, over the four main families and five seeds '
               r'(20 instances per row; 300\,s limit; one thread). BLF: final Block LP-Feasible ($K=2m$); Dual: the same code with '
-              r'dual pricing; BLF$_1$: first block version ($K=m/2$); $K{=}1$: unblocked method of the first revision. '
+              r'dual pricing; BLF$_1$: a simpler block variant ($K=m/2$); $K{=}1$: the unblocked method of Section~2. '
               r'Skipped runs (frozen skip rules) count as unsolved.', 'tab:summary')
 summary_table(supp, 'tab_summary_r1draft.tex',
-              r'As Table~\ref{tab:summary} for the R1-draft family (5 instances per row).', 'tab:summary-r1')
+              r'As Table~\ref{tab:summary} for the Positive family (5 instances per row).', 'tab:summary-r1')
 
-# ---------------------------------------------------------------- per-instance table (editor's columns)
+# ---------------------------------------------------------------- per-instance table
 def inst_rows(recs, seeds):
     g = by(recs, lambda r: (r['instance'], r['method']))
     insts = sorted({(FAMS.index(r['family']), r['n'], r['m'], r['seed'], r['instance']) for r in recs if r['seed'] in seeds})

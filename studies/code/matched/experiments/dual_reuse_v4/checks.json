@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "kind": "constructed_input_correctness_only_no_timing_claim",
+  "basis_guard_cases": [
+    {
+      "case": "full_positive",
+      "expected_eligible": true,
+      "passed": true
+    },
+    {
+      "case": "degenerate",
+      "expected_eligible": false,
+      "passed": true
+    },
+    {
+      "case": "near_zero_basic",
+      "expected_eligible": false,
+      "passed": true
+    },
+    {
+      "case": "negative_basic",
+      "expected_eligible": false,
+      "passed": true
+    },
+    {
+      "case": "nonzero_nonbasic",
+      "expected_eligible": false,
+      "passed": true
+    },
+    {
+      "case": "basic_row",
+      "expected_eligible": false,
+      "passed": true
+    },
+    {
+      "case": "invalid_basis",
+      "expected_eligible": false,
+      "passed": true
+    },
+    {
+      "case": "wrong_dimensions",
+      "expected_eligible": false,
+      "passed": true
+    },
+    {
+      "case": "not_full",
+      "expected_eligible": false,
+      "passed": true
+    },
+    {
+      "case": "nonfinite_weight",
+      "expected_eligible": false,
+      "passed": true
+    }
+  ],
+  "same_state_direction_error": 7.771561172376096e-16,
+  "same_state_residual": [
+    -0.5,
+    0.5
+  ],
+  "full_support_avoids_svd_lstsq_compression": true,
+  "numerical_rejection_cases": [
+    {
+      "case": "nonfinite",
+      "reason": "nonfinite_or_invalid_master_dual",
+      "original_geometry_retained": true
+    },
+    {
+      "case": "wrong_sign",
+      "reason": "master_dual_consistency",
+      "original_geometry_retained": true
+    },
+    {
+      "case": "zero_direction",
+      "reason": "near_zero_reused_direction"
+    }
+  ],
+  "small_solves": [
+    {
+      "case": "two_variable",
+      "objective": 2.5,
+      "reference": 2.5,
+      "dual_reuse_hits": 1,
+      "dual_reuse_fallbacks": 1,
+      "all_three_methods_accurate": true
+    },
+    {
+      "case": "dependent_rows",
+      "objective": 2.0,
+      "reference": 2.0,
+      "dual_reuse_hits": 0,
+      "dual_reuse_fallbacks": 1,
+      "all_three_methods_accurate": true
+    },
+    {
+      "case": "fixed_box",
+      "objective": 0.0,
+      "reference": -0.0,
+      "dual_reuse_hits": 0,
+      "dual_reuse_fallbacks": 1,
+      "all_three_methods_accurate": true
+    },
+    {
+      "case": "zero_rows",
+      "objective": 4.0,
+      "reference": 4.0,
+      "dual_reuse_hits": 0,
+      "dual_reuse_fallbacks": 2,
+      "all_three_methods_accurate": true
+    },
+    {
+      "case": "fhyz2009",
+      "objective": 3.767983617279003,
+      "reference": 3.7679836172790035,
+      "dual_reuse_hits": 17,
+      "dual_reuse_fallbacks": 0,
+      "all_three_methods_accurate": true
+    },
+    {
+      "case": "dense_feasible",
+      "objective": 4.382038331966997,
+      "reference": 4.382038331966997,
+      "dual_reuse_hits": 18,
+      "dual_reuse_fallbacks": 0,
+      "all_three_methods_accurate": true
+    },
+    {
+      "case": "designed_degenerate",
+      "objective": 12.279640150227692,
+      "reference": 12.27964015022769,
+      "dual_reuse_hits": 1,
+      "dual_reuse_fallbacks": 7,
+      "all_three_methods_accurate": true
+    }
+  ],
+  "baseline_implementation_unmodified": true,
+  "patch_restoration_on_exception": true,
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "highs": "1.12.0"
+  },
+  "source_sha256": {
+    "check.py": "42dce2d3fcc650c737d3f9c7425f508b4417316ed969b5620601670a985ff055",
+    "fastpath.py": "60088d8a3ed0313c894492ae8f8c15f3669290f743ad99eb38e521be76ac4015"
+  }
+}

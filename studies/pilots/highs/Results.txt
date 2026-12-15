@@ -1,0 +1,100 @@
+LP-Feasible versus HiGHS  |  14 December 2026
+Targeted follow-up to the structure pilot  |  Eight LPs, three trials each
+
+Both experimental versions of LP-Feasible finished ahead of HiGHS on
+six balanced quota LPs. HiGHS was substantially faster on both controls.
+This result applies to a selected class with an inexpensive certificate.
+The earlier 300-run comparison tested a different implementation.
+
+Results
+
+CPU times in milliseconds. Each entry is the median of three separate
+solves of the same input. The last column isolates the native run() call
+from the same HiGHS trials. It excludes loading and extracting the result.
+
+Input                 n   LPF formula   LPF master    HiGHS     SciPy   run only
+Equal    272001     960       0.300        2.679      3.579    10.658     3.070
+Equal    272002     960       0.304        2.358      3.337     9.753     2.895
+Equal    272003     960       0.259        2.343      3.047     9.019     2.595
+Unequal  272001   3,792       0.427        3.051     23.070    35.393    22.263
+Unequal  272002   3,792       0.561        2.823     19.846    37.607    19.025
+Unequal  272003   3,792       0.726        3.080     20.406    35.665    19.660
+Swap     272001     960     754.761      743.442      3.257    10.408     2.813
+Shuffle  272002     960     289.766      272.759      3.405    10.678     2.985
+
+"LPF master" computes the midpoint from the supplied bounds, solves the
+initial restricted LP, then tests whether its geometric box candidate
+already certifies optimality. The same test is available in the dual
+safeguard. "LPF formula" evaluates the initial two-column master and its
+affine rule in closed form when possible. A failed first check continues
+to the master implementation. No starting point or quota labels are passed
+to either solver. Neither method knows the optimum.
+
+"HiGHS" uses the native solver through the low-level binding in SciPy, with
+a fresh solver and a sparse column model prepared outside the timer. The
+measurement includes options, model loading, solve and solution extraction.
+"SciPy" is the paper's higher-level scipy.optimize.linprog highs-ds call.
+Both use HiGHS 1.12.0. LPF includes the midpoint and certificate checks.
+There are three separate timings per method and LP, with rotating method
+order. We used one thread and a 60-second limit. The experiment used
+macOS 26.7 on x86_64, NumPy 2.3.5 and SciPy 1.18.1.
+
+The median of the three per-input ratios of native HiGHS to LPF formula
+was 11.76 for equal group sizes and 35.38 for unequal sizes. Restricting
+HiGHS to its run() time gives ratios of 10.02 and 33.91. The corresponding
+native full-time ratios for LPF master were 1.34 and 7.03. Both LPF versions
+won six and lost two on CPU and wall time. No ratio was within the planned
+5% band around parity. The submillisecond formula times warrant caution
+when comparing exact speed factors across machines.
+
+The mechanism
+
+Maximize c^T x subject to A x = b and l <= x <= u. If the box midpoint
+is feasible, its threshold decomposition uses l and u. Write w = u - l
+and h = A w. For h nonzero the equality constraints determine the two
+weights uniquely as 1/2 and 1/2. The active dual equations give
+
+                      h^T pi = c^T w.
+
+The affine rule takes the minimum Euclidean norm solution, so
+
+                  pi = h (c^T w) / (h^T h).
+
+Form the box maximizer v for c - A^T pi. For every feasible x,
+
+            c^T x <= pi^T b + (c - A^T pi)^T v.
+
+If A v = b, the right side equals c^T v. The candidate is optimal.
+The timed check uses a nearby dyadic multiplier and checks all maximizing
+signs, box endpoints and equality sums with an exact-representation
+guard for integral equality data and bounds. The proof holds for any
+multiplier satisfying those checks. On failure the method continues.
+The test can be used as a presolve rule by other solvers as well.
+
+Each test LP has 12 disjoint groups and bounds [0,1]. Each group must
+select half its variables. In the equal-size family, each group has 80
+variables. In the unequal-size family the sizes are 272, 280, ..., 360.
+Half of the profits in each group come from [0.25,0.75] and half from
+[1.25,1.75], randomly permuted within the group. For equal group sizes
+the initial multiplier is the grand mean in every row. For unequal sizes
+the thresholds scale with the group sizes. On the six balanced inputs all
+thresholds separate the profit bands, and the candidate fills every quota.
+The formula branch therefore needs no general LP solve. The ordinary
+master branch finishes after the initial restricted LP.
+
+Limits and controls
+
+The swap control exchanges one high and one low profit between two groups
+of equal_272001. The first candidate misses one quota by one and exceeds
+another by one. The shuffle control randomly redistributes all profits
+of equal_272002. Both preserve the original constraints and profit multiset.
+The shortcut correctly rejected both first candidates. The expensive
+fallback explains why a blanket speed claim would be misleading.
+
+All 96 returned vectors exactly matched the independent optimum obtained
+by selecting the highest profits within each group. For 42 returns using
+the new certificate we also recomputed the box dual bound with exact
+rational arithmetic. These post-run checks are outside all solver clocks.
+The LPs are separable and also admit a simple groupwise sorting algorithm.
+The study compares the tested implementations with HiGHS. It makes no
+claim of superiority over specialized selection algorithms or general LPs.

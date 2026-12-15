@@ -1,0 +1,3429 @@
+{
+  "case_id": "scale_n16_p30",
+  "certification": {
+    "certificate": {
+      "acceptance_gap": "347/320000000",
+      "dual_source": "canonical_interior_stationarity",
+      "exact_primal_feasibility": {
+        "feasible": true,
+        "max_bound_violation": "0",
+        "max_equality_residual": "0"
+      },
+      "gap": "0",
+      "lower": "315/32",
+      "pi": [
+        "1/1073741824",
+        "1073741824",
+        "17/17179869184",
+        "1140850688",
+        "9/8589934592",
+        "1207959552",
+        "19/17179869184",
+        "1275068416"
+      ],
+      "quality": "exact_optimum",
+      "upper": "315/32",
+      "x": [
+        "3/4",
+        "3/4",
+        "0",
+        "0",
+        "3/4",
+        "3/4",
+        "0",
+        "0",
+        "3/4",
+        "3/4",
+        "0",
+        "0",
+        "3/4",
+        "3/4",
+        "0",
+        "0"
+      ]
+    },
+    "changed_coordinates": 0,
+    "dual_candidates": [
+      {
+        "pi": [
+          "1/1073741824",
+          "1073741824",
+          "17/17179869184",
+          "1140850688",
+          "9/8589934592",
+          "1207959552",
+          "19/17179869184",
+          "1275068416"
+        ],
+        "reduced_costs": [
+          "0",
+          "0",
+          "-1",
+          "-5/2",
+          "0",
+          "0",
+          "-17/16",
+          "-85/32",
+          "0",
+          "0",
+          "-9/8",
+          "-45/16",
+          "0",
+          "0",
+          "-19/16",
+          "-95/32"
+        ],
+        "source": "canonical_interior_stationarity",
+        "upper": "315/32"
+      },
+      {
+        "pi": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "reduced_costs": [
+          "1",
+          "2",
+          "-1",
+          "1/2",
+          "17/16",
+          "17/8",
+          "-17/16",
+          "17/32",
+          "9/8",
+          "9/4",
+          "-9/8",
+          "9/16",
+          "19/16",
+          "19/8",
+          "-19/16",
+          "19/32"
+        ],
+        "source": "zero_multiplier",
+        "upper": "245/16"
+      }
+    ],
+    "dual_omissions": [],
+    "max_absolute_primal_change": "0",
+    "method": "dual_reuse_affine",
+    "original_exact_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "original_objective": "315/32",
+    "original_solver_status": "completed",
+    "outcome": "exact_optimum",
+    "primal_attempts": [
+      {
+        "feasible": true,
+        "max_bound_violation": "0",
+        "max_equality_residual": "0",
+        "source": "unchanged"
+      }
+    ],
+    "primal_source": "unchanged",
+    "stationarity_recovery": {
+      "equation_rank": 8,
+      "free_multiplier_rule": "zero",
+      "interior_indices": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9,
+        12,
+        13
+      ]
+    }
+  },
+  "completed_utc": "2026-12-14T11:38:18.763799+00:00",
+  "exact_conversion": true,
+  "m": 8,
+  "n": 16,
+  "order": 24,
+  "postprocessing": {
+    "cpu_s": 0.002269999999999772,
+    "wall_s": 0.002269905060529709
+  },
+  "preprocessing": {
+    "cpu_s": 0.0009130000000001637,
+    "wall_s": 0.0009130937978625298
+  },
+  "rank": 8,
+  "reduction": {
+    "C": [
+      [
+        "1",
+        "0",
+        "2",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "-1",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "2",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "2",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1",
+        "2"
+      ]
+    ],
+    "T": [
+      [
+        "1/1073741824",
+        "-1073741824",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1073741824",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1/1073741824",
+        "-1073741824",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1073741824",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/1073741824",
+        "-1073741824",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1073741824",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/1073741824",
+        "-1073741824"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1073741824"
+      ]
+    ],
+    "d": [
+      "3/4",
+      "3/4",
+      "3/4",
+      "3/4",
+      "3/4",
+      "3/4",
+      "3/4",
+      "3/4"
+    ],
+    "inconsistent": false,
+    "pivots": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      13
+    ],
+    "rank": 8,
+    "variables": 16
+  },
+  "run": {
+    "column_append_trace": [
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 6
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "dual",
+        "pool_size": 7
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "dual",
+        "pool_size": 8
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "dual",
+        "pool_size": 9
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "dual",
+        "pool_size": 10
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "dual",
+        "pool_size": 11
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 12
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 13
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 14
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 15
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 16
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 17
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 18
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 19
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 20
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 21
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 22
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 23
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 24
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 25
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 26
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 27
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 28
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 29
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 30
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 31
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 32
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 33
+      }
+    ],
+    "error": null,
+    "final_master_support": {
+      "indices": [
+        21,
+        22,
+        24,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32
+      ],
+      "pool_size": 33,
+      "vertices": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "weights": [
+        0.08333333333333334,
+        0.24999999999999997,
+        0.08333333333333333,
+        0.08333333333333331,
+        0.08333333333333334,
+        0.08333333333333333,
+        0.0833333333333333,
+        0.08333333333333334,
+        0.1666666666666667
+      ]
+    },
+    "hybrid_state": {
+      "algorithm3_iterations": 24,
+      "algorithm4_calls": 1,
+      "certificate": "geometric",
+      "certified_objective_gap": 0.0,
+      "certified_objective_upper_bound": 9.84375,
+      "current_pool_size": 33,
+      "dual_additions": 5,
+      "dual_reuse_attempts": 24,
+      "dual_reuse_check_wall_s": 0.008969559334218502,
+      "dual_reuse_fallback_reasons": {
+        "ineligible_basis": 1
+      },
+      "dual_reuse_fallbacks": 1,
+      "dual_reuse_hits": 23,
+      "geometric_additions": 23,
+      "geometry_calls": 24,
+      "geometry_wall_s": 0.00968913547694683,
+      "guard_activations": {},
+      "initial_pool_size": 5,
+      "last_solved_pool_size": 33,
+      "master_solves_attempted": 29,
+      "master_solves_completed": 29,
+      "master_trace": [
+        {
+          "algorithm4_calls_so_far": 0,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 5,
+          "master_solve": 1,
+          "objective": 4.203125,
+          "outer_iteration": 0,
+          "positive_weight_support_size": 4,
+          "scaled_equality_residual": 6.344131569286608e-17
+        },
+        {
+          "algorithm4_calls_so_far": 0,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 6,
+          "master_solve": 2,
+          "objective": 4.203125,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 4,
+          "scaled_equality_residual": 6.344131569286608e-17
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 7,
+          "master_solve": 3,
+          "objective": 4.203125,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 4,
+          "scaled_equality_residual": 0.0
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 8,
+          "master_solve": 4,
+          "objective": 4.203125,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 4,
+          "scaled_equality_residual": 6.344131569286608e-17
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 9,
+          "master_solve": 5,
+          "objective": 4.203125,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 4,
+          "scaled_equality_residual": 6.344131569286608e-17
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 10,
+          "master_solve": 6,
+          "objective": 4.203125,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 4,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 11,
+          "master_solve": 7,
+          "objective": 5.089675859598854,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 12,
+          "master_solve": 8,
+          "objective": 5.2044864108713025,
+          "outer_iteration": 2,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 13,
+          "master_solve": 9,
+          "objective": 5.912370487967916,
+          "outer_iteration": 3,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 3.806478941571965e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 14,
+          "master_solve": 10,
+          "objective": 6.6504708904109595,
+          "outer_iteration": 4,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 15,
+          "master_solve": 11,
+          "objective": 7.260812404385517,
+          "outer_iteration": 5,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 2.5376526277146434e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 16,
+          "master_solve": 12,
+          "objective": 7.428991336633664,
+          "outer_iteration": 6,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 17,
+          "master_solve": 13,
+          "objective": 7.529084933222037,
+          "outer_iteration": 7,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 18,
+          "master_solve": 14,
+          "objective": 7.620844701321077,
+          "outer_iteration": 8,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573218e-15
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 19,
+          "master_solve": 15,
+          "objective": 8.064359072076297,
+          "outer_iteration": 9,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 2.5376526277146434e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 20,
+          "master_solve": 16,
+          "objective": 8.28057335557116,
+          "outer_iteration": 10,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 21,
+          "master_solve": 17,
+          "objective": 8.412788673900517,
+          "outer_iteration": 11,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 22,
+          "master_solve": 18,
+          "objective": 8.530821366323124,
+          "outer_iteration": 12,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.395708945243054e-15
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 23,
+          "master_solve": 19,
+          "objective": 8.911418269230769,
+          "outer_iteration": 13,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 24,
+          "master_solve": 20,
+          "objective": 9.019907599667775,
+          "outer_iteration": 14,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 6.344131569286608e-17
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 25,
+          "master_solve": 21,
+          "objective": 9.429822198275863,
+          "outer_iteration": 15,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 26,
+          "master_solve": 22,
+          "objective": 9.485991379310347,
+          "outer_iteration": 16,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 3.1720657846433045e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 27,
+          "master_solve": 23,
+          "objective": 9.611289321192054,
+          "outer_iteration": 17,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 6.344131569286608e-17
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 28,
+          "master_solve": 24,
+          "objective": 9.629734848484848,
+          "outer_iteration": 18,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.2688263138573217e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 29,
+          "master_solve": 25,
+          "objective": 9.649920886075948,
+          "outer_iteration": 19,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 2.5376526277146434e-16
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 30,
+          "master_solve": 26,
+          "objective": 9.671874999999996,
+          "outer_iteration": 20,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 1.522591576628786e-15
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 31,
+          "master_solve": 27,
+          "objective": 9.732421875,
+          "outer_iteration": 21,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 0.0
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 32,
+          "master_solve": 28,
+          "objective": 9.76953125,
+          "outer_iteration": 22,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 0.0
+        },
+        {
+          "algorithm4_calls_so_far": 1,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 33,
+          "master_solve": 29,
+          "objective": 9.84375,
+          "outer_iteration": 23,
+          "positive_weight_support_size": 9,
+          "scaled_equality_residual": 0.0
+        }
+      ],
+      "max_iterate_bound_violation": 0.0,
+      "max_iterate_scaled_equality_residual": 1.522591576628786e-15,
+      "phase_i_simplex_iterations": 8,
+      "phase_i_wall_s": 0.004003807902336121,
+      "rejected_master_trace": [],
+      "safeguard_trace": [
+        {
+          "call": 1,
+          "outer_iteration": 1,
+          "pool_size_on_entry": 6,
+          "reason": "repeated_column_or_no_strict_improvement"
+        }
+      ],
+      "support_trace": [
+        {
+          "compressed_equality_residual": 6.344131569286608e-17,
+          "compressed_objective_error": 0.0,
+          "compressed_support_size": 4,
+          "cumulative_pool_size": 5,
+          "direction_last_coordinate": -7.353958683404173,
+          "direction_norm": 9.43672842842515,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": false,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 5,
+              "basic_column_indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "basic_row_count": 4,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": false,
+              "ineligibility_reasons": [
+                "not_full_structural_basis",
+                "basic_row_variables",
+                "nonpositive_or_small_basic_weight"
+              ],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": -0.0,
+              "positive_weight_support_size": 4,
+              "row_count": 9
+            },
+            "checks": {},
+            "master_solve_index": 1,
+            "reason": "ineligible_basis",
+            "used": false
+          },
+          "guards_triggered": [],
+          "negative_weight_violation": 0.0,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 4,
+          "scaled_affine_orthogonality_error": 1.5743701311142005e-16,
+          "scaled_support_sigma_max": 3.8085487710895145,
+          "scaled_support_sigma_min": 0.6512652411067797,
+          "weight_sum_error": 0.0
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 11,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.004297994269340971,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 7.968271482917201e-17,
+              "direction_last_coordinate": -0.4835925073227837,
+              "direction_norm": 2.32965097499588,
+              "master_dual": [
+                2.258998925501433,
+                3.1856830527698192,
+                1.8536704572588345,
+                0.6534704811365805,
+                -0.4287659682425974,
+                1.5218033667621778,
+                -0.7531787249283668,
+                0.1594287249283668,
+                -1.2486568767908315
+              ],
+              "master_primal_dual_relative_gap": 0.0,
+              "primal_objective_relative_error": 1.4584986790391046e-16,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 8.450284736157651e-18,
+              "translated_column_scale": 13.431684788216257,
+              "weight_sum_error": 1.1102230246251565e-16
+            },
+            "master_solve_index": 7,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 2,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 12,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10,
+                11
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.002398081534772182,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 1.3700875090345832e-16,
+              "direction_last_coordinate": -0.10889800124335877,
+              "direction_norm": 1.09983656860471,
+              "master_dual": [
+                -1.2235877964295234,
+                2.869954036770584,
+                -0.7008643085531583,
+                -3.0108996136424193,
+                7.177433053557154,
+                5.310551558752998,
+                -1.2506911137756465,
+                0.6569411137756463,
+                -2.1671412869704234
+              ],
+              "master_primal_dual_relative_gap": 1.4315099766257645e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 7.324395942706262e-18,
+              "translated_column_scale": 13.431684788216257,
+              "weight_sum_error": 2.220446049250313e-16
+            },
+            "master_solve_index": 8,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 3,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 13,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                11,
+                12
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.012032085561497255,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 3.383913832700709e-16,
+              "direction_last_coordinate": -0.20196419109822034,
+              "direction_norm": 1.4492942227906274,
+              "master_dual": [
+                -0.4561051693404643,
+                -0.8602941176470642,
+                4.043282085561497,
+                2.89185049019608,
+                1.5742535650623863,
+                4.666276737967913,
+                0.15432820855614748,
+                -0.7480782085561475,
+                -2.5367647058823457
+              ],
+              "master_primal_dual_relative_gap": 0.0,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 3.806478941571965e-16,
+              "scaled_affine_orthogonality_error": 5.830278502648939e-17,
+              "translated_column_scale": 12.921789978559472,
+              "weight_sum_error": 1.1102230246251565e-16
+            },
+            "master_solve_index": 9,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 4,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 14,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                10,
+                11,
+                12,
+                13
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.027397260273972626,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 9.69966929861603e-16,
+              "direction_last_coordinate": -0.7330455046175252,
+              "direction_norm": 2.661335567768168,
+              "master_dual": [
+                1.248287671232875,
+                1.9333093006488766,
+                0.5639194304253812,
+                1.3631113314107197,
+                1.187657714491708,
+                1.7668078586878169,
+                -0.28520037250661073,
+                -0.30854962749338927,
+                1.0484634102379253
+              ],
+              "master_primal_dual_relative_gap": 2.321892161731799e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 2.088922376079789e-16,
+              "translated_column_scale": 11.679684887123454,
+              "weight_sum_error": 2.220446049250313e-16
+            },
+            "master_solve_index": 10,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 5,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 15,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                11,
+                12,
+                13,
+                14
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.011601223865374747,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 6.775730976501903e-16,
+              "direction_last_coordinate": -0.8303923106967007,
+              "direction_norm": 2.7416148121548685,
+              "master_dual": [
+                -0.2909654937956841,
+                -0.214240183579804,
+                1.269616904640492,
+                0.8534708057113696,
+                0.5994868689444144,
+                1.8549528301886802,
+                0.5966078106408359,
+                1.8092597314295435,
+                2.402170448750632
+              ],
+              "master_primal_dual_relative_gap": 1.0751707897743898e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 2.5376526277146434e-16,
+              "scaled_affine_orthogonality_error": 1.768874926464075e-16,
+              "translated_column_scale": 11.17688917196999,
+              "weight_sum_error": 1.1102230246251565e-16
+            },
+            "master_solve_index": 11,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 6,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 16,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                3,
+                4,
+                6,
+                7,
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.02351485148514849,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 1.5125940856630205e-16,
+              "direction_last_coordinate": -0.4031363881935529,
+              "direction_norm": 1.8924232076984366,
+              "master_dual": [
+                0.6292629262926299,
+                0.4731848184818468,
+                1.1593440594059399,
+                2.8311674917491745,
+                1.2538160066006607,
+                2.2629950495049505,
+                -1.7437775027502762,
+                1.150027502750275,
+                1.4169760726072629
+              ],
+              "master_primal_dual_relative_gap": 1.0537185105885305e-16,
+              "primal_objective_relative_error": 1.0537185105885305e-16,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 3.325209721933014e-17,
+              "translated_column_scale": 11.679684887123454,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 12,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 7,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 17,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                6,
+                7,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.012103505843071776,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 1.0376543052011104e-16,
+              "direction_last_coordinate": -0.37412830604087344,
+              "direction_norm": 1.8127670010752965,
+              "master_dual": [
+                0.13684845112224148,
+                1.591471897607124,
+                2.263825125208681,
+                2.0580307456872573,
+                0.7567995269894272,
+                2.718593489148581,
+                0.7873249397143378,
+                1.407739751437581,
+                -1.261390511964386
+              ],
+              "master_primal_dual_relative_gap": 1.0413525327207611e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 2.976814546147682e-17,
+              "translated_column_scale": 11.17688917196999,
+              "weight_sum_error": 2.220446049250313e-16
+            },
+            "master_solve_index": 13,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 8,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 18,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                6,
+                7,
+                11,
+                12,
+                14,
+                15,
+                16,
+                17
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.01938541068351532,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 1.5280488941077425e-16,
+              "direction_last_coordinate": -0.8876708812898558,
+              "direction_norm": 2.777648163257177,
+              "master_dual": [
+                0.6026708788052851,
+                1.3250287191269394,
+                0.4123169155657669,
+                1.2369507466973009,
+                0.6942669442848941,
+                1.2830628948879959,
+                -0.13072587593337137,
+                1.6814330844342322,
+                2.2920914704192956
+              ],
+              "master_primal_dual_relative_gap": 2.0605368742207338e-16,
+              "primal_objective_relative_error": 1.0302684371103669e-16,
+              "primal_scaled_equality_residual": 1.2688263138573218e-15,
+              "scaled_affine_orthogonality_error": 3.747450218902838e-17,
+              "translated_column_scale": 11.17688917196999,
+              "weight_sum_error": 1.1102230246251565e-16
+            },
+            "master_solve_index": 14,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 9,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 19,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                6,
+                10,
+                11,
+                12,
+                14,
+                15,
+                17,
+                18
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.015739003543881584,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 2.9650421797089204e-16,
+              "direction_last_coordinate": -0.48377463561116063,
+              "direction_norm": 1.9975588531694854,
+              "master_dual": [
+                0.6471427454659154,
+                2.5142374140087553,
+                0.7808884459036858,
+                -0.035119606003753134,
+                0.4651930894308931,
+                0.7932399155722311,
+                1.8492612570356468,
+                2.1054565353345844,
+                1.2241342245153277
+              ],
+              "master_primal_dual_relative_gap": 1.9597158776206284e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 2.5376526277146434e-16,
+              "scaled_affine_orthogonality_error": 5.921205061857117e-17,
+              "translated_column_scale": 11.17688917196999,
+              "weight_sum_error": 2.220446049250313e-16
+            },
+            "master_solve_index": 15,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 10,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 20,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                7,
+                9,
+                11,
+                14,
+                15,
+                17,
+                18,
+                19
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.0037453183520599373,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 4.662423195340784e-16,
+              "direction_last_coordinate": -0.5350576503410165,
+              "direction_norm": 2.0730518078619022,
+              "master_dual": [
+                1.4260738529962538,
+                1.5967052902621672,
+                0.3279640683520606,
+                0.9838922050561782,
+                -1.3180594569288389,
+                0.3092082162921361,
+                1.8443644662921357,
+                1.7657859316479407,
+                3.078622425093636
+              ],
+              "master_primal_dual_relative_gap": 0.0,
+              "primal_objective_relative_error": 1.9140593704093695e-16,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 1.3175940337401295e-16,
+              "translated_column_scale": 11.135528725660043,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 16,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 11,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 21,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                6,
+                11,
+                14,
+                15,
+                17,
+                18,
+                19,
+                20
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.007681966583445375,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 8.031537516626404e-16,
+              "direction_last_coordinate": -0.33720340887211947,
+              "direction_norm": 1.6321181293847689,
+              "master_dual": [
+                1.1037125504129044,
+                2.153783368542351,
+                2.6139931822546583,
+                1.7739761378912995,
+                0.9423192337238337,
+                1.6033584597656958,
+                0.9349973593239875,
+                1.5024246207029002,
+                -1.0586350105627051
+              ],
+              "master_primal_dual_relative_gap": 0.0,
+              "primal_objective_relative_error": 1.8871738237634895e-16,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 1.091704864543191e-16,
+              "translated_column_scale": 11.135528725660043,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 17,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 12,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 22,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                6,
+                14,
+                15,
+                17,
+                18,
+                19,
+                20,
+                21
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.010381933919369998,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 4.584146682323225e-16,
+              "direction_last_coordinate": -0.6140406724638977,
+              "direction_norm": 2.1859247885325086,
+              "master_dual": [
+                -0.0883411639890872,
+                0.7312727341618679,
+                0.9946764170960891,
+                1.4160541073052433,
+                1.0086010912397683,
+                1.563589345256137,
+                1.429561988481356,
+                1.621731964231584,
+                2.022961503485911
+              ],
+              "master_primal_dual_relative_gap": 5.591407406953261e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 1.395708945243054e-15,
+              "scaled_affine_orthogonality_error": 7.627456196574371e-17,
+              "translated_column_scale": 11.135528725660043,
+              "weight_sum_error": 3.3306690738754696e-16
+            },
+            "master_solve_index": 18,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 13,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 23,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                6,
+                12,
+                14,
+                16,
+                17,
+                18,
+                21,
+                22
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.0017307692307692328,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 8.357607338161162e-16,
+              "direction_last_coordinate": -0.21380902063938909,
+              "direction_norm": 1.2579419845636142,
+              "master_dual": [
+                -0.13076923076922786,
+                2.013942307692308,
+                1.3687499999999968,
+                2.888942307692305,
+                2.736057692307691,
+                3.227403846153849,
+                0.37692307692307725,
+                1.1307692307692316,
+                -1.297596153846154
+              ],
+              "master_primal_dual_relative_gap": 1.7922327472696948e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 9.554523906983815e-17,
+              "translated_column_scale": 11.17688917196999,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 19,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 14,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 24,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                7,
+                12,
+                14,
+                16,
+                18,
+                21,
+                22,
+                23
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.029900332225913612,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 9.168424374890084e-17,
+              "direction_last_coordinate": -0.18097975651222098,
+              "direction_norm": 1.148830534480608,
+              "master_dual": [
+                1.5273567275747513,
+                1.8692898671096345,
+                0.06094269102990024,
+                1.0379464285714288,
+                2.3119289867109627,
+                4.862904900332227,
+                0.5825892857142858,
+                1.7477678571428572,
+                -1.4806374584717616
+              ],
+              "master_primal_dual_relative_gap": 1.7728275652553404e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 6.344131569286608e-17,
+              "scaled_affine_orthogonality_error": 1.3179343792984835e-17,
+              "translated_column_scale": 13.15532211692287,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 20,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 15,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 25,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                7,
+                16,
+                18,
+                20,
+                21,
+                22,
+                23,
+                24
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.012931034482758381,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 2.583791766400363e-16,
+              "direction_last_coordinate": -0.24944402612980257,
+              "direction_norm": 1.3102835042143695,
+              "master_dual": [
+                0.8343211206896548,
+                1.3227370689655173,
+                1.193426724137931,
+                3.8515625000000018,
+                0.5126616379310351,
+                2.316002155172412,
+                0.47548491379310276,
+                1.4264547413793096,
+                0.4803340517241397
+              ],
+              "master_primal_dual_relative_gap": 1.7031516028086242e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 3.0480982632363304e-17,
+              "translated_column_scale": 13.15532211692287,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 21,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 16,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 26,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                16,
+                17,
+                18,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.011083743842364605,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 4.2246518374254997e-16,
+              "direction_last_coordinate": -0.2536473109873556,
+              "direction_norm": 1.3158744450250306,
+              "master_dual": [
+                0.6364942528735659,
+                1.2478448275862102,
+                1.7600574712643713,
+                2.8412356321839063,
+                0.8390804597701145,
+                2.4813218390804685,
+                0.7693965517241386,
+                2.308189655172421,
+                -0.1767241379310469
+              ],
+              "master_primal_dual_relative_gap": 3.388057027979513e-16,
+              "primal_objective_relative_error": 1.6940285139897565e-16,
+              "primal_scaled_equality_residual": 3.1720657846433045e-16,
+              "scaled_affine_orthogonality_error": 8.077802260022543e-17,
+              "translated_column_scale": 13.15532211692287,
+              "weight_sum_error": 2.220446049250313e-16
+            },
+            "master_solve_index": 22,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 17,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 27,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                7,
+                17,
+                18,
+                21,
+                22,
+                23,
+                24,
+                26
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.006622516556291369,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 2.360442638550373e-16,
+              "direction_last_coordinate": -0.22198787095041053,
+              "direction_norm": 1.2196669592059675,
+              "master_dual": [
+                0.7868377483443714,
+                2.459023178807947,
+                0.6574917218543064,
+                1.9724751655629138,
+                0.7806291390728477,
+                2.6483857615894038,
+                1.0283526490066226,
+                3.085057947019868,
+                -0.452400662251657
+              ],
+              "master_primal_dual_relative_gap": 0.0,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 6.344131569286608e-17,
+              "scaled_affine_orthogonality_error": 3.345020082251135e-17,
+              "translated_column_scale": 13.15532211692287,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 23,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 18,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 28,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                18,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.007575757575757562,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 2.5376526277146444e-16,
+              "direction_last_coordinate": -0.27959218710793565,
+              "direction_norm": 1.3669121861483335,
+              "master_dual": [
+                0.8901515151515151,
+                2.414772727272728,
+                0.17045454545454453,
+                2.8579545454545445,
+                1.075757575757575,
+                1.8219696969696981,
+                0.6003787878787886,
+                1.801136363636365,
+                0.9053030303030289
+              ],
+              "master_primal_dual_relative_gap": 1.671120554482552e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 1.2688263138573217e-16,
+              "scaled_affine_orthogonality_error": 2.8089556577219877e-17,
+              "translated_column_scale": 13.15532211692287,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 24,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 19,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 29,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                18,
+                21,
+                22,
+                23,
+                24,
+                26,
+                27,
+                28
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.006329113924050633,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 5.4239903493137417e-17,
+              "direction_last_coordinate": -0.29235504981538263,
+              "direction_norm": 1.3956499019274833,
+              "master_dual": [
+                0.6882911392405062,
+                2.051424050632911,
+                0.8971518987341773,
+                2.252373417721519,
+                1.3987341772151898,
+                1.862341772151899,
+                0.7618670886075949,
+                2.285601265822785,
+                0.5015822784810124
+              ],
+              "master_primal_dual_relative_gap": 1.667953084724523e-16,
+              "primal_objective_relative_error": 1.667953084724523e-16,
+              "primal_scaled_equality_residual": 2.5376526277146434e-16,
+              "scaled_affine_orthogonality_error": 1.236810803591885e-17,
+              "translated_column_scale": 13.15532211692287,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 25,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 20,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 30,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                18,
+                21,
+                22,
+                23,
+                24,
+                26,
+                27,
+                29
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.024999999999998454,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 7.430512269386663e-16,
+              "direction_last_coordinate": -0.26737967914438526,
+              "direction_norm": 1.332504477222566,
+              "master_dual": [
+                0.46874999999999645,
+                1.6562499999999964,
+                1.6874999999999933,
+                1.593750000000003,
+                1.75,
+                1.9062500000000036,
+                0.9375000000000006,
+                2.8125,
+                0.06250000000000655
+              ],
+              "master_primal_dual_relative_gap": 4.993565346483869e-16,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 1.522591576628786e-15,
+              "scaled_affine_orthogonality_error": 1.0641746939638374e-16,
+              "translated_column_scale": 13.15532211692287,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 26,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 21,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 31,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                4,
+                18,
+                21,
+                22,
+                24,
+                26,
+                27,
+                29,
+                30
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.03125,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 0.0,
+              "direction_last_coordinate": -0.2931732149849889,
+              "direction_norm": 1.388921401217019,
+              "master_dual": [
+                1.07421875,
+                1.77734375,
+                0.83984375,
+                2.19921875,
+                0.90234375,
+                2.02734375,
+                0.81640625,
+                2.44921875,
+                0.66796875
+              ],
+              "master_primal_dual_relative_gap": 0.0,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 0.0,
+              "scaled_affine_orthogonality_error": 6.3843122460336965e-18,
+              "translated_column_scale": 11.135528725660043,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 27,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 22,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 32,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                18,
+                21,
+                22,
+                24,
+                26,
+                27,
+                29,
+                30,
+                31
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.062499999999999986,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 1.2688263138573217e-16,
+              "direction_last_coordinate": -0.31495322709537915,
+              "direction_norm": 1.4355239888614608,
+              "master_dual": [
+                0.8515625000000001,
+                1.8515624999999996,
+                0.9140625000000003,
+                1.9765624999999998,
+                0.9765625000000003,
+                2.1015624999999996,
+                0.7421874999999998,
+                2.2265625,
+                1.0390625000000009
+              ],
+              "master_primal_dual_relative_gap": 0.0,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 0.0,
+              "scaled_affine_orthogonality_error": 1.2899123038937032e-17,
+              "translated_column_scale": 9.913887040409529,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 28,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 23,
+          "positive_weight_support_size": 9
+        },
+        {
+          "compressed_support_size": 9,
+          "cumulative_pool_size": 33,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 9,
+              "basic_column_indices": [
+                21,
+                22,
+                24,
+                26,
+                27,
+                29,
+                30,
+                31,
+                32
+              ],
+              "basic_row_count": 0,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": true,
+              "ineligibility_reasons": [],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.0833333333333333,
+              "positive_weight_support_size": 9,
+              "row_count": 9
+            },
+            "checks": {
+              "active_dual_scaled_residual": 0.0,
+              "direction_last_coordinate": -0.25850764907898843,
+              "direction_norm": 1.2931439807615028,
+              "master_dual": [
+                1.0,
+                2.0,
+                1.0625,
+                2.125,
+                1.125,
+                2.25,
+                1.1875,
+                2.375,
+                0.0
+              ],
+              "master_primal_dual_relative_gap": 0.0,
+              "primal_objective_relative_error": 0.0,
+              "primal_scaled_equality_residual": 0.0,
+              "scaled_affine_orthogonality_error": 5.234443562733079e-18,
+              "translated_column_scale": 9.913887040409529,
+              "weight_sum_error": 0.0
+            },
+            "master_solve_index": 29,
+            "reason": "accepted",
+            "used": true
+          },
+          "guards_triggered": [],
+          "outer_iteration": 24,
+          "positive_weight_support_size": 9
+        }
+      ],
+      "zero_gain_additions": 5
+    },
+    "master_options": {
+      "dual_feasibility_tolerance": 1e-09,
+      "output_flag": false,
+      "parallel": "off",
+      "primal_feasibility_tolerance": 1e-09,
+      "simplex_strategy": 4,
+      "solver": "simplex",
+      "threads": 1
+    },
+    "master_solve_trace": [
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": false,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": false,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 5,
+          "basic_column_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "basic_row_count": 4,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": false,
+          "ineligibility_reasons": [
+            "not_full_structural_basis",
+            "basic_row_variables",
+            "nonpositive_or_small_basic_weight"
+          ],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": -0.0,
+          "positive_weight_support_size": 4,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 5,
+        "simplex_iterations": 5,
+        "wall_s": 0.0007168613374233246
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 6,
+        "simplex_iterations": 1,
+        "wall_s": 0.00020479736849665642
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 7,
+        "simplex_iterations": 1,
+        "wall_s": 0.0001699822023510933
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 8,
+        "simplex_iterations": 1,
+        "wall_s": 0.00016764318570494652
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 9,
+        "simplex_iterations": 1,
+        "wall_s": 0.00017412006855010986
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 10,
+        "simplex_iterations": 1,
+        "wall_s": 0.0001750667579472065
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.004297994269340971,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 11,
+        "simplex_iterations": 1,
+        "wall_s": 0.0002006390132009983
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.002398081534772182,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 12,
+        "simplex_iterations": 1,
+        "wall_s": 0.00018758932128548622
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            11,
+            12
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.012032085561497255,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 13,
+        "simplex_iterations": 3,
+        "wall_s": 0.0001931949518620968
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.027397260273972626,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 14,
+        "simplex_iterations": 2,
+        "wall_s": 0.00019288389012217522
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.011601223865374747,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 15,
+        "simplex_iterations": 2,
+        "wall_s": 0.00020858226343989372
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            3,
+            4,
+            6,
+            7,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.02351485148514849,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 16,
+        "simplex_iterations": 2,
+        "wall_s": 0.00019145291298627853
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            6,
+            7,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.012103505843071776,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 17,
+        "simplex_iterations": 1,
+        "wall_s": 0.00019392091780900955
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            6,
+            7,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.01938541068351532,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 18,
+        "simplex_iterations": 1,
+        "wall_s": 0.0002092849463224411
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            6,
+            10,
+            11,
+            12,
+            14,
+            15,
+            17,
+            18
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.015739003543881584,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 19,
+        "simplex_iterations": 2,
+        "wall_s": 0.00019849976524710655
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            7,
+            9,
+            11,
+            14,
+            15,
+            17,
+            18,
+            19
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.0037453183520599373,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 20,
+        "simplex_iterations": 3,
+        "wall_s": 0.00019356142729520798
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            6,
+            11,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.007681966583445375,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 21,
+        "simplex_iterations": 2,
+        "wall_s": 0.00019139982759952545
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            6,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.010381933919369998,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 22,
+        "simplex_iterations": 1,
+        "wall_s": 0.00018913019448518753
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            6,
+            12,
+            14,
+            16,
+            17,
+            18,
+            21,
+            22
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.0017307692307692328,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 23,
+        "simplex_iterations": 4,
+        "wall_s": 0.00019956007599830627
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            7,
+            12,
+            14,
+            16,
+            18,
+            21,
+            22,
+            23
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.029900332225913612,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 24,
+        "simplex_iterations": 2,
+        "wall_s": 0.00019297795370221138
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            7,
+            16,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.012931034482758381,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 25,
+        "simplex_iterations": 3,
+        "wall_s": 0.0001952648162841797
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            16,
+            17,
+            18,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.011083743842364605,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 26,
+        "simplex_iterations": 2,
+        "wall_s": 0.0001956629566848278
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            7,
+            17,
+            18,
+            21,
+            22,
+            23,
+            24,
+            26
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.006622516556291369,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 27,
+        "simplex_iterations": 2,
+        "wall_s": 0.00019705574959516525
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            18,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.007575757575757562,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 28,
+        "simplex_iterations": 2,
+        "wall_s": 0.0001964266411960125
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            18,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.006329113924050633,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 29,
+        "simplex_iterations": 1,
+        "wall_s": 0.0001987554132938385
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            18,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            29
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.024999999999998454,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 30,
+        "simplex_iterations": 1,
+        "wall_s": 0.00019533932209014893
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            4,
+            18,
+            21,
+            22,
+            24,
+            26,
+            27,
+            29,
+            30
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.03125,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 31,
+        "simplex_iterations": 1,
+        "wall_s": 0.0002038339152932167
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            18,
+            21,
+            22,
+            24,
+            26,
+            27,
+            29,
+            30,
+            31
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.062499999999999986,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 32,
+        "simplex_iterations": 1,
+        "wall_s": 0.0002080630511045456
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 9,
+          "basic_column_indices": [
+            21,
+            22,
+            24,
+            26,
+            27,
+            29,
+            30,
+            31,
+            32
+          ],
+          "basic_row_count": 0,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": true,
+          "ineligibility_reasons": [],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.0833333333333333,
+          "positive_weight_support_size": 9,
+          "row_count": 9
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 33,
+        "simplex_iterations": 1,
+        "wall_s": 0.00022035790607333183
+      }
+    ],
+    "solver_status": "completed",
+    "terminal_point": {
+      "objective": 9.84375,
+      "x": [
+        0.75,
+        0.75,
+        0.0,
+        0.0,
+        0.75,
+        0.75,
+        0.0,
+        0.0,
+        0.75,
+        0.75,
+        0.0,
+        0.0,
+        0.75,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    "timing": {
+      "cpu_s": 0.027954999999999952,
+      "wall_s": 0.02797242719680071
+    }
+  }
+}

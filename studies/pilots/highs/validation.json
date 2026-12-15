@@ -1,0 +1,66 @@
+{
+  "verified": true,
+  "unique_cases": 8,
+  "observations": 96,
+  "exact_vertex_matches": 96,
+  "exact_dual_proofs": 42,
+  "max_scaled_residual": 0.0,
+  "max_bound_violation": 0.0,
+  "max_objective_error": 0.0,
+  "results": {
+    "formula_vs_native_cpu": {
+      "win": 6,
+      "loss": 2
+    },
+    "formula_vs_native_run_cpu": {
+      "win": 6,
+      "loss": 2
+    },
+    "formula_vs_scipy_cpu": {
+      "win": 6,
+      "loss": 2
+    },
+    "master_vs_native_cpu": {
+      "win": 6,
+      "loss": 2
+    },
+    "master_vs_native_run_cpu": {
+      "win": 6,
+      "loss": 2
+    },
+    "master_vs_scipy_cpu": {
+      "win": 6,
+      "loss": 2
+    },
+    "formula_vs_native_wall": {
+      "win": 6,
+      "loss": 2
+    },
+    "formula_vs_native_run_wall": {
+      "win": 6,
+      "loss": 2
+    },
+    "formula_vs_scipy_wall": {
+      "win": 6,
+      "loss": 2
+    },
+    "master_vs_native_wall": {
+      "win": 6,
+      "loss": 2
+    },
+    "master_vs_native_run_wall": {
+      "win": 6,
+      "loss": 2
+    },
+    "master_vs_scipy_wall": {
+      "win": 6,
+      "loss": 2
+    }
+  },
+  "protocol": "79ec8359a257569274a2af577ab3c0ef7d9cbfa7d381f69505044c7444e693f4",
+  "tables": {
+    "checks.csv": "ce4437e726644a51438056e6804245e72b5d4a707def3050c9ac3a39a162395b",
+    "per_input.csv": "87130c76220d15dc113da2e8d8f1076b1aaf8789dcb2f048efc388fdcdc75b7e",
+    "certificates.json": "f924a086275ac8da2111e1e70d110c45e4154ec11ad04e75d49da39cb18bd880"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "highs": "1.12.0",
+  "macOS": "26.7",
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "os": "Darwin",
+  "protocol_sha256": "21b8abcb6a5180229a24be6493e0b344a9d7b33041a2f9c01d472f986f9c038d",
+  "python": "3.12.16",
+  "scipy": "1.18.1",
+  "started_utc": "2026-12-14T11:38:16.993518+00:00"
+}

@@ -1,0 +1,5 @@
+numerator,denominator,common_successes,median_paired_cpu_ratio,reuse_faster,reuse_slower
+lp_feasible_reuse,persistent_affine,50,0.6821280326782021,46,4
+lp_feasible_reuse,persistent_dual,50,1.6747487894503195,1,49
+lp_feasible_reuse,lp_newton,48,2.91621447894554,1,47
+lp_feasible_reuse,direct_highs,50,52.83551307555835,0,50

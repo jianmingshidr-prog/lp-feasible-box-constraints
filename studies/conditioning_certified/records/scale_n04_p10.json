@@ -1,0 +1,342 @@
+{
+  "case_id": "scale_n04_p10",
+  "certification": {
+    "certificate": {
+      "acceptance_gap": "13/40000000",
+      "dual_source": "canonical_interior_stationarity",
+      "exact_primal_feasibility": {
+        "feasible": true,
+        "max_bound_violation": "0",
+        "max_equality_residual": "0"
+      },
+      "gap": "0",
+      "lower": "9/4",
+      "pi": [
+        "1/1024",
+        "1024"
+      ],
+      "quality": "exact_optimum",
+      "upper": "9/4",
+      "x": [
+        "3/4",
+        "3/4",
+        "0",
+        "0"
+      ]
+    },
+    "changed_coordinates": 0,
+    "dual_candidates": [
+      {
+        "pi": [
+          "1/1024",
+          "1024"
+        ],
+        "reduced_costs": [
+          "0",
+          "0",
+          "-1",
+          "-5/2"
+        ],
+        "source": "canonical_interior_stationarity",
+        "upper": "9/4"
+      },
+      {
+        "pi": [
+          "0",
+          "0"
+        ],
+        "reduced_costs": [
+          "1",
+          "2",
+          "-1",
+          "1/2"
+        ],
+        "source": "zero_multiplier",
+        "upper": "7/2"
+      }
+    ],
+    "dual_omissions": [],
+    "max_absolute_primal_change": "0",
+    "method": "dual_reuse_affine",
+    "original_exact_feasibility": {
+      "feasible": true,
+      "max_bound_violation": "0",
+      "max_equality_residual": "0"
+    },
+    "original_objective": "9/4",
+    "original_solver_status": "completed",
+    "outcome": "exact_optimum",
+    "primal_attempts": [
+      {
+        "feasible": true,
+        "max_bound_violation": "0",
+        "max_equality_residual": "0",
+        "source": "unchanged"
+      }
+    ],
+    "primal_source": "unchanged",
+    "stationarity_recovery": {
+      "equation_rank": 2,
+      "free_multiplier_rule": "zero",
+      "interior_indices": [
+        0,
+        1
+      ]
+    }
+  },
+  "completed_utc": "2026-12-14T11:38:17.943088+00:00",
+  "exact_conversion": true,
+  "m": 2,
+  "n": 4,
+  "order": 17,
+  "postprocessing": {
+    "cpu_s": 0.0003740000000000965,
+    "wall_s": 0.0003742007538676262
+  },
+  "preprocessing": {
+    "cpu_s": 0.0001740000000001185,
+    "wall_s": 0.00017498107627034187
+  },
+  "rank": 2,
+  "reduction": {
+    "C": [
+      [
+        "1",
+        "0",
+        "2",
+        "-1"
+      ],
+      [
+        "0",
+        "1",
+        "-1",
+        "2"
+      ]
+    ],
+    "T": [
+      [
+        "1/1024",
+        "-1024"
+      ],
+      [
+        "0",
+        "1024"
+      ]
+    ],
+    "d": [
+      "3/4",
+      "3/4"
+    ],
+    "inconsistent": false,
+    "pivots": [
+      0,
+      1
+    ],
+    "rank": 2,
+    "variables": 4
+  },
+  "run": {
+    "column_append_trace": [
+      {
+        "basis_valid_after": true,
+        "basis_valid_before": true,
+        "kind": "geometric",
+        "pool_size": 3
+      }
+    ],
+    "error": null,
+    "final_master_support": {
+      "indices": [
+        0,
+        1
+      ],
+      "pool_size": 3,
+      "vertices": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "weights": [
+        0.75,
+        0.25
+      ]
+    },
+    "hybrid_state": {
+      "algorithm3_iterations": 1,
+      "algorithm4_calls": 1,
+      "certificate": "dual",
+      "certified_objective_gap": 0.0,
+      "certified_objective_upper_bound": 2.25,
+      "current_pool_size": 3,
+      "dual_additions": 0,
+      "dual_reuse_attempts": 1,
+      "dual_reuse_check_wall_s": 8.785491809248924e-05,
+      "dual_reuse_fallback_reasons": {
+        "ineligible_basis": 1
+      },
+      "dual_reuse_fallbacks": 1,
+      "geometric_additions": 1,
+      "geometry_calls": 1,
+      "geometry_wall_s": 0.00051477225497365,
+      "guard_activations": {},
+      "initial_pool_size": 2,
+      "last_solved_pool_size": 3,
+      "master_solves_attempted": 2,
+      "master_solves_completed": 2,
+      "master_trace": [
+        {
+          "algorithm4_calls_so_far": 0,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 2,
+          "master_solve": 1,
+          "objective": 2.25,
+          "outer_iteration": 0,
+          "positive_weight_support_size": 2,
+          "scaled_equality_residual": 0.0
+        },
+        {
+          "algorithm4_calls_so_far": 0,
+          "bound_violation": 0.0,
+          "cumulative_pool_size": 3,
+          "master_solve": 2,
+          "objective": 2.25,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 2,
+          "scaled_equality_residual": 0.0
+        }
+      ],
+      "max_iterate_bound_violation": 0.0,
+      "max_iterate_scaled_equality_residual": 0.0,
+      "phase_i_simplex_iterations": 3,
+      "phase_i_wall_s": 0.0034926151856780052,
+      "rejected_master_trace": [],
+      "safeguard_trace": [
+        {
+          "call": 1,
+          "outer_iteration": 1,
+          "pool_size_on_entry": 3,
+          "reason": "repeated_column_or_no_strict_improvement"
+        }
+      ],
+      "support_trace": [
+        {
+          "compressed_equality_residual": 0.0,
+          "compressed_objective_error": 0.0,
+          "compressed_support_size": 2,
+          "cumulative_pool_size": 2,
+          "direction_last_coordinate": -0.40909090909090917,
+          "direction_norm": 0.9594032236002468,
+          "dual_reuse": {
+            "basis": {
+              "all_basic_columns_positive": true,
+              "all_nonbasic_columns_zero": true,
+              "basic_column_count": 2,
+              "basic_column_indices": [
+                0,
+                1
+              ],
+              "basic_row_count": 1,
+              "basis_valid": true,
+              "dimensions_match": true,
+              "finite_weights": true,
+              "full_positive_basis": false,
+              "ineligibility_reasons": [
+                "not_full_structural_basis",
+                "basic_row_variables"
+              ],
+              "maximum_absolute_nonbasic_weight": 0.0,
+              "minimum_basic_weight": 0.25,
+              "positive_weight_support_size": 2,
+              "row_count": 3
+            },
+            "checks": {},
+            "master_solve_index": 1,
+            "reason": "ineligible_basis",
+            "used": false
+          },
+          "guards_triggered": [],
+          "negative_weight_violation": 0.0,
+          "outer_iteration": 1,
+          "positive_weight_support_size": 2,
+          "scaled_affine_orthogonality_error": 5.250517403853611e-17,
+          "scaled_support_sigma_max": 1.8477590650225735,
+          "scaled_support_sigma_min": 0.7653668647301795,
+          "weight_sum_error": 0.0
+        }
+      ],
+      "zero_gain_additions": 1
+    },
+    "master_options": {
+      "dual_feasibility_tolerance": 1e-09,
+      "output_flag": false,
+      "parallel": "off",
+      "primal_feasibility_tolerance": 1e-09,
+      "simplex_strategy": 4,
+      "solver": "simplex",
+      "threads": 1
+    },
+    "master_solve_trace": [
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": false,
+        "dual_reuse_basis": {
+          "all_basic_columns_positive": true,
+          "all_nonbasic_columns_zero": true,
+          "basic_column_count": 2,
+          "basic_column_indices": [
+            0,
+            1
+          ],
+          "basic_row_count": 1,
+          "basis_valid": true,
+          "dimensions_match": true,
+          "finite_weights": true,
+          "full_positive_basis": false,
+          "ineligibility_reasons": [
+            "not_full_structural_basis",
+            "basic_row_variables"
+          ],
+          "maximum_absolute_nonbasic_weight": 0.0,
+          "minimum_basic_weight": 0.25,
+          "positive_weight_support_size": 2,
+          "row_count": 3
+        },
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 2,
+        "simplex_iterations": 0,
+        "wall_s": 0.00033171987161040306
+      },
+      {
+        "basis_valid_after": true,
+        "basis_valid_at_start": true,
+        "model_status": "HighsModelStatus.kOptimal",
+        "pool_size": 3,
+        "simplex_iterations": 1,
+        "wall_s": 0.00014864420518279076
+      }
+    ],
+    "solver_status": "completed",
+    "terminal_point": {
+      "objective": 2.25,
+      "x": [
+        0.75,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    "timing": {
+      "cpu_s": 0.005396999999999874,
+      "wall_s": 0.0053943307138979435
+    }
+  }
+}

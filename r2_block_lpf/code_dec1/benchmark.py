@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproducible prototypes for the R2 revision; no original MATLAB timings reused."""
+"""Reproducible prototypes for the Block LP-Feasible studies; no MATLAB prototype timings reused."""
 from pathlib import Path
 import os, sys
 HERE=Path(__file__).resolve().parent
